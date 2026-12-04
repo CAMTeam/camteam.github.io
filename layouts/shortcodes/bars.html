@@ -14,7 +14,7 @@
   optional (light grey). Each bar is labelled, so the chart reads without colour.
 */ -}}
 {{- $max := float (.Get "max") -}}
-{{- $colors := dict "real" "#9e9e9e" "maxis" "#2e7d32" "bsc" "#ef6c00" "sim" "#00838f" "optional" "#cfd8dc" -}}
+{{- $colors := dict "real" "#9e9e9e" "maxis" "#2e7d32" "bsc" "#ef6c00" "sim" "#c81d8a" "optional" "#cfd8dc" -}}
 <figure class="cam-bars my-4">
   {{- with .Get "title" }}<figcaption class="fw-bold mb-2">{{ . }}</figcaption>{{ end }}
   {{- range split (trim .Inner "\n ") "\n" -}}
@@ -31,7 +31,7 @@
         <div class="col-12 col-md-5 small">{{ $label }}</div>
         <div class="col-12 col-md-7">
           <div class="progress" role="img" aria-label="{{ $label }}: {{ $shown }}" style="height: 1.25rem;">
-            <div class="progress-bar" style="width: {{ $pct }}%; background-color: {{ index $colors $series | default "#00838f" | safeCSS }};"></div>
+            <div class="progress-bar" style="width: {{ $pct }}%; background-color: {{ index $colors $series | default "#c81d8a" | safeCSS }};"></div>
             <span class="ms-2 small align-self-center">{{ $shown }}</span>
           </div>
         </div>

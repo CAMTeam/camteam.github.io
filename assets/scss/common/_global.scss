@@ -243,7 +243,7 @@ a.btn:focus {
 // https://fossheim.io/writing/posts/css-text-gradient/
 .gradient-text {
   background-color: $primary;
-  background-image: linear-gradient(90deg, $primary, $nam-asphalt, $nam-yellow);
+  background-image: linear-gradient(90deg, $cam-magenta, $cam-orange, $cam-gold);
   background-size: 100%;
   background-repeat: repeat;
   -webkit-background-clip: text;
@@ -258,7 +258,7 @@ a.btn:focus {
 
 .card-bar {
   border-top: 4px solid;
-  border-image-source: linear-gradient(90deg, $primary, #8ed6fb 50%, $nam-yellow);
+  border-image-source: linear-gradient(90deg, $cam-magenta, $cam-orange 50%, $cam-cyan);
   border-image-slice: 1;
 }
 

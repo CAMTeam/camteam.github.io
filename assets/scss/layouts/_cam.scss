@@ -26,3 +26,76 @@ body {
 .collapsible-sidebar .btn-toggle {
   text-align: left;
 }
+
+// Synthwave sunset: buttons glow from neon pink to sunset orange.
+.btn-primary,
+[data-dark-mode] body .btn-primary {
+  background-image: linear-gradient(90deg, $cam-magenta, #f0476f 55%, $cam-orange);
+  border: 0;
+  color: $white !important;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+[data-dark-mode] body .btn-primary:hover,
+[data-dark-mode] body .btn-primary:focus {
+  background-image: linear-gradient(90deg, darken($cam-magenta, 6%), #e03a62 55%, darken($cam-orange, 6%));
+  box-shadow: 0 0 0.75rem rgba($cam-pink, 0.55);
+  color: $white !important;
+}
+
+// Night sky in dark mode: a dusk gradient behind the page, neon headings.
+[data-dark-mode] body {
+  background: linear-gradient(180deg, $cam-night 0, darken($cam-night, 3%) 60rem) fixed;
+}
+
+[data-dark-mode] body .navbar,
+[data-dark-mode] body .offcanvas,
+[data-dark-mode] body .docs-sidebar {
+  background-color: rgba($cam-night, 0.92);
+}
+
+[data-dark-mode] body h1,
+[data-dark-mode] body .h1 {
+  color: lighten($cam-pink, 8%);
+  text-shadow: 0 0 0.6rem rgba($cam-pink, 0.35);
+}
+
+[data-dark-mode] body h2,
+[data-dark-mode] body h3 {
+  color: $cam-gold;
+}
+
+[data-dark-mode] body a:hover {
+  color: $cam-cyan;
+}
+
+[data-dark-mode] body .docs-content table thead th {
+  border-bottom-color: $cam-magenta;
+}
+
+// Light mode: magenta links that warm to orange on hover.
+body a:hover {
+  color: darken($cam-orange, 12%);
+}
+
+// Homepage banner, as wide as the content.
+.home-banner img {
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 2rem rgba($cam-violet, 0.35);
+}
+
+// Dark tables blend into the night sky instead of Bootstrap's grey.
+[data-dark-mode] body table {
+  --bs-table-bg: rgba(255, 255, 255, 0.03);
+  --bs-table-striped-bg: rgba(255, 110, 199, 0.06);
+  --bs-table-hover-bg: rgba(255, 110, 199, 0.1);
+  --bs-table-border-color: rgba(255, 255, 255, 0.1);
+  --bs-table-color: #{$gray-300};
+}
+
+[data-dark-mode] body .breadcrumb-item.active {
+  color: $gray-400;
+}

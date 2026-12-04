@@ -1,6 +1,11 @@
 {{ define "main" }}
 <section class="section container-fluid mt-n3 pb-3">
   <div class="row justify-content-center">
+    {{ with .Resources.GetMatch "cam-docs-banner.jpg" -}}
+    <div class="col-lg-11 col-xl-10 text-center home-banner mb-4">
+      <img class="img-fluid" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="SimCity 4's Colossus Addon Mod proudly presents the Documentation">
+    </div>
+    {{- end }}
     <div class="col-lg-12 text-center">
       <h1 class="mt-0">{{ .Title }}</h1>
     </div>

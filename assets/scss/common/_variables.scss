@@ -33,9 +33,18 @@ $beige:    #fbf7f0;
 $purple:   #5d2f86;
 $brown:    #aa9c84;
 
-$nam-primary: #00838f; // CAM teal
-$nam-yellow: #ffb300; // CAM amber
-$nam-asphalt: #14181c; // CAM dark background
+// CAM synthwave palette: a Miami sunset in the 80s.
+$cam-magenta: #c81d8a; // primary (AA contrast on white)
+$cam-pink: #ff6ec7;    // neon pink
+$cam-orange: #ff8c42;  // sunset orange
+$cam-gold: #ffc857;    // sun
+$cam-cyan: #2de2e6;    // neon cyan
+$cam-violet: #7b2cbf;  // dusk
+$cam-night: #1a0f2e;   // night sky
+
+$nam-primary: $cam-magenta;
+$nam-yellow: $cam-orange;
+$nam-asphalt: $cam-night;
 
 $primary: $nam-primary;
 $info: $blue !default;
