@@ -22,7 +22,7 @@ toc: true
 │   └── CAM_Universal_CAP_Fix_Radical/      -> CAM/0 Universal Fixes/CAM_Universal_CAP_Fix_Radical.dat
 │       ├── Cohort/
 │       └── DBPF.ini
-├── package/                                the readme and its stylesheet, copied into the release archive
+├── package/                                the readme, copied into the release archive
 ├── tools/
 │   ├── build_dat.py                        builds the .dat files
 │   └── make_package.py                     assembles the release folder
@@ -48,7 +48,7 @@ PropCount=0x00000003
 
 ## Building
 
-`tools/build_dat.py` (Python 3.8+, no extra modules) builds both files into `build/CAM/0 Universal Fixes/`, the layout of the release archive. `tools/make_package.py` builds them and assembles the whole release folder, `release-package/Colossus Addon Mod - Universal Commercial CAP Fix/`, with the files of `package/`.
+`tools/build_dat.py` (Python 3.8+, no extra modules) builds both files into `build/CAM/0 Universal Fixes/`, the layout of the release archive. `tools/make_package.py` builds them and assembles the whole release folder, `release-package/Colossus Addon Mod - Universal Commercial CAP Fix/`, with the files of `package/`: the readme, a page that opens the [Universal CAP Fix guide](/docs/feature-guides/universal-cap-fix/) of this site.
 
 ```bash
 python tools/build_dat.py                                                   # build/CAM/...
@@ -63,7 +63,7 @@ Like the released files, cohorts are QFS-compressed and listed in a Directory (D
 The workflows of the repository run only for `master`, as in the [Ordinances](/docs/tech-specs/ordinances/source-and-build/#releases):
 
 - `build.yml` builds the release folder on every push to `master` and every pull request into `master`, and keeps it as a workflow artifact.
-- `release.yml` runs for a `vMAJOR.MINOR.PATCH` tag on a commit of `master`. It checks that the tag matches `VERSION`, then the reusable workflow of [sc4-dll-actions](https://github.com/memo33/sc4-dll-actions) builds `Colossus_Addon_Mod_-_Universal_Commercial_CAP_Fix.zip`, attests the zip and the two `.dat` files, and leaves them in a draft release. The archive keeps the unversioned names of the hand-made one.
+- `release.yml` runs for a `vMAJOR.MINOR.PATCH` tag on a commit of `master`. It checks that the tag matches `VERSION` and the version shown in the release readme, then the reusable workflow of [sc4-dll-actions](https://github.com/memo33/sc4-dll-actions) builds `Colossus_Addon_Mod_-_Universal_Commercial_CAP_Fix.zip`, attests the zip and the two `.dat` files, and leaves them in a draft release. The archive keeps the unversioned names of the hand-made one.
 - Publishing the draft starts `sc4pac.yml`, which updates the [sc4pac](https://memo33.github.io/sc4pac/) package once it is set up.
 
 ```sh
@@ -83,6 +83,6 @@ gh attestation verify Colossus_Addon_Mod_-_Universal_Commercial_CAP_Fix.zip \
 ## Contributing
 
 1. Fork the repository and create a branch from `staging`.
-2. Edit the cohort of the variant, keeping the format and the `.TGI` file. If you change a value, update the readme in `package/` and the tables of the README too.
+2. Edit the cohort of the variant, keeping the format and the `.TGI` file. If you change a value, update the tables of the README and of this site too.
 3. Run `python tools/build_dat.py` and test the result in game.
 4. Open a pull request against `staging` that describes what changes in the game and why.
