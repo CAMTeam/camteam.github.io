@@ -71,7 +71,7 @@ Only the first semicolon is removed; the explanation after the value can stay. T
 
 | Section and option | Default | What it does |
 | --- | --- | --- |
-| `[ManufacturingZone]` `Enabled` | `true` | The Manufacturing zone. Read [The Manufacturing zone](/docs/feature-guides/sc4sim/manufacturing-zone/) before turning it off. |
+| `[ManufacturingZone]` `Enabled` | `true` | The Manufacturing zone. Read [The Manufacturing zone](/docs/feature-guides/sc4sim/industrial-revolution-mod/#the-manufacturing-zone) before turning it off. |
 | `[MixedOccupancy]` `MixedTraffic` | `true` | Trips for the secondary residents and jobs of mixed buildings. Set `false` if traffic misbehaves. |
 | `[Afterlife]` `Enabled` | `true` | The Afterlife and deathcare. `;DEATHCARE=1` (remove the `;` and set `0`) keeps the Afterlife without deathcare. |
 | `[Afterlife]` `;DEATHCARE_EFFECTS` | `1` | Set `0` if you want deathcare without the health penalty. |

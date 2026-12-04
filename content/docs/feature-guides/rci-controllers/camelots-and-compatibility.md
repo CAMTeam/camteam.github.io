@@ -26,7 +26,7 @@ CAM changes many high-level exemplars. Some mods conflict with it outright; othe
 
 - industry doublers or quadruplers;
 - Less Abandonment Mod by bones1;
-- Industrial Revolution Mod by T Wrecks (the CAM version of the IR Mod is CAMpatible, and CAM already includes the IR fix);
+- Industrial Revolution Mod by T Wrecks (the CAM version of the IR Mod is CAMpatible, and CAM already includes the IR fix; SC4SIM includes the IRM lots, see [Industrial Revolution Mod](/docs/feature-guides/sc4sim/industrial-revolution-mod/));
 - Maxis blockers, unless you have custom content in every stage;
 - Xx Turbo Mod by xxdita;
 - Simolean (RH), both versions;

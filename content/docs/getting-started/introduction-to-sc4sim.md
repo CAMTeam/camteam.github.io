@@ -25,7 +25,7 @@ You build, zone and balance your budget as always, but your city now has more to
 
 | Area | What you get |
 | --- | --- |
-| Zoning | A [Manufacturing (I-M) zone](/docs/feature-guides/sc4sim/manufacturing-zone/) of its own, and [buildings that mix homes, shops and factories](/docs/feature-guides/sc4sim/mixed-buildings/). |
+| Zoning | A [Industrial Revolution Mod](/docs/feature-guides/sc4sim/industrial-revolution-mod/) with a Manufacturing (I-M) zone of its own, and [buildings that mix homes, shops and factories](/docs/feature-guides/sc4sim/mixed-buildings/). |
 | Utilities | Fifteen [power plant](/docs/feature-guides/sc4sim/power/) types, each with its own line in the Power graph (a real power grid with the optional NEON download), fresh and salt [water pumps](/docs/feature-guides/sc4sim/water-and-garbage/), the Sewage Sanitizer, the incinerator, realistic power poles and power lines that follow your roads at any angle. |
 | Health | [Deathcare](/docs/feature-guides/sc4sim/deathcare/): cemeteries and crematoria with a service radius and a capacity. Leave the dead uncollected and your neighbourhoods get sick. |
 | Fun | [The Afterlife](/docs/feature-guides/sc4sim/afterlife/) (who goes to Heaven and who to Hell, with news headlines) and the [casino specialization](/docs/feature-guides/sc4sim/casinos-and-rewards/) (the Maxis Casino, and a chain of casino rewards with the optional Specialization Casino download). |

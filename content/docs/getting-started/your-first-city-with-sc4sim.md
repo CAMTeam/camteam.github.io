@@ -13,7 +13,7 @@ toc: false
 
 In the first minutes you will notice:
 
-- a **Manufacturing Industrial** zone in the industrial zone menu, burnt orange on the map (see [The Manufacturing zone](/docs/feature-guides/sc4sim/manufacturing-zone/));
+- a **Manufacturing Industrial** zone in the industrial zone menu, burnt orange on the map (see [The Manufacturing zone](/docs/feature-guides/sc4sim/industrial-revolution-mod/#the-manufacturing-zone));
 - **Cemeteries** and **Crematoria** submenus in the Health menu, and a **Deathcare** line in the Health and Education budget (see [Deathcare](/docs/feature-guides/sc4sim/deathcare/));
 - a **Graphs** window with two pages and arrows in the bottom right corner;
 - a **Data Views** panel with page arrows and new maps on page 2 (see [Graphs and data views](/docs/feature-guides/sc4sim/graphs-and-data-views/));
