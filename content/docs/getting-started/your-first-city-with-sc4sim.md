@@ -4,7 +4,7 @@ description: "What you will notice in the first minutes of a city running SC4SIM
 lead: "Open an existing city or start a new one in your test region."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 3
+weight: 4
 draft: false
 images: []
 url: "docs/getting-started/your-first-city-with-sc4sim"

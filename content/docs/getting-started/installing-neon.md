@@ -4,7 +4,7 @@ description: "Install NEON, the power grid of the Colossus Addon Mod, with SC4NE
 lead: "NEON (Nex-gen Energy Operating System) turns power into a real grid: plants, transmission stations, distribution substations and transformers. It is an optional component of CAM, derived from AMPS by RobertaME."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 4
+weight: 5
 draft: false
 images: []
 url: "docs/getting-started/installing-neon"
