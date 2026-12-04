@@ -1,6 +1,6 @@
 ---
 title : "Advisors, Rewards and Advice"
-description: "Reward creators for every advisor, advice priorities, deathcare advice and the Fixed Underfunded Notices."
+description: "Reward creators for every advisor, advice priorities, deathcare advice, the Fixed Underfunded Notices and the City Halls."
 lead: "Maxis provides reward creators for three advisors only. SC4SIM adds the other four, so a reward can come from the right advisor."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
@@ -78,3 +78,25 @@ a.timeout   = 30                                 -- days it stays in the panel
 ## 8.4 Fixed Underfunded Notices (FUN)
 
 SC4SIM includes CoriBoom's FUN (Lua `0x4A5E8EF6` / `0x434FA499`). It replaces eight advice records (GUIDs `2A71398D`, `EA5E97A8`, `AA713E17`, `0A5E79A1`, `EAABFE7E`, `EAAC049A`, `2A64D230`, `CA5E732A`). SC4SIM sets their priority from `[UnderfundedNotices]` every time a city opens. A plugin must not redefine these GUIDs; to change a priority, the player edits `SC4SIM.ini`.
+
+## 8.5 City Halls
+
+SC4SIM includes the ModPacc Zero City Halls (version 1.1 of the data panel). Lua `0x4A5E8EF6` / `0xF8B443FE` holds the reward records; `0xF8B44404` and `0xF8B44434` compute the values and tooltips of the panel. The building exemplars are in `CAM_Maxis_Building_Extended.dat`.
+
+| Hall | Lot (reward GUID) | Building exemplar | Maxis building | Reward condition | Plop / monthly |
+| --- | --- | --- | --- | --- | --- |
+| Village Hall | `F86A88C7` | `48CF73A2` / `F86A88C7` | `03C30000` (new) | always available | 4,250 / 60 |
+| Town Hall | `374A7F9B` | `10856F16` / `374A7F9B` | `03C00000` | `CITYHALL1_POP`, `CITYHALL_MR` (see below) | 17,000 / 150 |
+| City Hall | `686DCDA3` | `5AFED2FF` / `686DCDA3` | `03C10000` | `CITYHALL2_POP` = 31,000, `CITYHALL2_MR` = 45 | 62,000 / 280 |
+| Metropolis Hall | `25B3DAAE` | `2C6F3D85` / `25B3DAAE` | `03C20000` | `CITYHALL3_POP` = 62,000, `CITYHALL3_MR` = 50 | 67,000 / 550 |
+
+The script deletes the Maxis records `03C00000`, `03C10000`, `03C20000` and the news `EA7895AF`, `6A7895E8`, `8A7895EC` before recreating them, so a leftover copy of an older City Hall mod does not duplicate them. Each building has its own City Exclusion Group (`0xEA2E078B`).
+
+Town Hall thresholds: on the first evaluation of the condition, if the city has fewer than 15,500 residents and already contains a Town Hall, `CITYHALL1_POP` = 12,500 and `CITYHALL_MR` = 20 for the rest of the session; otherwise, while the population is below 15,500, `CITYHALL1_POP` = 15,500 and `CITYHALL_MR` = 0 (the standalone package uses 40).
+
+### Data check (SC4SIM 4.0.2)
+
+- When a city is opened with 15,500 residents or more, neither branch runs and the constants of `0xFF048A3E` stay in force: `CITYHALL1_POP` = 50,000, `CITYHALL_MR` = 20. Setting 15,500 and the mayor rating unconditionally (except in the vanilla case) would fix it.
+- `is_upgradeable_city_halls_installed()` (advice `391D3389` of Real Upgradeable City Halls) is defined but no condition calls it: the version 1.2 behaviour of the standalone package (thresholds 45,000 and 95,000, MZ messages hidden, one hall per city when the DLL is installed) is missing.
+- The requirement LTEXTs `4A5A7019` and `2A25595E` still list "Town Hall Placed" and "City Hall Placed"; `CA81D591` shows `CITYHALL_MR`, which is 0.
+- The catalogue descriptions (LTEXT group `8A3858D8`, instances `03C30000` - `03C20000`) give landmark effects of +12/10, +50/20, +70/32, +90/52; the exemplars have `0x2781284F` = 10/14, 30/18, 50/22, 70/26.

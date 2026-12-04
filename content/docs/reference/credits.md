@@ -21,7 +21,8 @@ toc: true
 - **Kloudkicker**: the transformer lots, the Wind Farm Maintenance Facility, re-lotted transmission stations and the power company buildings; **Simmer2**: substations, generators, solar, storage and power company lots; **Takingyouthere**, **homefryes**, **dk1**, **Pegasus**, **BurroDiablo** and the other authors of the power lots NEON supports.
 - **caspervg**: sc4-render-services and the custom power line research.
 - **null 45 (Nicholas Hayes)**: sc4-resource-loading-hooks, sc4-lua-extensions, sc4-advanced-water-management, sc4-query-ui-hooks, sc4-remove-phantom-budget-items, sc4-seaport-demand-cap-fix and sc4-data-view-extensions (water management, phantom budget items, seaport demand, query and data view extensions).
-- **CoriBoom (CorinaMarie and Cyclone Boom)**: Fixed Underfunded Notices.
+- **CoriBoom (CorinaMarie and Cyclone Boom)**: Fixed Underfunded Notices; ModPacc Zero City Halls and their data panel (lots by Cyclone Boom).
+- **MrTruesage**: All 3 City Halls reward fix. **Andreas Roth**: City Hall Fix. **simmaster07**: Real Upgradeable City Halls.
 - **Metarvo**: the P3 power pole models.
 - **Manuel-ito**: Maxis Renewal relots.
 - **T Wrecks, Shadowstrike and memo**: Industrial Revolution Mod.

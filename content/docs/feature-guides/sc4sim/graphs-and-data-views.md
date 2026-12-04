@@ -4,7 +4,7 @@ description: "The redesigned Graphs window and the Data Views panel with pages a
 lead: "28 graphs on two pages, and maps that the base game hides or does not have."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 9
+weight: 10
 draft: false
 images: []
 url: "docs/feature-guides/sc4sim/graphs-and-data-views"

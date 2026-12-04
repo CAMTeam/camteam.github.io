@@ -4,7 +4,7 @@ description: "Bugs that Maxis shipped with the game, fixed by SC4SIM inside the 
 lead: "SC4SIM fixes several bugs that Maxis shipped with the game. The fixes work inside the game engine: no building has to be replaced and no data mod is needed."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 11
+weight: 12
 draft: false
 images: []
 url: "docs/feature-guides/sc4sim/game-fixes"
