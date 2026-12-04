@@ -13,7 +13,7 @@ The **Colossus Addon Mod (CAM)** extends the growth of SimCity 4 Deluxe (or SimC
 
 See [Components](/components/) for what each part does and where its documentation is.
 
-This site is new and still growing. The SC4SIM Player Guide and Modding Specification are the first manuals published here; the documentation of the other components will follow.
+This site is new and still growing. The documentation of SC4SIM (Player Guide and Modding Specification) and of NEON is published here; the other components will follow.
 
 {{< docs >}}
 

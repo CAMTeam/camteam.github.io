@@ -25,6 +25,16 @@ toc: true
 | I-M buildings do not grow. | Make sure the zone is Manufacturing Industrial (burnt orange) and that the city has manufacturing demand and freight connections. |
 | Data view arrows are grey squares. | Install Data View Extensions 1.1 and the current `CAM_DataView.dat`. |
 
+## NEON problems
+
+| Problem | What to do |
+| --- | --- |
+| No `SC4NEON.log` next to the DLL. | `SC4NEON.dll` is not loaded: check that it is in the top level of Plugins and that you have the digital version 1.1.641. |
+| The advisor says SC4NEON.dll is missing; no NEON reward ever unlocks. | NEON V 0.1.2 needs the DLL: [install it](/docs/getting-started/installing-neon/). |
+| The advisor says required lots are missing. | A transformer, distribution or transmission lot type is not installed. `SC4NEON.log` names it; see [Required lots](/docs/getting-started/installing-neon/#required-lots). |
+| A substation, station or plant never unlocks. | It needs unused capacity in the step below it. See [Power plants and unlocks](/docs/feature-guides/neon/power-plants-and-unlocks/). |
+| Blocks of the city have no power. | The grid cannot deliver all the demand. See [Grid limits and blackouts](/docs/feature-guides/neon/grid-limits-and-blackouts/), or set `Enabled=0` in `SC4NEON.ini` to turn the cut off. |
+
 ## Removing SC4SIM from a city
 
 1. Run `IMZoneRevert` and rezone the developed Manufacturing lots with the Dense Industrial tool.

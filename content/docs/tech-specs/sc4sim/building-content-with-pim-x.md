@@ -115,7 +115,7 @@ A fresh or salt water pump placed too far from its water produces nothing: SC4SI
 Power in SC4SIM is managed by NEON, the power engine of the pack (Lua controller with load balancing, grid capacity and power company buildings). SC4SIM defines fifteen power plant types, all available as PIM-X generators. NEON uses the type to place each plant in its load class, and SC4SIM uses it to plot each energy class in the Power graph ([History types recorded by SC4SIM](/docs/tech-specs/sc4sim/graphs-window/#106-history-types-recorded-by-sc4sim)), so it must be correct.
 
 {{< alert context="info" >}}
-**NEON Manual.** The NEON Manual is the authoritative reference for power content: plant classes, kVA and MWh ratings, transmission and distribution substations, power company buildings, load balancing and the grid rewards. This section only lists what SC4SIM reads. Read the NEON Manual before making power plants, substations or electrical features.
+**NEON documentation.** The [NEON Tech Specs](/docs/tech-specs/neon/) and [feature guides](/docs/feature-guides/neon/) are the authoritative reference for power content: plant classes, kVA and MWh ratings, transmission and distribution substations, power company buildings, load balancing and the grid rewards. This section only lists what SC4SIM reads. Read them before making power plants, substations or electrical features.
 {{< /alert >}}
 
 | Type | ExtendedPowerType value | Type | ExtendedPowerType value |
@@ -134,7 +134,7 @@ Power in SC4SIM is managed by NEON, the power engine of the pack (Lua controller
 
 ### NEON load classes
 
-NEON balances the grid by load class every month. A plant in the wrong class unbalances the grid. The rules below are a summary; the NEON Manual gives the complete model.
+NEON balances the grid by load class every month. A plant in the wrong class unbalances the grid. The rules below are a summary; [Base, intermediate and peak load](/docs/feature-guides/neon/base-intermediate-and-peak-load/) gives the complete model.
 
 | Load class | Plant types | NEON rule (default tuning) |
 | --- | --- | --- |
@@ -143,6 +143,7 @@ NEON balances the grid by load class every month. A plant in the wrong class unb
 | Peak | Oil, Natural Gas, Microwave | At least 20% of demand plus all exported power. |
 
 - kVA = 1.25 x kW (power factor 0.8): a 10 MW plant has a potential load of 12,500 kVA.
+- In game, SC4NEON.dll checks every plant against **KVA Rating = 2.5 × MWh Rating** and fills in a missing value with that rule (see [Exemplar rules](/docs/tech-specs/neon/power-content/#exemplar-rules)).
 - Plants rated below 8 MW are small plants and do not require transmission substations.
 - Electric generators output household voltage and have no kVA rating.
 - SC4SIM reads NEON's Lua (load balance, peak shortage, free grid capacities) for the Power Grid graph, with nothing to configure. A plugin must not rename or remove NEON's Lua tables.

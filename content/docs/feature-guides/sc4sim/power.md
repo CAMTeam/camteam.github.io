@@ -28,7 +28,7 @@ NEON is an optional component, downloaded separately. SC4SIM works without it: p
 
 - Larger plants (8 MW and more) need transmission substations to feed the grid; small plants do not.
 - SC4SIM detects NEON by itself, with nothing to configure, and adds NEON's load balance and free grid capacity to the Power Grid graph.
-- The NEON Manual explains the grid in full: substations, power companies, load balancing and grid rewards.
+- The [NEON guides](/docs/feature-guides/neon/) explain the grid in full: substations, power companies, load balancing and grid rewards.
 
 {{< alert context="success" >}}
 **Tip.** With NEON, watch the Power Grid graph: if the peak line is missing or too thin, add a gas or oil plant.

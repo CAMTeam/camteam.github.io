@@ -4,8 +4,8 @@ The documentation of the **Colossus Addon Mod (CAM)** for SimCity 4, published a
 **https://camteam.github.io/**.
 
 It covers every component of CAM: the RCI Controller, the SC4 System Integration Module
-(SC4SIM), NEON, the Specialization Casino and the Ordinances. The SC4SIM Player Guide and
-Modding Specification are the first manuals published here.
+(SC4SIM), NEON, the Specialization Casino and the Ordinances. Published so far: the SC4SIM Player Guide and
+Modding Specification, and the NEON documentation (from the NEON repository and the AMPS manual).
 
 The site follows the model of the [NAM documentation](https://github.com/NAMTeam/namteam.github.io):
 a [Hugo](https://gohugo.io/) site based on Doks, with the same organisation of the contents.
@@ -46,5 +46,6 @@ Every push to `master` builds the site and deploys it to GitHub Pages
 
 ## License
 
-MIT. Content copyright CAM Team; the site framework comes from the NAM documentation
+MIT, except the NEON pages based on the AMPS documentation by RobertaME, which are CC BY-NC-SA
+(front matter `amps: true`). Content copyright CAM Team; the site framework comes from the NAM documentation
 (NAM Team) and Doks (Henk Verlinde). See [LICENSE](LICENSE).

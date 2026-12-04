@@ -1,8 +1,11 @@
-{{ if or .Prev .Next -}}
+{{- /* Previous / next within the page's own folder (for example feature-guides/neon),
+       so the buttons never jump from one component to another. */ -}}
+{{ $pages := .CurrentSection.RegularPages.ByWeight -}}
+{{ $prev := $pages.Next . -}}
+{{ $next := $pages.Prev . -}}
+{{ if or $prev $next -}}
 	<div class="docs-navigation d-flex justify-content-between">
-	<!-- https://www.feliciano.tech/blog/custom-sort-hugo-single-pages/ -->
-	{{ $pages := where site.RegularPages "Section" .Section -}}
-	{{ with $pages.Next . -}}
+	{{ with $prev -}}
 		<a href="{{ .RelPermalink }}">
 			<div class="card my-1">
 				<div class="card-body py-2">
@@ -11,7 +14,7 @@
 			</div>
 		</a>
 	{{ end -}}
-	{{ with $pages.Prev . -}}
+	{{ with $next -}}
 		<a class="ms-auto" href="{{ .RelPermalink }}">
 			<div class="card my-1">
 				<div class="card-body py-2">

@@ -4,6 +4,7 @@
     <article>
       <h1 class="text-center">{{ if eq .CurrentSection .FirstSection }}{{ .Section | humanize }}{{ else }}{{ .Title }}{{ end }}</h1>
       <div>{{ .Content }}</div>
+      {{ partial "main/amps-notice.html" . }}
 		<div class="card-list">
 			{{ $currentSection := .CurrentSection }}
 			{{ range where .Site.RegularPages.ByWeight "Section" .Section }}
