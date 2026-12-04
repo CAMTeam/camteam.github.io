@@ -23,7 +23,7 @@ toc: true
 ├── CAM Ordinance Locale/
 │   └── CAM_Ordinance_Locale_en/           -> a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat
 │       └── LTEXT/
-├── package/                               copied unchanged into the release archive
+├── package/                               the readme, copied into the release archive
 ├── tools/
 │   ├── build_dat.py                       builds the .dat files
 │   └── make_package.py                    assembles the release folder
@@ -51,7 +51,7 @@ PropCount=0x0000000C
 
 ## Building
 
-`tools/build_dat.py` (Python 3.8+, no extra modules) builds the three files into `build/a_CAM/`, the layout of the release archive. `tools/make_package.py` builds them and assembles the whole release folder, `release-package/Colossus Addon Mod - Ordinances (V <version>)/`, with the files of `package/` (readme and documents).
+`tools/build_dat.py` (Python 3.8+, no extra modules) builds the three files into `build/a_CAM/`, the layout of the release archive. `tools/make_package.py` builds them and assembles the whole release folder, `release-package/Colossus Addon Mod - Ordinances (V <version>)/`, with the files of `package/`: the readme, a page that opens the [Ordinances guide](/docs/feature-guides/ordinances/) of this site.
 
 ```bash
 python tools/build_dat.py                  # build/a_CAM/...
