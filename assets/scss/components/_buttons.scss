@@ -35,35 +35,19 @@
   color: $navbar-light-active-color;
 }
 
-body .toggle-dark {
+// The mode button shows the current mode: sun = light, moon = dark, moon with A = AMOLED.
+body .mode-icon {
+  display: none;
+}
+
+body .mode-light,
+[data-dark-mode] body .mode-dark,
+[data-dark-mode][data-amoled] body .mode-amoled {
   display: block;
 }
 
-body .toggle-light {
-  display: none;
-}
-
-body .toggle-amoled {
-  display: none;
-}
-
-[data-dark-mode] body .toggle-amoled {
-  display: block;
-}
-
-[data-dark-mode] body .toggle-light {
-  display: none;
-}
-
-[data-dark-mode][data-amoled] body .toggle-amoled {
-  display: none;
-}
-
-[data-dark-mode][data-amoled] body .toggle-light {
-  display: block;
-}
-
-[data-dark-mode] body .toggle-dark {
+[data-dark-mode] body .mode-light,
+[data-dark-mode][data-amoled] body .mode-dark {
   display: none;
 }
 
