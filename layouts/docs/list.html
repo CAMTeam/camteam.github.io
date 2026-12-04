@@ -4,18 +4,20 @@
     <article>
       <h1 class="text-center">{{ if eq .CurrentSection .FirstSection }}{{ .Section | humanize }}{{ else }}{{ .Title }}{{ end }}</h1>
       <div>{{ .Content }}</div>
-		<div class="card-list">
-			{{ $currentSection := .CurrentSection }}
-			{{ range where .Site.RegularPages.ByWeight "Section" .Section }}
-				{{ if in (.RelPermalink | string) $currentSection.RelPermalink }}
-					<div class="card my-3">
-						<div class="card-body">
-							<a class="stretched-link h4 link-primary" href="{{ .RelPermalink }}">{{ .Params.title | title }} &raquo;</a>
-						</div>
-					</div>
-				{{ end }}
-			{{ end }}
-		</div>
+      {{ with .RegularPages.ByWeight }}
+        <div class="card-list">
+          {{ range . }}{{ partial "main/docs-card.html" . }}{{ end }}
+        </div>
+      {{ end }}
+      {{ range .Sections.ByWeight }}
+        <section class="docs-chapter mt-5">
+          <h2 id="{{ .File.ContentBaseName | default (.Title | urlize) }}"><a class="link-body-emphasis text-decoration-none" href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+          {{ with .Description }}<p class="text-body-secondary">{{ . }}</p>{{ end }}
+          <div class="card-list">
+            {{ range .RegularPagesRecursive.ByWeight }}{{ partial "main/docs-card.html" . }}{{ end }}
+          </div>
+        </section>
+      {{ end }}
     </article>
   </div>
 </div>
