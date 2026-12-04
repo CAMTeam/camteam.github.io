@@ -34,7 +34,7 @@ The two files share the same patches, additional buildings and DLL properties. T
 **Public services and utilities**
 
 - Education, health and safety rebuilt with one rule for every family: monthly cost per resident served at the Maxis level, plop cost as months of upkeep, coverage radius from the residents served, jobs on the Maxis and real-world scale (see [Balance model](/docs/tech-specs/new-properties/balance-model/)).
-- Education compatible with the Education Realism Mod (ERM) and CAM, with new buildings such as a kindergarten and a modular university.
+- Education balanced for the CAM residential simulator (see [Education data](/docs/tech-specs/rci-controllers/education-data/)), with new buildings such as a kindergarten and a modular university.
 - Utilities: new power plant types, electrical substations and batteries, power plant costs and staff by fuel, and the features Maxis removed brought back (fresh water pump, desalination plant, incinerator).
 - Parks that cost what they give: monthly cost from their park effect, landmark effect and cap relief.
 

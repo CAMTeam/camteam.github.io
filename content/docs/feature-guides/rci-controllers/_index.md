@@ -27,7 +27,7 @@ The RCI controller is the core of the Colossus Addon Mod. It holds the demand so
 | Census drives (which wealth works where) | CAM 2.1 tables | Rush Hour tables; farms 50 / 45 / 5% | Rush Hour tables |
 | Stage caps and desirability thresholds | CAM | Maxis, farms with SPAM values | Maxis |
 | Shared simulators (crime, fire, police, land value, parks, utilities, zone manager) | CAM | same as CAM | same as CAM |
-| Residential simulator (education, health) | ERM, 80% of education kept, CAM 2.1 workforce curve | ERM, 80% of education kept | ERM, 80% of education kept |
+| Residential simulator (education, health) | CAM education, CAM 2.1 workforce curve | CAM education | CAM education |
 
 The pages of this section:
 
