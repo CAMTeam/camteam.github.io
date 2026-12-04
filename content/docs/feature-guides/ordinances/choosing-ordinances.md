@@ -48,4 +48,4 @@ toc: true
 **Decay effects.** Free Clinics and Pro-Reading make health and education decay twice as fast while they are in force, in exchange for a stronger boost. Keep the buildings that serve your residents well funded.
 {{< /alert >}}
 
-All values are on the [Revised Maxis ordinances](/docs/feature-guides/ordinances/revised-maxis-ordinances/) and [Paying Parking](/docs/feature-guides/ordinances/paying-parking/) pages.
+All values are on the [Revised Maxis ordinances](/docs/feature-guides/ordinances/revised-maxis-ordinances/) and [New ordinances](/docs/feature-guides/ordinances/new-ordinances/) pages.

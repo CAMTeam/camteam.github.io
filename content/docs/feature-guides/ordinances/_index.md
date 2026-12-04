@@ -29,7 +29,7 @@ Ordinances are city policies you enact from the Budget window. Each one has a co
 
 | Ordinance | Group | Enactment cost | Monthly cost | Effects |
 | --- | --- | --- | --- | --- |
-| [Paying Parking](/docs/feature-guides/ordinances/paying-parking/) | New | 150 | earns 0 + 0.015 per resident | Traffic air pollution +5%, Mayor rating -10, more mass transit |
+| [Paying Parking](/docs/feature-guides/ordinances/new-ordinances/#paying-parking) | New | 150 | earns 0 + 0.015 per resident | Traffic air pollution +5%, Mayor rating -10, more mass transit |
 | [Clean Air and Water Act](/docs/feature-guides/ordinances/revised-maxis-ordinances/#clean-air-and-water-act) | Environment | 500 | 200 + 0.008 per resident | Air pollution -20%, Traffic air pollution -40%, Water pollution -50%, I-D -15%, I-HT +5%, fewer car trips |
 | [Automobile Emission Reduction Act](/docs/feature-guides/ordinances/revised-maxis-ordinances/#automobile-emission-reduction-act) | Environment | 200 | 50 + 0.004 per resident | Air pollution -5%, Traffic air pollution -10%, Health quotient (HQ) boost +2%, Mayor rating +2 |
 | [Nuclear Free Zone](/docs/feature-guides/ordinances/revised-maxis-ordinances/#nuclear-free-zone) | Environment | 0 | 50 + 0.001 per resident | I-HT -10%, I-R +5%, Mayor rating +5 |
@@ -52,6 +52,6 @@ Ordinances are city policies you enact from the Budget window. Each one has a co
 
 The pages of this section:
 
-- [Paying Parking](/docs/feature-guides/ordinances/paying-parking/), the new income ordinance.
+- [New ordinances](/docs/feature-guides/ordinances/new-ordinances/), the ordinances added by CAM.
 - [Revised Maxis ordinances](/docs/feature-guides/ordinances/revised-maxis-ordinances/), the 19 ordinances of the base game, group by group.
 - [Choosing ordinances](/docs/feature-guides/ordinances/choosing-ordinances/): which ordinance helps with which problem, and what it costs you.
