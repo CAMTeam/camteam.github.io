@@ -1,0 +1,10 @@
+name = "Colossus Addon Mod Documentation"
+license = "MIT"
+licenselink = "https://github.com/CAMTeam/camteam.github.io/blob/master/LICENSE"
+description = "The documentation of the Colossus Addon Mod (CAM) for SimCity 4."
+
+homepage = "https://github.com/CAMTeam"
+
+[author]
+  name = "CAM Team"
+  homepage = "https://github.com/CAMTeam"

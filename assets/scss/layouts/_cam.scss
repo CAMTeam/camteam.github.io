@@ -1,0 +1,23 @@
+// CAM additions to the NAM/Doks styles.
+
+// Keep the sidebar at its width on pages with wide tables or code blocks:
+// the content column scrolls its own wide elements instead of squeezing the menu.
+@include media-breakpoint-up(xl) {
+  .docs-sidebar {
+    flex: 0 0 300px;
+  }
+}
+
+.docs-content {
+  min-width: 0;
+}
+
+.docs-content pre {
+  overflow-x: auto;
+}
+
+// Inter turns an "x" between digits into a multiplication sign. That breaks
+// hexadecimal identifiers such as 0x5C4DE350, which appear all over the docs.
+body {
+  font-feature-settings: "calt" 0;
+}

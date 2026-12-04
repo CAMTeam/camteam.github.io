@@ -1,0 +1,10 @@
+[en]
+  languageName = "English"
+  weight = 10
+  [en.params]
+    languageISO = "EN"
+    languageTag = "en-US"
+
+# To add Italian later: add an [it] block like the one above,
+# a config/_default/menus/menus.it.toml, i18n/it.yaml and *.it.md pages,
+# then set options.multilingualMode = true in params.toml.

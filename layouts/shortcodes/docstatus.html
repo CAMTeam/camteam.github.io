@@ -1,0 +1,59 @@
+{{ $status := .Get "status" -}}
+
+{{ if eq $status "outdated" -}}
+<div class="alert border border-danger border-4 alert-danger rounded-4 d-flex" role="alert">
+  <div class="w-100 text-center">
+    <span class="h4">{{ i18n "docstatus-outdated-title" }}</span><br/>
+    <span class="fs-6">{{ i18n "docstatus-outdated-text-1" }} <strong>{{ .Get "version" | default (i18n "docstatus-outdated-default-version") }}</strong>. {{ i18n "docstatus-outdated-text-2" }}</span>
+  </div>
+</div>
+{{ else if eq $status "oldcontent" -}}
+<div class="alert border border-warning border-4 alert-warning rounded-4 d-flex" role="alert">
+  <div class="w-100 text-center">
+    <span class="h4">{{ i18n "docstatus-oldcontent-title" }}</span><br/>
+    <span class="fs-6">{{ i18n "docstatus-oldcontent-text" }}</span>
+  </div>
+</div>
+{{ else if eq $status "compatibility" -}}
+<div class="alert border border-info border-4 alert-info rounded-4 d-flex" role="alert">
+  <div class="w-100 text-center">
+    <span class="h4 fw-bold text-info">{{ i18n "docstatus-compatibility-title" }}</span><br/>
+    <p class="fs-6 text-info">{{ i18n "docstatus-compatibility-text" }}</p>
+    <a href="/docs/getting-started/installing-sc4sim/#what-you-need" role="button" class="btn btn-info btn-lg text-decoration-none">{{ i18n "docstatus-compatibility-button-text" }}</a>
+  </div>
+</div>
+{{ else if eq $status "workinprogress" -}}
+<div class="alert border border-warning border-4 alert-warning rounded-4 d-flex" role="alert">
+  <div class="w-100 text-center">
+    <span class="h4 fw-bold">{{ i18n "docstatus-workinprogress-title" }}</span><br/>
+    <span class="fs-6">{{ i18n "docstatus-workinprogress-text" }}</span>
+  </div>
+</div>
+{{ else if eq $status "legacy" -}}
+<div class="alert border border-success border-4 alert-success rounded-4 d-flex" role="alert">
+  <div class="w-100 text-center">
+    <span class="h4 fw-bold">{{ i18n "docstatus-legacy-title" }}</span><br/>
+    <span class="fs-6">{{ i18n "docstatus-legacy-text" }}</span>
+  </div>
+</div>
+{{ else if eq $status "obsolete" -}}
+<div class="alert border border-danger border-4 alert-danger rounded-4 d-flex" role="alert">
+  <div class="w-100 text-center">
+    <span class="h4 fw-bold">{{ i18n "docstatus-obsolete-title" }}</span><br/>
+    <span class="fs-6">{{ i18n "docstatus-obsolete-text" }}</span>
+  </div>
+</div>
+{{ else if eq $status "untranslated" -}}
+<div class="alert border border-success border-4 alert-success rounded-4 d-flex" role="alert">
+  <div class="w-100 text-center">
+    <span class="h4 fw-bold">{{ i18n "docstatus-untranslated-title" }}</span><br/>
+    <span class="fs-6">{{ i18n "docstatus-untranslated-text" }}</span>
+  </div>
+</div>
+{{ else }}
+<div class="alert border border-warning border-4 alert-warning rounded-4 d-flex" role="alert">
+  <div class="w-100 text-center">
+    <span class="h4 fw-bold">{{ i18n "docstatus-notwritten-title" }}</span>
+  </div>
+</div>
+{{ end -}}

@@ -1,0 +1,42 @@
+{{- /*
+  Horizontal bar chart drawn with Bootstrap progress bars.
+
+  Usage:
+  {{< bars title="Pupils per school" max="1000" caption="Real values: NCES." >}}
+  Real: average US elementary | 483 | real
+  Maxis K-8 school | 500 | maxis
+  BSC Team school | 250 | bsc
+  SC4SIM school | 1,000 | sim
+  {{< /bars >}}
+
+  One bar per line: label | value | series. The value may use thousands separators
+  and decimals. Series: real (grey), maxis (green), bsc (orange), sim (teal, the site colour),
+  optional (light grey). Each bar is labelled, so the chart reads without colour.
+*/ -}}
+{{- $max := float (.Get "max") -}}
+{{- $colors := dict "real" "#9e9e9e" "maxis" "#2e7d32" "bsc" "#ef6c00" "sim" "#00838f" "optional" "#cfd8dc" -}}
+<figure class="cam-bars my-4">
+  {{- with .Get "title" }}<figcaption class="fw-bold mb-2">{{ . }}</figcaption>{{ end }}
+  {{- range split (trim .Inner "\n ") "\n" -}}
+    {{- $line := trim . " " -}}
+    {{- if $line -}}
+      {{- $parts := split $line "|" -}}
+      {{- $label := trim (index $parts 0) " " -}}
+      {{- $shown := trim (index $parts 1) " " -}}
+      {{- $value := float (replace $shown "," "") -}}
+      {{- $series := "sim" -}}
+      {{- if gt (len $parts) 2 }}{{ $series = trim (index $parts 2) " " }}{{ end -}}
+      {{- $pct := math.Min 88 (math.Max 0.5 (div (mul $value 88) $max)) -}}
+      <div class="row g-2 align-items-center mb-1">
+        <div class="col-12 col-md-5 small">{{ $label }}</div>
+        <div class="col-12 col-md-7">
+          <div class="progress" role="img" aria-label="{{ $label }}: {{ $shown }}" style="height: 1.25rem;">
+            <div class="progress-bar" style="width: {{ $pct }}%; background-color: {{ index $colors $series | default "#00838f" | safeCSS }};"></div>
+            <span class="ms-2 small align-self-center">{{ $shown }}</span>
+          </div>
+        </div>
+      </div>
+    {{- end -}}
+  {{- end }}
+  {{- with .Get "caption" }}<p class="small text-muted mt-2 mb-0">{{ . | markdownify }}</p>{{ end }}
+</figure>

@@ -1,0 +1,116 @@
+# Meta Data for SEO
+
+## Homepage
+title = "Colossus Addon Mod"
+titleSeparator = "-"
+titleAddition = "Documentation"
+description = "Documentation of the Colossus Addon Mod (CAM) for SimCity 4: RCI Controller, SC4 System Integration Module, NEON and the other CAM components."
+
+## Documentation
+docsVersion = "1"
+
+## Twitter Cards
+
+## JSON-LD
+schemaType = "Organization"
+schemaName = "CAM Team"
+schemaGitHub = "https://github.com/CAMTeam"
+schemaLocale = "en-US"
+schemaLogo = "android-chrome-512x512.png"
+schemaLogoWidth = 512
+schemaLogoHeight = 512
+schemaImage = "android-chrome-512x512.png"
+schemaImageWidth = 512
+schemaImageHeight = 512
+schemaLinkedIn = ""
+
+## Sitelinks Search Box
+siteLinksSearchBox = false
+
+## Chrome Browser
+themeColor = "#00838f"
+
+# Images
+quality = 85
+bgColor = "#fff"
+landscapePhotoWidths = [900, 800, 700, 600, 500]
+portraitPhotoWidths = [800, 700, 600, 500]
+lqipWidth = "20x"
+smallLimit = "300"
+
+# Images
+imageResponsive = true
+imageConvertTo = "webp"
+imageImageSizes = ["480","720","1080","1280","1600","2048"]
+singleSize = false
+imageAddClass = "img-fluid lazyload blur-up"
+
+### Image template
+defaultImage = "default-image.png" # put in `./assets/images/`
+fillImage = "1270x740 Center" # normalize image size
+
+# Footer
+footer = "Copyright © 2026 CAM Team. SimCity 4 is a trademark of Electronic Arts Inc. This site is not affiliated with or endorsed by EA."
+
+# Feed
+copyRight = "Copyright © 2026 CAM Team"
+
+# Alert
+alert = false
+alertDismissable = true
+# alertText = ""
+
+# Edit Page
+# repoHost [Github | Gitea | GitLab | Bitbucket | BitbucketServer ] is used for building the edit link based on git hoster
+repoHost = "GitHub"
+docsRepo = "https://github.com/CAMTeam/camteam.github.io"
+docsRepoBranch = "master"
+docsRepoSubPath = ""
+editPage = true
+lastMod = true
+
+[sections]
+  sectionNav = ["docs"]
+
+[options]
+  lazySizes = true
+  clipBoard = true
+  instantPage = true
+  flexSearch = false
+  searchSectionsShow = []
+  searchSectionsIndex = []
+  darkMode = true
+  bootStrapJs = true
+  breadCrumb = true
+  highLight = true
+  kaTex = false
+  multilingualMode = false
+  readingOptions = true
+  docsVersioning = false
+  fullWidth = true
+  navbarSticky = true
+  toTopButton = false # temporarily disabled due to bug with toTop button
+  scrollSpy = false # experimental; needs Bootstrap >= 5.2.0-beta1
+
+# lazyimg
+[lazyimg]
+  resizer = "responsive"
+  renderer = "lqip-webp"
+
+  # Resizer options:
+  lqipSize = "120x Gaussian"
+  maxSize = "1920x"
+  responsiveSizes = [ "320x", "640x", "768x", "1024x", "1366x", "1600x", "1920x" ]
+  resizeOptions = "Lanczos q95"
+
+  # Renderer options:
+  class = "img-fluid mx-auto"
+  # alt = ""
+  noscript = true
+
+  errorHandler = "warning"
+
+[menu]
+  [menu.section]
+    auto = true
+    collapsibleSidebar = true

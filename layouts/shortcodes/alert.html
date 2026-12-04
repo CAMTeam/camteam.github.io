@@ -1,0 +1,13 @@
+{{ $context := .Get "context" -}}
+
+<div class="alert text text-center border border-{{ $context }} alert-{{ $context }} border-4 rounded-4 d-flex" role="alert">
+  {{ with .Get "text"}}
+    <div class="w-100">{{ . | safeHTML }} </div>
+  {{ else }}
+    {{ with .Inner}}
+      <div class="w-100"> {{ . | markdownify}}</div>
+    {{ else }}
+      {{ errorf "No valid text variable or Inner content given"}}
+    {{ end }}
+  {{ end}}
+</div>
