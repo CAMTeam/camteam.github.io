@@ -17,7 +17,7 @@ The source of the package is at [github.com/CAMTeam/Colossus-Addon-Mod-Universal
 | `CAM/0 Universal Fixes/CAM_Universal_CAP_Fix_Vanilla.dat` | 1 | 1 Exemplar Patch cohort on the Demand Simulator |
 | `CAM/0 Universal Fixes/CAM_Universal_CAP_Fix_Radical.dat` | 1 | 1 Exemplar Patch cohort on the Demand Simulator |
 
-Version 1.0.0 ([changelog](https://github.com/CAMTeam/Colossus-Addon-Mod-Universal-Commercial-CAP-Fix/blob/staging/CHANGELOG.md)). Requirements: SimCity 4 1.1.641 and the [Resource Loading Hooks DLL](https://github.com/0xC0000054/sc4-resource-loading-hooks).
+Version 2.1.0 ([changelog](https://github.com/CAMTeam/Colossus-Addon-Mod-Universal-Commercial-CAP-Fix/blob/staging/CHANGELOG.md)). Requirements: SimCity 4 1.1.641 and the [Resource Loading Hooks DLL](https://github.com/0xC0000054/sc4-resource-loading-hooks).
 
 The pages of this section: [Source and build](/docs/tech-specs/universal-cap-fix/source-and-build/) and [CAP data](/docs/tech-specs/universal-cap-fix/cap-data/).
 

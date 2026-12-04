@@ -42,11 +42,7 @@ Install **one** of them.
 | Water pipe | 0 | 0 | -1,000 |
 | Power line | 0 | 0 | -1,000 |
 
-"Base game" is the value of the CAM-Vanilla and CAM-SPAM controllers, the same as Maxis. Values for railroad and mass transit are raised in the Radical variant of version 1.0.0.
-
-{{< alert context="warning" >}}
-**Values under review.** According to an analysis of the game code (SimCity 4 1.1.641), not yet confirmed in game, the simulation reads only some entries of the table: subway, elevated rail and monorail all use the subway value, the two highways use the elevated highway value, and the street, one-way road, water pipe and power line values seem to be ignored. See [CAP data](/docs/tech-specs/universal-cap-fix/cap-data/).
-{{< /alert >}}
+"Base game" is the value of the CAM-Vanilla and CAM-SPAM controllers, the same as Maxis. Values for railroad and mass transit are raised in the Radical variant of version 2.1.0.
 
 ## Choosing a variant
 

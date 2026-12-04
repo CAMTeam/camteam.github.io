@@ -68,7 +68,7 @@ The workflows of the repository run only for `master`, as in the [Ordinances](/d
 
 ```sh
 git checkout master && git merge staging && git push origin master
-git tag v1.0.0 && git push origin v1.0.0
+git tag v2.1.0 && git push origin v2.1.0
 ```
 
 Anyone can check a download:

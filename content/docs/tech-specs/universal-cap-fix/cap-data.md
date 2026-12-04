@@ -46,21 +46,9 @@ The values are listed in the order of the game's network types.
 
 With the fix installed, its values replace the controller's: with the CAM Controller, the Road value becomes 10000 in both variants.
 
-## How the game reads the table
-
-{{< alert context="warning" >}}
-**Static analysis, not yet confirmed in game.** The notes below come from an analysis of the code of SimCity 4 1.1.641.
-{{< /alert >}}
-
-- Only indices **0, 1, 2, 6, 7 and 11** are read. They correspond to the neighbour connection types the game counts: road, rail, highway (elevated and ground together), avenue, rapid transit (subway, elevated rail and monorail together) and dirty road.
-- For each type, the relief added to the commercial CAP (demand `0x3800`) is the weight times log2 of the number of connections of that type.
-- The street (3), water pipe (4), power line (5), elevated rail (8), monorail (9), one-way road (10) and ground highway (12) values therefore have no effect. In the Radical variant, elevated rail and monorail still get the extra relief, through the subway value (index 7).
-
-Until an in-game test confirms or corrects these notes, the package keeps all 13 values as they were designed.
-
 ## History
 
 | Version | Change |
 | --- | --- |
 | hand-made archive | Vanilla: Road 100000, the same as the CAM Controller. Radical: rail 40000, subway 30000, elevated rail 30000, monorail 40000; file named `CAM_Universal_CAP_Fix._Radical.dat`. |
-| 1.0.0 | Vanilla: Road 10000, as in the readme and the base game. Radical: rail 60000, subway, elevated rail and monorail 80000; file renamed `CAM_Universal_CAP_Fix_Radical.dat`. |
+| 2.1.0 | Vanilla: Road 10000, as in the readme and the base game. Radical: rail 60000, subway, elevated rail and monorail 80000; file renamed `CAM_Universal_CAP_Fix_Radical.dat`. |
