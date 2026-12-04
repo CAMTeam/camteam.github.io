@@ -20,7 +20,7 @@ Monthly costs are a fixed part plus a part per resident, or per simoleon of fund
 | | |
 | --- | --- |
 | Enactment cost | 500 |
-| Repeal cost | refunds 350 ([to check](/docs/tech-specs/ordinances/data-check/)) |
+| Repeal cost | 350 |
 | Monthly cost | 200 + 0.008 per resident |
 | Air pollution | -20% (x0.8) |
 | Traffic air pollution | -40% (x0.6) |
@@ -224,7 +224,7 @@ Monthly costs are a fixed part plus a part per resident, or per simoleon of fund
 | Repeal cost | 150 |
 | Monthly cost | 250 + 0.004 per resident |
 | Crime | -65% (x0.35) |
-| Flammability | x110 (probable error, see [Data check](/docs/tech-specs/ordinances/data-check/)) |
+| Flammability | +10% (x1.1) |
 | Health capacity | -10% (90) |
 | Education quotient (EQ) boost | -10% (90) |
 | Mayor rating | -20 |

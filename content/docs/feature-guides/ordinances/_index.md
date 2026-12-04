@@ -10,7 +10,7 @@ weight: 25
 url: "docs/feature-guides/ordinances/"
 ---
 
-Ordinances are city policies you enact from the Budget window. Each one has a cost when you enact it, a cost (or a refund) when you repeal it, and a monthly cost made of a fixed part plus a part that grows with your city. In return it changes pollution, crime, health, education, demand or travel habits across the whole city.
+Ordinances are city policies you enact from the Budget window. Each one has a cost when you enact it, a cost when you repeal it, and a monthly cost made of a fixed part plus a part that grows with your city. In return it changes pollution, crime, health, education, demand or travel habits across the whole city.
 
 **Colossus Addon Mod - Ordinances** revises the 19 Maxis ordinances and adds a new one, so that ordinances have a more influential role in the growth of the city: some promote development, others earn money at the expense of influence. Install it as described in [Installing the Ordinances](/docs/getting-started/installing-the-ordinances/).
 
@@ -22,7 +22,7 @@ Ordinances are city policies you enact from the Budget window. Each one has a co
 - **Travel strategy** shifts the share of residents (R$, R$$, R$$$) choosing mass transit, the car or the fastest route, in percentage points.
 
 {{< alert context="warning" >}}
-**Descriptions in game.** The in-game descriptions show enactment and repeal costs of 10 or 20 simoleons, and a few effects that differ from the real data. These pages give the values the game uses. The differences are listed in the [Data check](/docs/tech-specs/ordinances/data-check/).
+**Version 3.3.1.** These pages describe version 3.3.1, whose in-game descriptions show the values the game uses. In version 3.3.0 the descriptions showed enactment and repeal costs of 10 or 20 simoleons and a few wrong effects, Youth Curfew multiplied flammability by 110 and repealing Clean Air paid the city 350 simoleons: see the [Data check](/docs/tech-specs/ordinances/data-check/).
 {{< /alert >}}
 
 ## All ordinances
@@ -47,7 +47,7 @@ Ordinances are city policies you enact from the Budget window. Each one has a co
 | [Smoke Detector Program](/docs/feature-guides/ordinances/revised-maxis-ordinances/#smoke-detector-program) | Health, education and safety | 150 | 0 + 0.002 per resident | Flammability -50%, Health quotient (HQ) boost +2%, I-M +2% |
 | [Neighborhood Watch Program](/docs/feature-guides/ordinances/revised-maxis-ordinances/#neighborhood-watch-program) | Health, education and safety | 150 | 100 + 0.001 per resident | Crime -20% |
 | [Junior Sports Programs](/docs/feature-guides/ordinances/revised-maxis-ordinances/#junior-sports-programs) | Health, education and safety | 200 | 100 + 0.003 per simoleon of Parks funding | Crime -15%, Education quotient (EQ) boost +3% |
-| [Youth Curfew Act](/docs/feature-guides/ordinances/revised-maxis-ordinances/#youth-curfew-act) | Health, education and safety | 1,000 | 250 + 0.004 per resident | Crime -65%, Flammability x110 (probable error), Health capacity -10%, Education quotient (EQ) boost -10%, Mayor rating -20 |
+| [Youth Curfew Act](/docs/feature-guides/ordinances/revised-maxis-ordinances/#youth-curfew-act) | Health, education and safety | 1,000 | 250 + 0.004 per resident | Crime -65%, Flammability +10%, Health capacity -10%, Education quotient (EQ) boost -10%, Mayor rating -20 |
 | [Tourism Promotion Program](/docs/feature-guides/ordinances/revised-maxis-ordinances/#tourism-promotion-program) | Economy | 200 | 250 + 0.01 per simoleon of Landmarks funding | Cs$ +5%, Cs$$ +5%, Cs$$$ +5% |
 
 The pages of this section:

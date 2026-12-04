@@ -18,7 +18,7 @@ The source of the package is at [github.com/CAMTeam/Colossus-Addon-Mod-Ordinance
 | `CAM_Maxis_Ordinance_Overhaul_Mod.dat` | 19 | 19 Maxis ordinance exemplars |
 | `CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat` | 40 | 40 LTEXT: name and description of each ordinance |
 
-Version 3.3.0. Requirements: SimCity 4 1.1.641, the [Custom Ordinance Exemplar Host DLL](https://community.simtropolis.com/files/file/36860-custom-ordinance-exemplar-host-dll/) and the [Resource Loading Hooks DLL](https://github.com/0xC0000054/sc4-resource-loading-hooks).
+Version 3.3.1 ([changelog](https://github.com/CAMTeam/Colossus-Addon-Mod-Ordinances/blob/staging/CHANGELOG.md)). Requirements: SimCity 4 1.1.641, the [Custom Ordinance Exemplar Host DLL](https://community.simtropolis.com/files/file/36860-custom-ordinance-exemplar-host-dll/) and the [Resource Loading Hooks DLL](https://github.com/0xC0000054/sc4-resource-loading-hooks).
 
 The pages of this section: [Source and build](/docs/tech-specs/ordinances/source-and-build/), [Ordinance data](/docs/tech-specs/ordinances/ordinance-data/) and [Data check](/docs/tech-specs/ordinances/data-check/).
 

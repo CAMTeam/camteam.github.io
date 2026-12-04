@@ -11,7 +11,7 @@ url: "docs/tech-specs/ordinances/ordinance-data"
 toc: true
 ---
 
-Values from the source of version 3.3.0 (repository branch `master`).
+Values from the source of version 3.3.1.
 
 ## How the package changes the ordinances
 
@@ -78,7 +78,7 @@ Values as stored (simoleons; negative = paid by the city).
 | Ordinance | Enactment Income | Retractment Income | Monthly Constant Income | Monthly Income Factor |
 | --- | --- | --- | --- | --- |
 | Paying Parking | -150 | 0 | 0 | 0.015 |
-| Clean Air and Water Act | -500 | 350 | -200 | -0.008 |
+| Clean Air and Water Act | -500 | -350 | -200 | -0.008 |
 | Automobile Emission Reduction Act | -200 | -100 | -50 | -0.004 |
 | Nuclear Free Zone | 0 | -100 | -50 | -0.001 |
 | Landfill Gas Recovery Program | -200 | -50 | -20 | -0.001 |
@@ -120,5 +120,5 @@ Values as stored (simoleons; negative = paid by the city).
 | Smoke Detector Program | Flammability Effect `0.5`<br>Demand Effect:IM `1.02`<br>Health Quotient Boost Effect `102` |
 | Neighborhood Watch Program | Crime Effect `0.8` |
 | Junior Sports Programs | Crime Effect `0.85`<br>School EQ Boost Effect `103` |
-| Youth Curfew Act | Health Capacity Effect `90`<br>Crime Effect `0.35`<br>Flammability Effect `110`<br>School EQ Boost Effect `90`<br>Mayor Rating `-20` |
+| Youth Curfew Act | Health Capacity Effect `90`<br>Crime Effect `0.35`<br>Flammability Effect `1.1`<br>School EQ Boost Effect `90`<br>Mayor Rating `-20` |
 | Tourism Promotion Program | Demand Effect:Cs$ `1.05`<br>Demand Effect:Cs$$ `1.05`<br>Demand Effect:Cs$$$ `1.05` |
