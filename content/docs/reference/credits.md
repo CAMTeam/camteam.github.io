@@ -31,6 +31,7 @@ toc: true
 - **nsgomez** and the **SC4SDK contributors**: gzcom-dll. **metayeti**: mINI.
 - **caspervg**: PIM-X (whose generator code `check_pimx.py` uses) and the GitHub workflows of sc4-seamless-region; **memo33**: the attested release build of sc4-dll-actions.
 - **CorinaMarie (Cori)**: the *Shoppe* picture catalogues on Simtropolis (Terrain, Beach, Water, Side Water and Rock Shoppe), reproduced with credit in chapters 4 to 8 of the [SimCity 4 Ultimate Guide](/docs/ultimate-guide/); **Cyclone Boom**: the side water files and the format of the Side Water Shoppe, with CorinaMarie.
+- **NAM Team**: the [NAM documentation](https://www.sc4nam.com/) (MIT), on which chapter 3 of the SimCity 4 Ultimate Guide is based.
 - **Toby Ferrian**: Ferrian's Tree Shoppe on Simtropolis (CC BY 4.0), reproduced in chapter 9 of the SimCity 4 Ultimate Guide. The authors of the terrain, beach, water, rock and tree mods are named in each catalogue.
 - Everyone who contributed code, models, textures and testing over the years.
 
