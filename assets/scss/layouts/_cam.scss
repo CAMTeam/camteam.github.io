@@ -69,7 +69,7 @@ body {
 }
 
 [data-dark-mode] body a:hover {
-  color: $cam-cyan;
+  color: $cam-gold;
 }
 
 [data-dark-mode] body .docs-content table thead th {
@@ -98,4 +98,37 @@ body a:hover {
 
 [data-dark-mode] body .breadcrumb-item.active {
   color: $gray-400;
+}
+
+// AMOLED black: the dark theme on a pure black background, so OLED pixels switch off.
+[data-dark-mode][data-amoled] body {
+  background: #000;
+}
+
+[data-dark-mode][data-amoled] body .navbar,
+[data-dark-mode][data-amoled] body .offcanvas,
+[data-dark-mode][data-amoled] body .docs-sidebar,
+[data-dark-mode][data-amoled] body .dropdown-menu,
+[data-dark-mode][data-amoled] body .card,
+[data-dark-mode][data-amoled] body .modal-content,
+[data-dark-mode][data-amoled] body pre,
+[data-dark-mode][data-amoled] body code,
+[data-dark-mode][data-amoled] body .alert,
+[data-dark-mode][data-amoled] body .footer {
+  background-color: #000 !important;
+}
+
+[data-dark-mode][data-amoled] body .alert {
+  border-width: 1px;
+}
+
+[data-dark-mode][data-amoled] body table {
+  --bs-table-bg: #000;
+  --bs-table-striped-bg: #0d0d0d;
+  --bs-table-hover-bg: #140a10;
+  --bs-table-border-color: #262626;
+}
+
+[data-dark-mode][data-amoled] body .home-banner img {
+  box-shadow: 0 0 1.5rem rgba($cam-magenta, 0.35);
 }

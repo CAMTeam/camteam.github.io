@@ -1,41 +1,33 @@
+// Colour modes: light -> dark -> amoled -> light.
 const mode = document.getElementById('mode');
 
+function applyMode(theme) {
+  const root = document.documentElement;
+  const dark = theme === 'dark' || theme === 'amoled';
+  root.toggleAttribute('data-dark-mode', dark);
+  root.toggleAttribute('data-amoled', theme === 'amoled');
+  root.setAttribute('data-bs-theme', dark ? 'dark' : 'light');
+  try { localStorage.setItem('theme', theme); } catch (e) { /* ignore */ }
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', theme === 'amoled' ? '#000000' : (dark ? '#1a0f2e' : '#c81d8a'));
+}
+
+function currentMode() {
+  let theme = null;
+  try { theme = localStorage.getItem('theme'); } catch (e) { /* ignore */ }
+  return theme === 'dark' || theme === 'amoled' ? theme : 'light';
+}
+
 if (mode !== null) {
-
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
-
-    if (event.matches) {
-
-      localStorage.setItem('theme', 'dark');
-      document.documentElement.setAttribute('data-dark-mode', '');
-      document.documentElement.setAttribute('data-bs-theme', 'dark');
-
-    } else {
-
-      localStorage.setItem('theme', 'light');
-      document.documentElement.removeAttribute('data-dark-mode');
-      document.documentElement.setAttribute('data-bs-theme', 'light');
-
-    }
-
-  })
-
-  mode.addEventListener('click', () => {
-
-    document.documentElement.toggleAttribute('data-dark-mode');
-    localStorage.setItem('theme', document.documentElement.hasAttribute('data-dark-mode') ? 'dark' : 'light');
-    document.documentElement.hasAttribute('data-dark-mode') ? document.documentElement.setAttribute('data-bs-theme', 'dark') : document.documentElement.setAttribute('data-bs-theme', 'light');
-
+    // Follow the system only between light and dark; keep an explicit AMOLED choice.
+    if (currentMode() !== 'amoled') applyMode(event.matches ? 'dark' : 'light');
   });
 
-  if (localStorage.getItem('theme') === 'dark') {
+  mode.addEventListener('click', () => {
+    const next = { light: 'dark', dark: 'amoled', amoled: 'light' };
+    applyMode(next[currentMode()]);
+  });
 
-    document.documentElement.setAttribute('data-dark-mode', '');
-
-  } else {
-
-    document.documentElement.removeAttribute('data-dark-mode');
-
-  }
-
+  applyMode(currentMode());
 }

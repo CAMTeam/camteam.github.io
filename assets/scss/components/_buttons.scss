@@ -43,7 +43,23 @@ body .toggle-light {
   display: none;
 }
 
+body .toggle-amoled {
+  display: none;
+}
+
+[data-dark-mode] body .toggle-amoled {
+  display: block;
+}
+
 [data-dark-mode] body .toggle-light {
+  display: none;
+}
+
+[data-dark-mode][data-amoled] body .toggle-amoled {
+  display: none;
+}
+
+[data-dark-mode][data-amoled] body .toggle-light {
   display: block;
 }
 
