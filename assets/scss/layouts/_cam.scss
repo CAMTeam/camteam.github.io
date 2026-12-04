@@ -21,3 +21,8 @@
 body {
   font-feature-settings: "calt" 0;
 }
+
+// Long section titles in the sidebar wrap on the left, like the page links.
+.collapsible-sidebar .btn-toggle {
+  text-align: left;
+}

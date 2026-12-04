@@ -10,7 +10,7 @@ weight: 10
 url: "docs/tech-specs/sc4sim/"
 ---
 
-Exemplar properties, identifiers, Lua interfaces, data files and load-order rules that a plugin must respect to work with SC4SIM. Covers **SC4SIM.dll 1.13.0** (SIM Experimental package 4062.1102), SimCity 4 Deluxe / Rush Hour 1.1.641 (Windows). Edition: November 2026. Author: Ulisse Wolf. Based on "CAM For Dummies (Quick guide for modders)", the SC4SIM source repository and documentation (branch `staging`), New_Properties.xml-patches and SC4DataViewExtensions 1.1.
+Exemplar properties, identifiers, Lua interfaces, data files and load-order rules that a plugin must respect to work with SC4SIM. Covers **SC4SIM.dll 1.13.0** (SIM Experimental package 4062.1102), SimCity 4 Deluxe / Rush Hour 1.1.641 (Windows). Edition: November 2026. Author: Ulisse Wolf. Based on "CAM For Dummies (Quick guide for modders)", the SC4SIM source repository and documentation (branch `staging`), New_Properties.xml (CAM Version) and SC4DataViewExtensions 1.1.
 
 {{< alert context="danger" >}}
 **Important notice: general review of the CAM controllers.** The CAM Controller, the CAM-SPAM Controller and the CAM-Vanilla Controller will undergo a general review. Each controller will be compared byte by byte with the decompilation of the game (SimCity 4 1.1.641) to find every anomaly in the way it interacts with the game's simulation. Until the review is complete:
@@ -45,7 +45,7 @@ This specification is the reference for authors who want their plugins to work w
 | SimCity 4 Deluxe / Rush Hour | 1.1.641 (Windows) | Every hook checks the game version and the bytes it patches. On any other version the hooks stay off. |
 | `SC4SIM.dll` | 1.13.0 | The SIM Experimental package 4062.1102. The version is written on the first line of `SC4SIM.log`. |
 | `SC4DataViewExtensions.dll` | 1.1 or later | Dependency of the Data Views panel and of `CAM_DataView.dat` ([Data views](/docs/tech-specs/sc4sim/data-views/)). Buttons created at run time for data views of other plugins, and the zone desirability legends, need the version of pull request #1 (UlisseWolf/sc4-data-view-extensions). |
-| New_Properties.xml-patches | current | Defines every SC4SIM property for Reader and PIM-X. |
+| [New_Properties.xml (CAM Version)](/docs/tech-specs/new-properties/) | current | Defines every SC4SIM property for Reader and PIM-X. |
 
 ### Normative language
 

@@ -1,7 +1,7 @@
 ---
 title : "Building Content with PIM-X"
 description: "The SC4SIM generators of PIM-X: growth and CAM stages, submenus, styles, casinos, incinerator, water and NEON power plants."
-lead: "SC4SIM content is made with PIM-X (SC4PIM-X). This page is based on the guide \"CAM For Dummies (Quick guide for modders)\" and checked against the PIM-X source code and the generator definitions of New_Properties.xml-patches."
+lead: "SC4SIM content is made with PIM-X (SC4PIM-X). This page is based on the guide \"CAM For Dummies (Quick guide for modders)\" and checked against the PIM-X source code and the generator definitions of New_Properties.xml (CAM Version)."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
 weight: 2
@@ -18,14 +18,14 @@ The PIM-X source code is at [github.com/caspervg/SC4PIM-X](https://github.com/ca
 {{< /alert >}}
 
 {{< alert context="warning" >}}
-**Partial compatibility.** Buildings that were not generated with the `new_properties.xml` of New_Properties.xml-patches are considered partially compatible. SC4SIM does not guarantee that they work with the systems described in this specification. Fixing them (regenerating them, or adding the missing properties and occupant groups exactly as the generators do) is the responsibility of their author.
+**Partial compatibility.** Buildings that were not generated with the `new_properties.xml` of the CAM Version are considered partially compatible. SC4SIM does not guarantee that they work with the systems described in this specification. Fixing them (regenerating them, or adding the missing properties and occupant groups exactly as the generators do) is the responsibility of their author.
 {{< /alert >}}
 
 ## 3.1 PIM-X and the SC4SIM generators
 
 PIM-X has no SC4SIM logic of its own for most building types: every generator is a category of `new_properties.xml`. Dragging a model onto a category creates a building exemplar whose properties are filled from the category's formulas (model volume, lot size, wealth). The category also acts as a filter: a building is listed under a category when it has the occupant groups the category needs.
 
-- **Must:** use the `new_properties.xml` of New_Properties.xml-patches. PIM-X reads a user copy from `%APPDATA%\sc4pimx\new_properties.xml` before the copy bundled in its assets folder. The bundled copy lacks the SC4SIM generators (Deathcare, Incinerator, Specialization: Gambling and others) and the SC4SIM properties.
+- **Must:** use the `new_properties.xml` of [New_Properties.xml (CAM Version)](/docs/tech-specs/new-properties/) ([installation](/docs/tech-specs/new-properties/installation-and-use/)). PIM-X reads a user copy from `%APPDATA%\sc4pimx\new_properties.xml` before the copy bundled in its assets folder. The bundled copy lacks the SC4SIM generators (Deathcare, Incinerator, Specialization: Gambling and others) and the SC4SIM properties.
 - Restart PIM-X after replacing the file, and regenerate buildings made with an older file: a generator's formulas and properties are applied only when the exemplar is created.
 - Edit generated values only where this specification says so. Every other value is part of the SC4SIM balance.
 

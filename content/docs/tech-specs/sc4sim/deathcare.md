@@ -28,7 +28,7 @@ toc: true
 
 ## 6.3 Authoring rules
 
-- Use the New_Properties.xml-patches generators under **Hospital: Cemetery (SC4SIM Deathcare)** and **Crematorium (SC4SIM Deathcare)**. They fill the properties from the lot size, add the budget line and the submenu.
+- Use the generators of [New_Properties.xml (CAM Version)](/docs/tech-specs/new-properties/) under **Hospital: Cemetery (SC4SIM Deathcare)** and **Crematorium (SC4SIM Deathcare)**. They fill the properties from the lot size, add the budget line and the submenu.
 - **Must not** give a deathcare building the Health occupant group `0x1507`: the residential simulator counts every `0x1507` building as a hospital.
 - Deathcare buildings have no Reward group (`0x150B`). They appear only through the Submenus DLL: Cemeteries `0x5C4DD200`, Crematoria `0x5C4DD201`, in the Health menu.
 - Monthly costs go to the Deathcare budget department `0x5C4DD400` (lines `0x5C4DD401` cemeteries, `0x5C4DD402` crematoria), which needs the Custom Budget Departments DLL.

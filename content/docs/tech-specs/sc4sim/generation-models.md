@@ -11,7 +11,7 @@ url: "docs/tech-specs/sc4sim/generation-models"
 toc: true
 ---
 
-The two editions are the **SC4SIM model** of New_Properties.xml-patches ([github.com/UlisseWolf/New_Properties.xml-patches](https://github.com/UlisseWolf/New_Properties.xml-patches)) and the **BSC Team model** of [github.com/NAMTeam/New_Properties.xml](https://github.com/NAMTeam/New_Properties.xml). The comparison below was made on the two files, with the evaluation rules of the PIM-X source code. The original Maxis buildings are shown as a third reference.
+The two editions are the **SC4SIM model** of [New_Properties.xml (CAM Version)](/docs/tech-specs/new-properties/) ([github.com/CAMTeam/New_Properties.xml](https://github.com/CAMTeam/New_Properties.xml)) and the **BSC Team model** of [github.com/NAMTeam/New_Properties.xml](https://github.com/NAMTeam/New_Properties.xml). The comparison below was made on the two files, with the evaluation rules of the PIM-X source code. The original Maxis buildings are shown as a third reference.
 
 The BSC Team model was imposed on the community through the old PIM-X: its building generators used the BSC formulas, and for years it was the only advanced lot generation tool, so every modder who used it produced BSC values whether they wanted to or not. The model was flawed from the start (schools for half the pupils of a real one, plop costs lower than one month of operation, the same cost share for every power plant), and the BSC Team never explained the reasons behind its values: whatever documentation existed was lost when their private server crashed. It became a flawed standard, copied into years of plugins.
 
@@ -266,4 +266,4 @@ The SC4SIM file has none of them: every formula of its generators parses.
 - The CAM, CAM-SPAM and CAM-Vanilla controllers are balanced on the SC4SIM model. A civic or utility building made with the BSC file serves a quarter of the residents of its SC4SIM equivalent at a higher cost per resident. In an SC4SIM city it looks underpowered and expensive.
 - Growable R, C and I buildings are generated identically by both files.
 - Do not mix the two models in one release. Buildings made with the BSC file fall under the [partial compatibility rule](/docs/tech-specs/sc4sim/building-content-with-pim-x/): regenerate them with the SC4SIM file.
-- For a plain vanilla or vanilla-like project, the BSC Team README itself recommends its file; for SC4SIM projects it recommends New_Properties.xml-patches.
+- For a plain vanilla or vanilla-like project, the BSC Team README itself recommends its file; for SC4SIM projects it recommends the CAM Version.

@@ -22,8 +22,9 @@ toc: true
 - **Metarvo**: the P3 power pole models.
 - **Manuel-ito**: Maxis Renewal relots.
 - **T Wrecks, Shadowstrike and memo**: Industrial Revolution Mod.
+- **NAM Team** and **BSC Team**: the original `New_Properties.xml` the CAM Version is based on; **Maxis**: the original property definitions; **iLive**: the Reader; the authors of CAM, SPAM, Colossus Farming, ERM and NAM-MTA, whose specifications the CAM Version follows.
 - **nsgomez** and the **SC4SDK contributors**: gzcom-dll. **metayeti**: mINI.
-- **caspervg**: the GitHub workflows of sc4-seamless-region; **memo33**: the attested release build of sc4-dll-actions.
+- **caspervg**: PIM-X (whose generator code `check_pimx.py` uses) and the GitHub workflows of sc4-seamless-region; **memo33**: the attested release build of sc4-dll-actions.
 - Everyone who contributed code, models, textures and testing over the years.
 
 Thanks to the staff of Simtropolis and SC4Evermore, to the community that keeps SimCity 4 alive after more than 20 years, and to Maxis for the original game.
@@ -32,7 +33,7 @@ Thanks to the staff of Simtropolis and SC4Evermore, to the community that keeps 
 
 SC4SIM is licensed under the GNU Lesser General Public License v3.0. Ported code keeps its license: power poles (LGPL 2.1), Advanced Water Management and Remove Phantom Budget Items (MIT), Seaport Demand Cap Fix (LGPL 2.1), gzcom-dll (LGPL 2.1), mINI (MIT).
 
-SC4NEON.dll is licensed under the GNU Lesser General Public License v2.1; its third-party code keeps its own license (gzcom-dll LGPL 2.1, sc4-resource-loading-hooks MIT).
+New_Properties.xml (CAM Version) is licensed under the GNU Lesser General Public License v2.1: lots and plugins made with it may use any license. SC4NEON.dll is licensed under the GNU Lesser General Public License v2.1; its third-party code keeps its own license (gzcom-dll LGPL 2.1, sc4-resource-loading-hooks MIT).
 
 A plugin that only uses the properties, identifiers and Lua interfaces described in the [Tech Specs](/docs/tech-specs/sc4sim/) is not a derivative of SC4SIM and may use any license.
 
