@@ -55,7 +55,7 @@ In the base game only three advisors give rewards. With SC4SIM the Utilities, Tr
 
 ## Advisor notices
 
-- Underfunding and strike notices (hospitals, schools, libraries, museums, fire, police) come from CoriBoom's **Fixed Underfunded Notices**. By default they are Urgent and pop up on every difficulty level. Set `Preset=MedHigh` in `[UnderfundedNotices]` for a calmer game (see [Editing SC4SIM.ini](/docs/reference/sc4sim-ini/)).
+- Underfunding and strike notices (hospitals, schools, libraries, museums, fire, police) come from CoriBoom's **Fixed Underfunded Notices**. By default they are Urgent and pop up on every difficulty level; you can choose a calmer preset or a priority for each notice (see [Underfunded and strike notices](/docs/feature-guides/sc4sim/underfunded-and-strike-notices/)).
 - Some U-Drive-It missions and Maxis rewards have been adjusted to work with the updated buildings.
 
 Modders: see [Casino specialization](/docs/tech-specs/sc4sim/building-content-with-pim-x/#35-casino-specialization) and [Advisors, rewards and advice](/docs/tech-specs/sc4sim/advisors-rewards-and-advice/) in the Tech Specs.

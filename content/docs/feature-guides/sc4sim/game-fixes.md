@@ -4,7 +4,7 @@ description: "Bugs that Maxis shipped with the game, fixed by SC4SIM inside the 
 lead: "SC4SIM fixes several bugs that Maxis shipped with the game. The fixes work inside the game engine: no building has to be replaced and no data mod is needed."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 10
+weight: 11
 draft: false
 images: []
 url: "docs/feature-guides/sc4sim/game-fixes"
@@ -80,7 +80,7 @@ The game swapped two numbers: each seaport freight trip gave 2 points of industr
 | Problem | With SC4SIM |
 | --- | --- |
 | Nothing tells you that a fresh water pump built too far from the water produces nothing. | The query shows its real efficiency, you get a monthly warning and `ScanPumps` finds them (see [Water and garbage](/docs/feature-guides/sc4sim/water-and-garbage/)). |
-| Underfunding and strike notices are easy to miss. | The Fixed Underfunded Notices pop up with the priority you choose (see [Advisor notices](/docs/feature-guides/sc4sim/casinos-and-rewards/#advisor-notices)). |
+| Underfunding and strike notices are easy to miss. | The Fixed Underfunded Notices pop up with the priority you choose (see [Underfunded and strike notices](/docs/feature-guides/sc4sim/underfunded-and-strike-notices/)). |
 | Power lines cannot cross empty zones and farms; zoning under a line cuts it. | Lines cross empty zones and fields, and `keepwires` keeps them in place (see [Power poles and power lines](/docs/feature-guides/sc4sim/power/#power-poles-and-power-lines)). |
 
 Modders: see [Engine fixes and configuration](/docs/tech-specs/sc4sim/engine-fixes-and-configuration/) in the Tech Specs.

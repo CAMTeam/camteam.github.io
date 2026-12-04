@@ -4,7 +4,7 @@ description: "The SC4SIM model of capacities and costs, compared with Maxis, the
 lead: "Every civic and utility building has a capacity, a coverage, a monthly cost and a building cost. Those numbers are not chosen one by one: they come from a set of formulas, a \"model\", used when the building is made."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 9
+weight: 10
 draft: false
 images: []
 url: "docs/feature-guides/sc4sim/why-buildings-cost-what-they-cost"
