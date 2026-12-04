@@ -30,11 +30,15 @@ toc: true
 - **NAM Team** and **BSC Team**: the original `New_Properties.xml` the CAM Version is based on; **Maxis**: the original property definitions; **iLive**: the Reader; the authors of CAM, SPAM, Colossus Farming, ERM and NAM-MTA, whose specifications the CAM Version follows.
 - **nsgomez** and the **SC4SDK contributors**: gzcom-dll. **metayeti**: mINI.
 - **caspervg**: PIM-X (whose generator code `check_pimx.py` uses) and the GitHub workflows of sc4-seamless-region; **memo33**: the attested release build of sc4-dll-actions.
+- **CorinaMarie (Cori)**: the *Shoppe* picture catalogues on Simtropolis (Terrain, Beach, Water, Side Water and Rock Shoppe), reproduced with credit in chapters 4 to 8 of the [SimCity 4 Ultimate Guide](/docs/ultimate-guide/); **Cyclone Boom**: the side water files and the format of the Side Water Shoppe, with CorinaMarie.
+- **Toby Ferrian**: Ferrian's Tree Shoppe on Simtropolis (CC BY 4.0), reproduced in chapter 9 of the SimCity 4 Ultimate Guide. The authors of the terrain, beach, water, rock and tree mods are named in each catalogue.
 - Everyone who contributed code, models, textures and testing over the years.
 
 Thanks to the staff of Simtropolis and SC4Evermore, to the community that keeps SimCity 4 alive after more than 20 years, and to Maxis for the original game.
 
 ## Licensing
+
+The SimCity 4 Ultimate Guide is by Ulisse Wolf. Its catalogue chapters are not under the MIT license of the site: chapters 4 to 8 are CorinaMarie's content, which she allows anyone to use and duplicate with credit, and chapter 9 is Toby Ferrian's content under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license. Their pictures stay on Simtropolis.
 
 SC4SIM is licensed under the GNU Lesser General Public License v3.0. Ported code keeps its license: power poles (LGPL 2.1), Advanced Water Management and Remove Phantom Budget Items (MIT), Seaport Demand Cap Fix (LGPL 2.1), gzcom-dll (LGPL 2.1), mINI (MIT).
 
