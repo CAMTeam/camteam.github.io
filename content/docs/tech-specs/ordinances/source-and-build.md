@@ -59,7 +59,7 @@ python tools/build_dat.py "CAM_Ordinance"  # one .dat
 python tools/make_package.py               # release-package/...
 ```
 
-The build checks every file: a malformed line, a wrong `PropCount`, a value count that does not match `Reps` or a duplicate TGI stops it with the file name and line number. The built files are not compressed and have no directory entry, so they are larger than the released files of version 3.3, which Reader saved compressed; their entries are byte-identical. The released `CAM_Maxis_Ordinance_Overhaul_Mod.dat` 3.3 contained three entries twice (Clean Air, Carpool Incentive, Car Smogging), with identical content: the source stores them once.
+The build checks every file: a malformed line, a wrong `PropCount`, a value count that does not match `Reps` or a duplicate TGI stops it with the file name and line number. The built files are not compressed and have no directory entry, so they are larger than the released files of version 3.3, which Reader saved compressed; their entries are byte-identical.
 
 ## Releases
 

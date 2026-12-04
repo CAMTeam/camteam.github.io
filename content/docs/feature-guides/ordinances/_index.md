@@ -21,8 +21,8 @@ Ordinances are city policies you enact from the Budget window. Each one has a co
 - **Mayor rating** is added to your rating for as long as the ordinance is in force.
 - **Travel strategy** shifts the share of residents (R$, R$$, R$$$) choosing mass transit, the car or the fastest route, in percentage points.
 
-{{< alert context="warning" >}}
-**Version 3.3.1.** These pages describe version 3.3.1, whose in-game descriptions show the values the game uses. In version 3.3.0 the descriptions showed enactment and repeal costs of 10 or 20 simoleons and a few wrong effects, Youth Curfew multiplied flammability by 110 and repealing Clean Air paid the city 350 simoleons: see the [Data check](/docs/tech-specs/ordinances/data-check/).
+{{< alert context="success" >}}
+**Values in game.** The values on these pages are the ones the game uses, and the in-game descriptions show the same values.
 {{< /alert >}}
 
 ## All ordinances
