@@ -24,4 +24,6 @@ Each package holds 203 exemplars and one LTEXT. License: GNU Lesser General Publ
 **Controller review.** The controllers are being compared byte by byte with the decompiled code of SimCity 4 1.1.641. Plugins must not depend on undocumented behaviour of the controllers, nor patch or override them; anything that disagrees with the game code is treated as a defect and will be corrected.
 {{< /alert >}}
 
+The pages of this section: [Source and build](/docs/tech-specs/rci-controllers/source-and-build/), [Controller data](/docs/tech-specs/rci-controllers/controller-data/), [Data check](/docs/tech-specs/rci-controllers/data-check/) and [Education data](/docs/tech-specs/rci-controllers/education-data/).
+
 The player-side description of the three controllers is in the [RCI Controllers feature guides](/docs/feature-guides/rci-controllers/).

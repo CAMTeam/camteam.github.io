@@ -27,11 +27,13 @@ The RCI controller is the core of the Colossus Addon Mod. It holds the demand so
 | Census drives (which wealth works where) | CAM 2.1 tables | Rush Hour tables; farms 50 / 45 / 5% | Rush Hour tables |
 | Stage caps and desirability thresholds | CAM | Maxis, farms with SPAM values | Maxis |
 | Shared simulators (crime, fire, police, land value, parks, utilities, zone manager) | CAM | same as CAM | same as CAM |
+| Residential simulator (education, health) | ERM, 80% of education kept, CAM 2.1 workforce curve | ERM, 80% of education kept | ERM, 80% of education kept |
 
 The pages of this section:
 
 - **CAM Controller:** [Growth stages](/docs/feature-guides/rci-controllers/cam-growth-stages/), [Demand and workforce](/docs/feature-guides/rci-controllers/cam-demand-and-workforce/), [Stage caps and desirability](/docs/feature-guides/rci-controllers/cam-stage-caps-and-desirability/), [CAMeLots and compatibility](/docs/feature-guides/rci-controllers/camelots-and-compatibility/).
 - [CAM-SPAM Controller](/docs/feature-guides/rci-controllers/cam-spam-controller/).
 - [CAM-Vanilla Controller](/docs/feature-guides/rci-controllers/cam-vanilla-controller/).
+- **All controllers:** [Education](/docs/feature-guides/rci-controllers/education/), how Sims gain and lose education and how schools shape the workforce.
 
 The CAM Controller pages are based on the CAM 2.1 manual by InvisiChem (January 2016), whose tables describe the **Extended (InvisiChem)** play style, the one the CAM Controller uses. Every value was checked against the current controller (`CAM_Controller.dat` 3.1.1): where the manual and the controller differ, the pages give the controller's value and say so.
