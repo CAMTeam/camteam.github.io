@@ -4,8 +4,8 @@ Content copyright:
 
 Copyright (c) 2026-present, CAM Team
 
-Exception: the pages marked as based on the AMPS documentation (front matter
-"amps: true", with a notice at the bottom of the page) adapt material that is
+Exception: the pages based on the AMPS documentation (front matter
+"amps: true" in their Markdown source) adapt material that is
 Copyright (c) 2024 Roberta Elder, licensed under Creative Commons
 Attribution-NonCommercial-ShareAlike (CC BY-NC-SA). Those pages are shared
 under the same CC BY-NC-SA license, not under the MIT license below.

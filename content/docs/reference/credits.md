@@ -36,6 +36,6 @@ SC4NEON.dll is licensed under the GNU Lesser General Public License v2.1; its th
 
 A plugin that only uses the properties, identifiers and Lua interfaces described in the [Tech Specs](/docs/tech-specs/sc4sim/) is not a derivative of SC4SIM and may use any license.
 
-AMPS content is © 2024 Roberta Elder under the CC BY-NC-SA Creative Commons license. The NEON pages of this site that are based on the AMPS documentation say so at the bottom, and are shared under the same license.
+AMPS content is © 2024 Roberta Elder under the CC BY-NC-SA Creative Commons license. The NEON pages of this site that are based on the AMPS documentation (Installing NEON and the NEON feature guides, except Grid Limits and Blackouts) are shared under the same license.
 
 This documentation site is built on the framework of the [Network Addon Mod documentation](https://github.com/NAMTeam/namteam.github.io) (based on Doks by Henk Verlinde), used under the MIT license.
