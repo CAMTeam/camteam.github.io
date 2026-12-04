@@ -15,6 +15,7 @@ toc: true
 
 - **Ulisse Wolf**: SC4 System Integration Module, NEON and the Colossus Addon Mod.
 - **CAM Team** and the authors of the Colossus Addon Mod: Ulisse Wolf, Tyberius06, Cyclone Boom, CorinaMarie, InvisiChem, Indisguise, BarbyW, Wouanagaine, JMyers2043, Shoreman905, Rayden, MAS71, Jplumbley, Andreas, Callagrafx, Tropod, RippleJet, Tag one, Memo33, Dragonsteincole, xBlaze89x, paeng and Pegasus. **RippleJet** created the original CAM; **InvisiChem** wrote CAM 2.1 and its manual (January 2016), on which the CAM Controller pages are based; **BarbyW** created most of the original CAMeLots; **Wouanagaine** made the X-Tool; **Z** developed the double capacity bug fix. The CAM 2.1 manual also thanks FrankU, CasperVG, Vortext, Tarkus and M4346.
+- **MasterDwaine**: the Ordinance Overhaul Mod, on which the revised Maxis ordinances of Colossus Addon Mod - Ordinances are based.
 - **xBlaze89x**: the Education Realism Mod (ERM) and the education study the residential simulator of the controllers and the [Education](/docs/feature-guides/rci-controllers/education/) pages are based on.
 - **PEG Productions (SimPeg, Pegasus)**: SPAM, the SimPeg Agricultural Mod, and its documentation, on which the CAM-SPAM page is based.
 - **RobertaME (Roberta Elder)**: AMPS (Allied Municipal Power of Simtropolis), the power system NEON is derived from: the grid, the kVA ratings, the load classes, the power company buildings and the original Lua.
@@ -37,7 +38,7 @@ Thanks to the staff of Simtropolis and SC4Evermore, to the community that keeps 
 
 SC4SIM is licensed under the GNU Lesser General Public License v3.0. Ported code keeps its license: power poles (LGPL 2.1), Advanced Water Management and Remove Phantom Budget Items (MIT), Seaport Demand Cap Fix (LGPL 2.1), gzcom-dll (LGPL 2.1), mINI (MIT).
 
-The RCI Controllers source is licensed under the GNU Lesser General Public License v2.1. New_Properties.xml (CAM Version) is licensed under the GNU Lesser General Public License v2.1: lots and plugins made with it may use any license. SC4NEON.dll is licensed under the GNU Lesser General Public License v2.1; its third-party code keeps its own license (gzcom-dll LGPL 2.1, sc4-resource-loading-hooks MIT).
+The RCI Controllers source and Colossus Addon Mod - Ordinances are licensed under the GNU Lesser General Public License v2.1. New_Properties.xml (CAM Version) is licensed under the GNU Lesser General Public License v2.1: lots and plugins made with it may use any license. SC4NEON.dll is licensed under the GNU Lesser General Public License v2.1; its third-party code keeps its own license (gzcom-dll LGPL 2.1, sc4-resource-loading-hooks MIT).
 
 A plugin that only uses the properties, identifiers and Lua interfaces described in the [Tech Specs](/docs/tech-specs/sc4sim/) is not a derivative of SC4SIM and may use any license.
 

@@ -16,7 +16,7 @@ url: "components/"
 | **NEON** | The power grid: load classes (base, intermediate, peak), transformers, distribution substations and transmission stations, power company buildings, rewards from the Utilities advisor, and real outages with `SC4NEON.dll`. Derived from AMPS by RobertaME. Optional download. | [Installing NEON](/docs/getting-started/installing-neon/), [Feature Guides](/docs/feature-guides/neon/), [Tech Specs](/docs/tech-specs/neon/) |
 | **New_Properties.xml (CAM Version)** | The property definitions, occupant groups and lot generators for PIM-X and iLive Reader, with the balanced civic and utility model of CAM and SC4SIM. For lot makers. | [Tech Specs](/docs/tech-specs/new-properties/) |
 | **Specialization Casino** | The casino reward chain after the Maxis Casino (The Sterling Spire, Galaxy, Treasure Island, Stardust) and the CSI Lab. Optional download. | [Casinos and rewards](/docs/feature-guides/sc4sim/casinos-and-rewards/) |
-| **Ordinances** | New city ordinances for CAM. | Coming soon. |
+| **Ordinances** | Revises the 19 Maxis ordinances (costs and effects, based on the Ordinance Overhaul Mod by MasterDwaine) and adds new ones, starting with Paying Parking, an income ordinance. A dependency for CAM players; it also works with SPAM and the vanilla game. Needs the Custom Ordinance Exemplar Host DLL and the Resource Loading Hooks DLL. | [Installing](/docs/getting-started/installing-the-ordinances/), [Feature Guides](/docs/feature-guides/ordinances/), [Tech Specs](/docs/tech-specs/ordinances/) |
 
 {{< alert context="warning" >}}
 **Controller review.** The CAM Controller, the CAM-SPAM Controller and the CAM-Vanilla Controller are going through a general review: each one is compared, byte by byte, with the decompiled code of SimCity 4 1.1.641. Until the review is complete, thresholds, costs, rewards and advisor messages of the controllers may change from one release to the next. Your cities stay compatible.
@@ -30,6 +30,7 @@ url: "components/"
 | RCI Controllers source | [github.com/CAMTeam/Colossus_Addon_Mod_RCI_Controllers](https://github.com/CAMTeam/Colossus_Addon_Mod_RCI_Controllers) |
 | NEON source (SC4NEON.dll, NEON Lua) | [github.com/CAMTeam/SC4-Nex-gen-Energy-Operating-System](https://github.com/CAMTeam/SC4-Nex-gen-Energy-Operating-System) |
 | New_Properties.xml (CAM Version) | [github.com/CAMTeam/New_Properties.xml](https://github.com/CAMTeam/New_Properties.xml) |
+| Ordinances source | [github.com/CAMTeam/Colossus-Addon-Mod-Ordinances](https://github.com/CAMTeam/Colossus-Addon-Mod-Ordinances) |
 | Data View Extensions | [github.com/UlisseWolf/sc4-data-view-extensions](https://github.com/UlisseWolf/sc4-data-view-extensions) |
 | General support | [Colossus Addon Mod development and support](https://community.simtropolis.com/forums/topic/763958-colossus-addon-mod-development-and-support/) (Simtropolis) |
 | Casino specialization | [CAM Specialization Casino development and support](https://community.simtropolis.com/forums/topic/763957-cam-specialization-casino-development-and-support/) (Simtropolis) |

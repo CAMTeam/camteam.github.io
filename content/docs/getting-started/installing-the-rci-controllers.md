@@ -29,7 +29,7 @@ The full comparison is in [Choosing a controller](/docs/feature-guides/rci-contr
 
 - The digital release of **SimCity 4 Deluxe (version 1.1.641)** on Windows or Linux. From version 2.5 onward, CAM works only with this version; on other systems it may malfunction and no support is given.
 - The [SC4 System Integration Module](/docs/getting-started/installing-sc4sim/): an essential dependency of CAM.
-- Recommended: [Colossus Addon Mod - Ordinances](https://community.simtropolis.com/files/file/36878-colossus-addon-mod-ordinances/), which enhances and expands the ordinances.
+- Recommended: [Colossus Addon Mod - Ordinances](/docs/getting-started/installing-the-ordinances/), which enhances and expands the ordinances.
 
 The controllers need no DLL of their own.
 
