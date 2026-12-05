@@ -65,7 +65,7 @@ NEON, the power grid component, is a separate optional download. Install it if y
 
 These files make the buildings look right (no brown boxes, no missing textures). For a full installation:
 
-- Colossus Addon Mod - Maxis Buildings Blocker (only the updated version of each Maxis building in the menus).
+- [Colossus Addon Mod - Maxis Buildings Blocker](/docs/getting-started/installing-the-maxis-buildings-blocker/) (only the updated version of each Maxis building in the menus).
 - Universal Commercial CAP Fix, Maxis Prop Names and Query Fix, Scoty Zoning Mod, Save Warning, I-R Fix.
 - BSC Common Dependencies Pack (SC4D LEX Legacy), CP's SCILT (one version only), PEG MTP Super Pack, SHK Parking Pack, NUTs Props Pack A v2, JENX-Porkie Expanded Porkie Props, Paeng Textures V104, the Maxis Parthenon and Stonehenge plugins, PEG Security Fencing Kit, Real RailWay Reskin 3rd Party Lot Support.
 - BSC No Maxis (I-D, I-M and I-HT files), loaded after `a_CAM`, so that only the new industrial lots grow.
