@@ -20,7 +20,7 @@ A terrain mod changes the textures of the ground. Some also change the cliffs (r
 
 Where a mod is available in [sc4pac](https://memo33.github.io/sc4pac/), its package is listed under **sc4pac**: install it from there, and sc4pac installs its dependencies with it. The **Download** links are for manual installation.
 
-Some mods are on both the SC4Devotion LEX and the Simtropolis STEX, with slightly different names: the two downloads are the same mod, so get only one. The LEX needs its own free account, separate from the SC4Devotion forum account.
+Some mods are on both SC4Evermore (SC4E) and the Simtropolis STEX, with slightly different names: the two downloads are the same mod, so get only one.
 
 All the pictures were taken on the same city tile, with the [Beach Extend Mod 1.0](https://community.simtropolis.com/files/file/26340-beach-extend-mod/) installed and everything else vanilla, so each one shows exactly what the mod changes. Some mods change only the terrain, others also the cliffs (rock), the beaches or the water. If a mod gives you trouble, read the readme that comes with it.
 
@@ -32,8 +32,8 @@ To build realistic maps quickly, see the map-making tutorial [C.O.R.I.M.A.P.S.](
 
 Many terrain mods below need the same two texture packs. In sc4pac both are in the package [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials), installed once for every terrain mod that needs it. For a manual installation:
 
-- CPT No3 Terrain Textures: [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=644) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16031-cpt-no3-terraintextures/)
-- CPT No4 Terrain Textures: [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=655) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16030-cpt-no4-terraintextures/)
+- CPT No3 Terrain Textures: [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16031-cpt-no3-terraintextures/)
+- CPT No4 Terrain Textures: [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16030-cpt-no4-terraintextures/)
 
 ## Catalogue
 
@@ -47,7 +47,7 @@ The game's own terrain, for comparison:
 
 **sc4pac:** [`cycledogg:painted-desert-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:painted-desert-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1639) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16036-cpt-painted-desert-terrain-mod/)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16036-cpt-painted-desert-terrain-mod/)
 
 **Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
@@ -57,7 +57,7 @@ The game's own terrain, for comparison:
 
 **sc4pac:** [`cycledogg:olympic-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:olympic-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1637) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16033-cpt-olympic-terrain-mod/)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16033-cpt-olympic-terrain-mod/)
 
 **Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
@@ -67,7 +67,7 @@ The game's own terrain, for comparison:
 
 **sc4pac:** [`cycledogg:missouri-breaks-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:missouri-breaks-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1635) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16035-cpt-missouri-breaks-terrain-mod/)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16035-cpt-missouri-breaks-terrain-mod/)
 
 **Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
@@ -77,7 +77,7 @@ The game's own terrain, for comparison:
 
 **sc4pac:** [`cycledogg:italia-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:italia-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1527)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods)
 
 **Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
@@ -87,7 +87,7 @@ The game's own terrain, for comparison:
 
 **sc4pac:** [`cycledogg:canyonlands-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:canyonlands-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=685)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods)
 
 **Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
@@ -97,7 +97,7 @@ The game's own terrain, for comparison:
 
 **sc4pac:** [`cycledogg:grand-canyon-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:grand-canyon-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=660)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods)
 
 **Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
@@ -129,7 +129,7 @@ Also known as Columbus Terrain Mod v2.0.
 
 **sc4pac:** [`cycledogg:meadowshire-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:meadowshire-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=58)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods)
 
 **Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
@@ -291,7 +291,7 @@ This is not the vanilla terrain: it rearranges the Maxis textures. See the readm
 
 ### TRK Wasco Terrain Mod (v1.0)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=3130)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/60-trk-wasco-terrain-mod-by-tarkus)
 
 **Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
@@ -315,11 +315,11 @@ Toutsimcities is in French: click **Télécharger** to download.
 
 **sc4pac:** [`gobias:sudden-valley-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:sudden-valley-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2867)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/29-gobias-sudden-valley-terrain-mod)
 
 **Dependencies:**
 
-- Sudden Valley Texture Pack A (v1.0): [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2866) (manual download)
+- Sudden Valley Texture Pack A (v1.0): [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/29-gobias-sudden-valley-terrain-mod) (manual download)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/49-25-Terrain.jpg" >}}
 
@@ -327,7 +327,7 @@ Toutsimcities is in French: click **Télécharger** to download.
 
 **sc4pac:** [`gobias:berner-oberland-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:berner-oberland-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2834)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/30-gobias-berner-oberland-terrain-mod)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/50-26-Terrain.jpg" >}}
 
@@ -335,15 +335,15 @@ Toutsimcities is in French: click **Télécharger** to download.
 
 **sc4pac:** [`lowkee33:appalachian-terrain-mod-base`](https://memo33.github.io/sc4pac/channel/?pkg=lowkee33:appalachian-terrain-mod-base)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2753)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/41-appalachian-terrain-mod-by-lowkee33)
 
 **Dependencies:**
 
-- LK Terrain Textures 01 (v1.0): [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2751) (manual download)
+- LK Terrain Textures 01 (v1.0): [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/41-appalachian-terrain-mod-by-lowkee33) (manual download)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/51-27-Terrain.jpg" >}}
 
-The same terrain mod with the full [LK_StarterSet (v1.0)](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2752) installed as well:
+The same terrain mod with the full [LK_StarterSet (v1.0)](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/41-appalachian-terrain-mod-by-lowkee33) installed as well:
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/52-27b-Terrain.jpg" >}}
 
@@ -361,7 +361,7 @@ The same terrain mod with the full [LK_StarterSet (v1.0)](https://www.sc4devotio
 
 ### NHP Palm Springs California (v1.0)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1200)
+**Download:** not available on SC4E.
 
 This is a map, but it comes with its own terrain mod.
 

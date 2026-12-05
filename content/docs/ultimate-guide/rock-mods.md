@@ -36,7 +36,7 @@ The game's own rock texture, for comparison:
 
 ### dogfight Rock Mods (v1.0)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1386)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/459-dogfight-rock-mods)
 
 **Contents:** 3 variants.
 
@@ -48,7 +48,7 @@ The game's own rock texture, for comparison:
 
 ### ENN Rock Mod Set 1 SD
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2103)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/158-enn-rock-mod-set)
 
 **Contents:** 8 variants.
 
@@ -102,13 +102,13 @@ The game's own rock texture, for comparison:
 
 ### Jeronij Maxis Rock Mod
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=34)
+**Download:** not available on SC4E.
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/17-07-Rocks.jpg" >}}
 
 ### JRJ PEG Limestone Rock Mod
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=35)
+**Download:** not available on SC4E.
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/18-08-Rocks.jpg" >}}
 
@@ -196,7 +196,7 @@ The game's own rock texture, for comparison:
 
 ### ENN Rock Mod Set 2 HD (v1.0) (HD)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2104)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/158-enn-rock-mod-set)
 
 **Contents:** 3 variants.
 
@@ -208,7 +208,7 @@ The game's own rock texture, for comparison:
 
 ### ENN Rock Mod Set 3 HD (v1.0) (HD)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2105)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/158-enn-rock-mod-set)
 
 **Contents:** 3 variants.
 
@@ -220,7 +220,7 @@ The game's own rock texture, for comparison:
 
 ### LK_StarterSet (v1.0) (HD)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2752)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/41-appalachian-terrain-mod-by-lowkee33)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/40-21-Rocks.jpg" >}}
 
@@ -228,7 +228,7 @@ The game's own rock texture, for comparison:
 
 **sc4pac:** [`gobias:sudden-valley-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:sudden-valley-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2867)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/29-gobias-sudden-valley-terrain-mod)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/41-22-Rocks.jpg" caption="Only SV Rock.dat installed" >}}
 
@@ -236,7 +236,7 @@ The game's own rock texture, for comparison:
 
 **sc4pac:** [`gobias:berner-oberland-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:berner-oberland-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2834)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/30-gobias-berner-oberland-terrain-mod)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/42-23a-Rocks.jpg" caption="Only BO Rock Mod.dat installed" >}}
 
@@ -248,7 +248,7 @@ The game's own rock texture, for comparison:
 
 ### VIP Orange Snowy rock mod (v1.0)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=3245)
+**Download:** not available on SC4E.
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/44-25-Rocks.jpg" >}}
 
@@ -262,7 +262,7 @@ The game's own rock texture, for comparison:
 
 **sc4pac:** [`cycledogg:painted-desert-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:painted-desert-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1639) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16036-cpt-painted-desert-terrain-mod/)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16036-cpt-painted-desert-terrain-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/46-27-Rocks.jpg" caption="Only CPT_C_MoabCliff.dat installed" >}}
 
@@ -270,7 +270,7 @@ The game's own rock texture, for comparison:
 
 **sc4pac:** [`cycledogg:olympic-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:olympic-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1637) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16033-cpt-olympic-terrain-mod/)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16033-cpt-olympic-terrain-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/47-28-Rocks.jpg" caption="Only CPT_C_OlympicCliff_Optional.dat installed" >}}
 
@@ -286,7 +286,7 @@ The game's own rock texture, for comparison:
 
 **sc4pac:** [`cycledogg:meadowshire-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:meadowshire-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=58)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/34-cycledogg-terrain-mods)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/49-30-Rocks.jpg" caption="Only CPT_C_MeadowshireCliff.dat installed" >}}
 
