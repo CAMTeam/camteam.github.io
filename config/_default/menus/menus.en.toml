@@ -5,6 +5,12 @@
   url = "/components/"
 
 [[main]]
+  name = "Ultimate Guide"
+  weight = 12
+  identifier = "ultimate-guide"
+  url = "/docs/ultimate-guide/"
+
+[[main]]
   name = "Getting Started"
   weight = 15
   identifier = "start"

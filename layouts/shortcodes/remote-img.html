@@ -1,0 +1,7 @@
+{{- /* An image hosted on another site (for example Simtropolis), shown as is: no download or resizing at build time. */ -}}
+<div class="text-center{{ if .Get "caption" }} mb-1{{ else }} mb-4{{ end }}">
+  <img class="img-fluid" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="{{ .Get "src" }}" alt="{{ .Get "alt" | default (.Get "caption") | default "" }}">
+</div>
+{{- with .Get "caption" }}
+<div class="text-center mb-4"><i>{{ . }}</i></div>
+{{- end }}
