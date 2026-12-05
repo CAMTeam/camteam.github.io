@@ -30,9 +30,9 @@ toc: true
 - **NAM Team** and **BSC Team**: the original `New_Properties.xml` the CAM Version is based on; **Maxis**: the original property definitions; **iLive**: the Reader; the authors of CAM, SPAM, Colossus Farming, ERM and NAM-MTA, whose specifications the CAM Version follows.
 - **nsgomez** and the **SC4SDK contributors**: gzcom-dll. **metayeti**: mINI.
 - **caspervg**: PIM-X (whose generator code `check_pimx.py` uses) and the GitHub workflows of sc4-seamless-region; **memo33**: the attested release build of sc4-dll-actions.
-- **CorinaMarie (Cori)**: the *Shoppe* picture catalogues on Simtropolis (Terrain, Beach, Water, Side Water and Rock Shoppe), reproduced with credit in chapters 4 to 8 of the [SimCity 4 Ultimate Guide](/docs/ultimate-guide/); **Cyclone Boom**: the side water files and the format of the Side Water Shoppe, with CorinaMarie.
+- **CorinaMarie (Cori)**: the *Shoppe* picture catalogues on Simtropolis (Terrain, Beach, Water, Side Water and Rock Shoppe), the source of the mod selection, pictures and side water files of chapters 4 to 8 of the [SimCity 4 Ultimate Guide](/docs/ultimate-guide/) (text rewritten); **Cyclone Boom**: the side water files and the format of the Side Water Shoppe, with CorinaMarie.
 - **NAM Team**: the [NAM documentation](https://www.sc4nam.com/) (MIT), on which chapter 3 of the SimCity 4 Ultimate Guide is based.
-- **Toby Ferrian**: Ferrian's Tree Shoppe on Simtropolis (CC BY 4.0), reproduced in chapter 9 of the SimCity 4 Ultimate Guide. The authors of the terrain, beach, water, rock and tree mods are named in each catalogue.
+- **Toby Ferrian**: [Ferrian's Tree Shoppe](https://community.simtropolis.com/forums/topic/71785-coris-tree-shoppe/) on Simtropolis (CC BY 4.0), adapted in chapter 9 of the SimCity 4 Ultimate Guide (text rewritten, dependencies mapped to sc4pac packages). The authors of the terrain, beach, water, rock and tree mods are named in each catalogue; the sc4pac package names come from the sc4pac channel.
 - Everyone who contributed code, models, textures and testing over the years.
 
 Thanks to the staff of Simtropolis and SC4Evermore, to the community that keeps SimCity 4 alive after more than 20 years, and to Maxis for the original game.
