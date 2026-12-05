@@ -82,7 +82,7 @@ The second picture of each mod shows the underwater view: the test tile has seve
 
 **sc4pac:** [`mas71:water-mods`](https://memo33.github.io/sc4pac/channel/?pkg=mas71:water-mods)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2042)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/442-mas71-water-mods)
 
 **Contents:** 5 variants.
 
@@ -228,7 +228,7 @@ This mod has more than one file: read the `Readme.html` in the download. The pic
 
 **sc4pac:** [`gobias:gobias-hd-water-packs-for-gobias-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-gobias-terrain-mods) · [`gobias:gobias-hd-water-packs-for-lowkee-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-lowkee-terrain-mods)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2839)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation)
 
 **Contents:** 3 variants.
 
@@ -244,7 +244,7 @@ Each of the three Gobias water packs has two versions, tuned for the Lowkee or f
 
 **sc4pac:** [`gobias:gobias-hd-water-packs-for-gobias-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-gobias-terrain-mods) · [`gobias:gobias-hd-water-packs-for-lowkee-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-lowkee-terrain-mods)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2842)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation)
 
 **Contents:** 3 variants. See the notes on pack 1 above.
 
@@ -258,7 +258,7 @@ Each of the three Gobias water packs has two versions, tuned for the Lowkee or f
 
 **sc4pac:** [`gobias:gobias-hd-water-packs-for-gobias-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-gobias-terrain-mods) · [`gobias:gobias-hd-water-packs-for-lowkee-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-lowkee-terrain-mods)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2849)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation)
 
 **Contents:** 3 variants. See the notes on pack 1 above.
 
@@ -270,7 +270,7 @@ Each of the three Gobias water packs has two versions, tuned for the Lowkee or f
 
 ### LK_StarterSet (v1.0)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2752)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/41-appalachian-terrain-mod-by-lowkee33)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/016/060-20-Water.jpg" >}}
 
@@ -311,7 +311,7 @@ See the readme in the download. The files combine in many ways, so the pictures 
 
 **sc4pac:** [`gobias:sudden-valley-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:sudden-valley-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2867)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/29-gobias-sudden-valley-terrain-mod)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/016/071-22-Water.jpg" caption="Only SV Water.dat installed" >}}
 
@@ -319,7 +319,7 @@ See the readme in the download. The files combine in many ways, so the pictures 
 
 **sc4pac:** [`gobias:berner-oberland-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:berner-oberland-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2834)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/30-gobias-berner-oberland-terrain-mod)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/016/072-23-Water.jpg" caption="Only BO Water and Shore Mod.dat installed" >}}
 

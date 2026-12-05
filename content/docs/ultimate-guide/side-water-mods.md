@@ -135,7 +135,7 @@ The entries follow the order of [6. Water mods](/docs/ultimate-guide/water-mods/
 
 ### 014 · Waters_100
 
-- **Water mod:** [Mas71 Water MODs - Waters_100](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2042), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
+- **Water mod:** [Mas71 Water MODs - Waters_100](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/442-mas71-water-mods), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
 - **Side water:** [Simtropolis STEX](https://community.simtropolis.com/files/file/34893-mas71-water-mod-waters_100/)
 - **Use with:** `Mas71_Waters_100.dat`
 
@@ -143,7 +143,7 @@ The entries follow the order of [6. Water mods](/docs/ultimate-guide/water-mods/
 
 ### 015 · Waters_200
 
-- **Water mod:** [Mas71 Water MODs - Waters_200](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2042), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
+- **Water mod:** [Mas71 Water MODs - Waters_200](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/442-mas71-water-mods), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
 - **Side water:** [Simtropolis STEX](https://community.simtropolis.com/files/file/34894-mas71-water-mod-waters_200/)
 - **Use with:** `Mas71_Waters_200.dat`
 
@@ -151,7 +151,7 @@ The entries follow the order of [6. Water mods](/docs/ultimate-guide/water-mods/
 
 ### 016 · Waters_300
 
-- **Water mod:** [Mas71 Water MODs - Waters_300](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2042), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
+- **Water mod:** [Mas71 Water MODs - Waters_300](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/442-mas71-water-mods), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
 - **Side water:** [Simtropolis STEX](https://community.simtropolis.com/files/file/34895-mas71-water-mod-waters_300/)
 - **Use with:** `Mas71_Waters_300.dat`
 
@@ -159,7 +159,7 @@ The entries follow the order of [6. Water mods](/docs/ultimate-guide/water-mods/
 
 ### 017 · Waters_400
 
-- **Water mod:** [Mas71 Water MODs - Waters_400](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2042), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
+- **Water mod:** [Mas71 Water MODs - Waters_400](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/442-mas71-water-mods), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
 - **Side water:** [Simtropolis STEX](https://community.simtropolis.com/files/file/34896-mas71-water-mod-waters_400/)
 - **Use with:** `Mas71_Waters_400.dat`
 
@@ -167,7 +167,7 @@ The entries follow the order of [6. Water mods](/docs/ultimate-guide/water-mods/
 
 ### 018 · Waters_500
 
-- **Water mod:** [Mas71 Water MODs - Waters_500](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2042), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
+- **Water mod:** [Mas71 Water MODs - Waters_500](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/442-mas71-water-mods), by [Mas71](https://community.simtropolis.com/profile/100352-mas71/)
 - **Side water:** [Simtropolis STEX](https://community.simtropolis.com/files/file/34897-mas71-water-mod-waters_500/)
 - **Use with:** `Mas71_Waters_500.dat`
 
@@ -424,70 +424,70 @@ It works with any choice of ShallowWater and DeepSea files. The other textures o
 
 ### 044 · GB Bodensee (side water already included)
 
-- **Water mod:** [Gobias HD Water Pack 1 - GB Bodensee](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2839), by Gobias
+- **Water mod:** [Gobias HD Water Pack 1 - GB Bodensee](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622321a1cbbca_GobiasHDWaterPack1-GBBodensee-TheirSideWater-7010b-5031.jpg.3441354c8a400f4b1a92b9d6cf071567.jpg" >}}
 
 ### 045 · GB Seto Inland Sea (side water already included)
 
-- **Water mod:** [Gobias HD Water Pack 1 - GB Seto Inland Sea](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2839), by Gobias
+- **Water mod:** [Gobias HD Water Pack 1 - GB Seto Inland Sea](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622321a62f225_GobiasHDWaterPack1-GBSetoInlandSea-TheirSideWater-7010b-5032.jpg.6c7ec3d638e487ab7064dcffb471227b.jpg" >}}
 
 ### 046 · GB Staten Island (side water already included)
 
-- **Water mod:** [Gobias HD Water Pack 1 - GB Staten Island](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2839), by Gobias
+- **Water mod:** [Gobias HD Water Pack 1 - GB Staten Island](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622321a807c8d_GobiasHDWaterPack1-GBStatenIsland-TheirSideWater-7010b-5033.jpg.ae3c88f5c75adaa4715a895989450a0e.jpg" >}}
 
 ### 047 · GB Cape Cod Bay (side water already included)
 
-- **Water mod:** [Gobias HD Water Pack 2 - GB Cape Cod Bay](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2842), by Gobias
+- **Water mod:** [Gobias HD Water Pack 2 - GB Cape Cod Bay](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622321a946cee_GobiasHDWaterPack2-GBCapeCodBay-TheirSideWater-7010b-5034.jpg.4eb9d6cbecbc024b4c0cb96d9ba56127.jpg" >}}
 
 ### 048 · GB Caribbean (side water already included)
 
-- **Water mod:** [Gobias HD Water Pack 2 - GB Caribbean](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2842), by Gobias
+- **Water mod:** [Gobias HD Water Pack 2 - GB Caribbean](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622321ab181f8_GobiasHDWaterPack2-GBCaribbean-TheirSideWater-7010b-5035.jpg.decbd245c7e6192f780b8ad7ef872d28.jpg" >}}
 
 ### 049 · GB Mississippi River (side water already included)
 
-- **Water mod:** [Gobias HD Water Pack 2 - GB Mississippi River](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2842), by Gobias
+- **Water mod:** [Gobias HD Water Pack 2 - GB Mississippi River](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622321acd404a_GobiasHDWaterPack2-GBMississippiRiver-TheirSideWater-7010b-5036.jpg.33879f744697225e727a4322b5da8b27.jpg" >}}
 
 ### 050 · GB Chicago River (side water already included)
 
-- **Water mod:** [Gobias HD Water Pack 3 - GB Chicago River](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2849), by Gobias
+- **Water mod:** [Gobias HD Water Pack 3 - GB Chicago River](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622321af41a12_GobiasHDWaterPack3-GBChicagoRiver-TheirSideWater-7010b-5037.jpg.3498c27e185ebaa295a513ba7145fddb.jpg" >}}
 
 ### 051 · GB Inside Passage (side water already included)
 
-- **Water mod:** [Gobias HD Water Pack 3 - GB Inside Passage](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2849), by Gobias
+- **Water mod:** [Gobias HD Water Pack 3 - GB Inside Passage](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622321b213a2d_GobiasHDWaterPack3-GBInsidePassage-TheirSideWater-7010b-5038.jpg.7a8fbfcedd1dc947e4759b10f0f979f0.jpg" >}}
 
 ### 052 · GB Loch Lomond (side water already included)
 
-- **Water mod:** [Gobias HD Water Pack 3 - GB Loch Lomond](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2849), by Gobias
+- **Water mod:** [Gobias HD Water Pack 3 - GB Loch Lomond](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/431-sc4d-lex-legacy-gobias-hd-water-packs-compilation), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622321b3720fe_GobiasHDWaterPack3-GBLochLomond-TheirSideWater-7010b-5039.jpg.3e94ca00dfd6dfbfa2b79d72642688cb.jpg" >}}
 
 ### 053 · StarterSet (side water already included)
 
-- **Water mod:** [LK StarterSet](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2752), by [Lowkee33](https://community.simtropolis.com/profile/190308-lowkee33/)
+- **Water mod:** [LK StarterSet](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/41-appalachian-terrain-mod-by-lowkee33), by [Lowkee33](https://community.simtropolis.com/profile/190308-lowkee33/)
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/622323a543fec_LKStarterSet-TheirSideWater-7010b-5040.jpg.f458fede23ac08fd6a866406e5a50ef0.jpg" >}}
@@ -574,14 +574,14 @@ It works with any choice of ShallowWater and DeepSea files. The other textures o
 
 ### 064 · SV Water (side water already included)
 
-- **Water mod:** [Sudden Valley Terrain Mod – SV Water](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2867), by Gobias
+- **Water mod:** [Sudden Valley Terrain Mod – SV Water](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/29-gobias-sudden-valley-terrain-mod), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 
 {{< remote-img src="https://www.simtropolis.com/objects/screens/monthly_2022_03/6223583d31935_SuddenValleyTerrainMod-SVWater-TheirSideWater-7010b-5051.jpg.5a4213fc41cff96ab34e50fed433eef5.jpg" >}}
 
 ### 065 · BO Water (side water already included)
 
-- **Water mod:** [Berner Oberland Terrain Mod – BO Water](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2834), by Gobias
+- **Water mod:** [Berner Oberland Terrain Mod – BO Water](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/30-gobias-berner-oberland-terrain-mod), by Gobias
 - **Side water:** already included in the water mod, no override needed.
 - **Optional alternative:** [Simtropolis STEX](https://community.simtropolis.com/files/file/34935-berner-oberland-terrain-mod-bo-water/)
 - **Install:** it must override the side water of `BO Water and Shore Mod.dat`: let it load after that file (for example in the same folder, with a name that sorts after it).

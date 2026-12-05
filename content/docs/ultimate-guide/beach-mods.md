@@ -110,7 +110,7 @@ All the pictures below are taken with the Beach Extend Mod installed.
 
 ### Gobias HD Beach Pack (v1.0)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2840)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/31-gobias-hd-beach-mods)
 
 **Contents:** 8 beaches, 4 tuned for the Lowkee terrains and 4 for the Gobias terrains. The pictures show the Gobias ones.
 
@@ -124,7 +124,7 @@ All the pictures below are taken with the Beach Extend Mod installed.
 
 ### LK_StarterSet (v1.0)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2752)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/41-appalachian-terrain-mod-by-lowkee33)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/21-10-Beach.jpg" caption="LK_StarterSet_Beach.dat" >}}
 
@@ -132,7 +132,7 @@ All the pictures below are taken with the Beach Extend Mod installed.
 
 **sc4pac:** [`gobias:sudden-valley-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:sudden-valley-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2867)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/29-gobias-sudden-valley-terrain-mod)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/22-11-Beach.jpg" caption="SV Beach.dat" >}}
 
@@ -140,7 +140,7 @@ All the pictures below are taken with the Beach Extend Mod installed.
 
 **sc4pac:** [`gobias:berner-oberland-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:berner-oberland-terrain)
 
-**Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2834)
+**Download:** [SC4Evermore](https://www.sc4evermore.com/index.php/downloads/download/37-terrain-mods-and-tree-controllers/30-gobias-berner-oberland-terrain-mod)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/23-12-Beach.jpg" caption="BO Beach Mod.dat" >}}
 
