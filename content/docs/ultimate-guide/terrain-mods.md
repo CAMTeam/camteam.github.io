@@ -12,27 +12,25 @@ toc: true
 
 A terrain mod changes the textures of the ground. Some also change the cliffs (rocks), the beaches and the water. It has no effect on the simulation, so choose the one you like.
 
-{{< alert context="info" >}}
-**Credits.** This catalogue is [Cori's Terrain Shoppe](https://community.simtropolis.com/forums/topic/71750-coris-terrain-shoppe/) by **CorinaMarie** (Cori) on Simtropolis, shared here with credit as she allows. CorinaMarie did not create the mods: she pictured each one on the same city tile, so you can compare them. The pictures are hosted on Simtropolis. To suggest a missing mod, post in the [original thread](https://community.simtropolis.com/forums/topic/71750-coris-terrain-shoppe/).
-{{< /alert >}}
-
 {{< alert context="warning" >}}
 **HD mods.** Mods marked HD need hardware rendering: install SC4 Graphics Options and one of the renderers of [chapter 1](/docs/ultimate-guide/configuring-simcity-4-on-modern-computers/), or the game crashes to desktop (CTD).
 {{< /alert >}}
 
 ## Before you start
 
+Where a mod is available in [sc4pac](https://memo33.github.io/sc4pac/), its package is listed under **sc4pac**: install it from there, and sc4pac installs its dependencies with it. The **Download** links are for manual installation.
+
 Some mods are on both the SC4Devotion LEX and the Simtropolis STEX, with slightly different names: the two downloads are the same mod, so get only one. The LEX needs its own free account, separate from the SC4Devotion forum account.
 
 All the pictures were taken on the same city tile, with the [Beach Extend Mod 1.0](https://community.simtropolis.com/files/file/26340-beach-extend-mod/) installed and everything else vanilla, so each one shows exactly what the mod changes. Some mods change only the terrain, others also the cliffs (rock), the beaches or the water. If a mod gives you trouble, read the readme that comes with it.
 
-The pictures were taken on a low-end system at 1280 × 1024. To improve the look on your system, see [rsc204's post](https://community.simtropolis.com/forums/topic/71750-coris-terrain-shoppe/?do=findComment&comment=1642144) in the original thread, which links a tutorial.
+The pictures were taken at a resolution of 1280 × 1024.
 
-To build realistic maps quickly, see also CorinaMarie's tutorial [C.O.R.I.M.A.P.S. - A Tutorial for SimCity 4](https://community.simtropolis.com/forums/topic/70897-corimaps-a-tutorial-for-simcity-4/).
+To build realistic maps quickly, see the map-making tutorial [C.O.R.I.M.A.P.S.](https://community.simtropolis.com/forums/topic/70897-corimaps-a-tutorial-for-simcity-4/).
 
 ## CPT No3 and No4 terrain textures
 
-Many terrain mods below need the same two texture packs. Get them once: they serve every terrain mod that lists them.
+Many terrain mods below need the same two texture packs. In sc4pac both are in the package [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials), installed once for every terrain mod that needs it. For a manual installation:
 
 - CPT No3 Terrain Textures: [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=644) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16031-cpt-no3-terraintextures/)
 - CPT No4 Terrain Textures: [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=655) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16030-cpt-no4-terraintextures/)
@@ -47,53 +45,67 @@ The game's own terrain, for comparison:
 
 ### CPT Painted Desert Terrain Mod1 (v1.0)
 
+**sc4pac:** [`cycledogg:painted-desert-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:painted-desert-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1639) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16036-cpt-painted-desert-terrain-mod/)
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/02-01-Terrain.jpg" >}}
 
 ### CPT OlympicTerrain Mod1 (v1.0)
 
+**sc4pac:** [`cycledogg:olympic-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:olympic-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1637) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16033-cpt-olympic-terrain-mod/)
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/03-02-Terrain.jpg" >}}
 
 ### CPT Missouri Breaks Terrain Mod (v1.0)
 
+**sc4pac:** [`cycledogg:missouri-breaks-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:missouri-breaks-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1635) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16035-cpt-missouri-breaks-terrain-mod/)
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/04-03-Terrain.jpg" >}}
 
 ### CPT Italia Terrain Mod (v1.0)
 
+**sc4pac:** [`cycledogg:italia-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:italia-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1527)
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/05-04-Terrain.jpg" >}}
 
 ### CPT Canyonlands Terrain Mod (v1.0)
 
+**sc4pac:** [`cycledogg:canyonlands-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:canyonlands-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=685)
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/06-05-Terrain.jpg" >}}
 
 ### CPT Grand Canyon Terrain Mod (v1.0)
 
+**sc4pac:** [`cycledogg:grand-canyon-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:grand-canyon-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=660)
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/07-06-Terrain.jpg" >}}
 
 ### Columbus Textures for jeronijs mod
+
+**sc4pac:** [`cycledogg:columbus-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:columbus-terrain)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/13804-columbus-textures-for-jeronijs-mod/)
 
@@ -103,23 +115,29 @@ Also known as Columbus Terrain Mod v1.0.
 
 ### Columbus Terrain Mod von Cycledogg
 
+**sc4pac:** [`cycledogg:columbus-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:columbus-terrain)
+
 **Download:** [SimCityPlaza](http://www.simcityplaza.de/index.php/mods/terrain-mods?download=307:columbus-terrain-mod-von-cycledogg)
 
 Also known as Columbus Terrain Mod v2.0.
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/09-08-Terrain.jpg" >}}
 
 ### Meadowshire Terrain Mod (v1.0)
 
+**sc4pac:** [`cycledogg:meadowshire-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:meadowshire-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=58)
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/10-09-Terrain.jpg" >}}
 
 ### LBT Bajio Terrain Mod 2
+
+**sc4pac:** [`heblem:bajio-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=heblem:bajio-terrain-mod)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/20590-lbt-bajio-terrain-mod/)
 
@@ -127,11 +145,15 @@ Also known as Columbus Terrain Mod v2.0.
 
 ### LBT Cumbres Terrain Mod 2
 
+**sc4pac:** [`heblem:cumbres-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=heblem:cumbres-terrain-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/20588-lbt-cumbres-terrain-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/12-11-Terrain.jpg" >}}
 
 ### LBT Yucatan Terrain Mod 2
+
+**sc4pac:** [`heblem:yucatan-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=heblem:yucatan-terrain-mod)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/20587-lbt-yucatan-terrain-mod/)
 
@@ -139,11 +161,15 @@ Also known as Columbus Terrain Mod v2.0.
 
 ### LBT Chihuahuan Terrain Mod 2
 
+**sc4pac:** [`heblem:chihuahuan-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=heblem:chihuahuan-terrain-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/20589-lbt-chihuahuan-terrain-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/14-13-Terrain.jpg" >}}
 
 ### HBS Californian Terrain Mod 1
+
+**sc4pac:** [`heblem:californian-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=heblem:californian-terrain-mod)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/22731-hbs-californian-terrain-mod/)
 
@@ -217,19 +243,23 @@ The second eight, from the Alien Terrain Pack inside the Terrain Mod Pack:
 
 ### Socorro Terrain Mod 1
 
+**sc4pac:** [`marsh:socorro-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=marsh:socorro-terrain-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/25493-socorro-terrain-mod/)
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/38-19-Terrain.jpg" >}}
 
 ### Socorro Terrain Mod [V. 2]
 
+**sc4pac:** [`marsh:socorro-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=marsh:socorro-terrain-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/25526-socorro-terrain-mod-v-2/)
 
 **Contents:** 2 variants.
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/39-20a-Terrain.jpg" caption="Dry Coasts" >}}
 
@@ -263,35 +293,39 @@ This is not the vanilla terrain: it rearranges the Maxis textures. See the readm
 
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=3130)
 
-**Dependencies:** the [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures).
+**Dependencies:** [`cycledogg:terrain-essentials`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:terrain-essentials) (see [CPT No3 and No4 terrain textures](#cpt-no3-and-no4-terrain-textures)).
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/47-23-Terrain.jpg" >}}
 
 ### PyreneanTerrainMod v 1.0 (HD)
 
+**sc4pac:** [`orange:pyrenean-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=orange:pyrenean-terrain-mod)
+
 **Download:** [Toutsimcities](https://www.toutsimcities.com/downloads/view/1641)
 
 **Dependencies:**
 
-- Pyrenean Texture Pack One: [Toutsimcities](https://www.toutsimcities.com/downloads/view/1637)
-- Pyrenean Texture Pack Two: [Toutsimcities](https://www.toutsimcities.com/downloads/view/1639)
-- Pyrenean Texture Pack Three: [Toutsimcities](https://www.toutsimcities.com/downloads/view/1640)
+- Pyrenean Texture Packs One, Two and Three: included in the sc4pac package. For a manual installation: [One](https://www.toutsimcities.com/downloads/view/1637) · [Two](https://www.toutsimcities.com/downloads/view/1639) · [Three](https://www.toutsimcities.com/downloads/view/1640) (Toutsimcities)
 
-Toutsimcities is in French: click **Télécharger** to download. Thanks to [rathefalcon](https://community.simtropolis.com/profile/432664-rathefalcon/) for finding the dependency links.
+Toutsimcities is in French: click **Télécharger** to download.
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/48-24-Terrain.jpg" >}}
 
 ### Sudden Valley Terrain Mod (v1.0) (HD)
 
+**sc4pac:** [`gobias:sudden-valley-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:sudden-valley-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2867)
 
 **Dependencies:**
 
-- Sudden Valley Texture Pack A (v1.0): [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2866)
+- Sudden Valley Texture Pack A (v1.0): [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2866) (manual download)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/49-25-Terrain.jpg" >}}
 
 ### Berner Oberland Terrain Mod (v1.0) (HD)
+
+**sc4pac:** [`gobias:berner-oberland-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:berner-oberland-terrain)
 
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2834)
 
@@ -299,11 +333,13 @@ Toutsimcities is in French: click **Télécharger** to download. Thanks to [rath
 
 ### LK Appalachian Terrain Mod - WINDOWS (v1.0) (HD)
 
+**sc4pac:** [`lowkee33:appalachian-terrain-mod-base`](https://memo33.github.io/sc4pac/channel/?pkg=lowkee33:appalachian-terrain-mod-base)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2753)
 
 **Dependencies:**
 
-- LK Terrain Textures 01 (v1.0): [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2751)
+- LK Terrain Textures 01 (v1.0): [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2751) (manual download)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/51-27-Terrain.jpg" >}}
 
@@ -341,11 +377,15 @@ This is a map, but it comes with its own terrain mod.
 
 ### Sahara Terrain Mod 1.0.0
 
+**sc4pac:** [`marsh:sahara-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=marsh:sahara-terrain-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/31347-sahara-terrain-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/57-32-Terrain.jpg" >}}
 
 ### VIP Terrain Mod (HD)
+
+**sc4pac:** [`vip:vip-terrain-mod-base`](https://memo33.github.io/sc4pac/channel/?pkg=vip:vip-terrain-mod-base)
 
 **Download:** [Dropbox](https://www.dropbox.com/sh/3vv8wi4jpqvjftj/AAAld2VbdWi-MctBYCiCaxi-a?dl=0) · **Author:** Cédric
 
@@ -354,7 +394,5 @@ The download is attached to [this post](https://www.sc4devotion.com/forums/index
 The VIP Terrain Mod also includes beach, rock and water mods. The picture shows all four installed:
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/018/VIP-Terrain-Mod-7010b-1921.jpg" >}}
-
-Thanks to [Indiana Joe](https://community.simtropolis.com/profile/278313-indiana-joe/) for pointing out this mod.
 
 Next: [5. Beach mods](/docs/ultimate-guide/beach-mods/).

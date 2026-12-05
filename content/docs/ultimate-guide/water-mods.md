@@ -12,23 +12,21 @@ toc: true
 
 A water mod changes the colour and the texture of the water surface. It has no effect on the simulation, so choose the one you like. Most water mods leave the sides of the water Maxis blue: fix them with [7. Side water mods](/docs/ultimate-guide/side-water-mods/).
 
-{{< alert context="info" >}}
-**Credits.** This catalogue is [Cori's Water Shoppe](https://community.simtropolis.com/forums/topic/71449-coris-water-shoppe/) by **CorinaMarie** (Cori) on Simtropolis, shared here with credit as she allows. CorinaMarie did not create the mods: she pictured each one on the same city tile, so you can compare them. The pictures are hosted on Simtropolis. To suggest a missing mod, post in the [original thread](https://community.simtropolis.com/forums/topic/71449-coris-water-shoppe/).
-{{< /alert >}}
-
 {{< alert context="warning" >}}
 **HD mods.** Mods marked HD need hardware rendering: install SC4 Graphics Options and one of the renderers of [chapter 1](/docs/ultimate-guide/configuring-simcity-4-on-modern-computers/), or the game crashes to desktop (CTD).
 {{< /alert >}}
 
 ## Before you start
 
-Many water mods leave the sides of the water Maxis blue. To match them, use the ready-made files of [7. Side water mods](/docs/ultimate-guide/side-water-mods/), or paint your own with [Cori's Side Water Alternate Paint Scheme Tutorial](https://community.simtropolis.com/forums/topic/758160-coris-side-water-alternate-paint-scheme-tutorial/).
+Where a mod is available in [sc4pac](https://memo33.github.io/sc4pac/), its package is listed under **sc4pac**: install it from there, and sc4pac installs its dependencies with it. The **Download** links are for manual installation.
+
+Many water mods leave the sides of the water Maxis blue. To match them, use the ready-made files of [7. Side water mods](/docs/ultimate-guide/side-water-mods/), or paint your own with the [side water paint scheme tutorial](https://community.simtropolis.com/forums/topic/758160-coris-side-water-alternate-paint-scheme-tutorial/).
 
 All the pictures were taken with Ennedi's HD Sandstone1 Brown rock mod installed and everything else vanilla.
 
 If a mod gives you trouble, read the readme that comes with it.
 
-To build realistic maps quickly, see also CorinaMarie's tutorial [C.O.R.I.M.A.P.S. - A Tutorial for SimCity 4](https://community.simtropolis.com/forums/topic/70897-corimaps-a-tutorial-for-simcity-4/).
+To build realistic maps quickly, see the map-making tutorial [C.O.R.I.M.A.P.S.](https://community.simtropolis.com/forums/topic/70897-corimaps-a-tutorial-for-simcity-4/).
 
 ## Catalogue
 
@@ -82,6 +80,8 @@ The second picture of each mod shows the underwater view: the test tile has seve
 
 ### Mas71 Water MODs (v1.0)
 
+**sc4pac:** [`mas71:water-mods`](https://memo33.github.io/sc4pac/channel/?pkg=mas71:water-mods)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2042)
 
 **Contents:** 5 variants.
@@ -103,6 +103,8 @@ The second picture of each mod shows the underwater view: the test tile has seve
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/016/021-04-Water.jpg" >}}
 
 ### SHK Brigantine 2.0
+
+**sc4pac:** [`shokthrpy:brigantine`](https://memo33.github.io/sc4pac/channel/?pkg=shokthrpy:brigantine)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/27272-shk-brigantine-20/)
 
@@ -168,6 +170,8 @@ The second picture of each mod shows the underwater view: the test tile has seve
 
 ### ELSHA WATERMOD
 
+**sc4pac:** [`roe99:elsha-watermod`](https://memo33.github.io/sc4pac/channel/?pkg=roe99:elsha-watermod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/24217-elsha-watermod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/016/037_132-13-Water.jpg" >}}
@@ -200,6 +204,8 @@ This mod looks very different at each zoom level.
 
 ### Ocean River MOD final 1.1
 
+**sc4pac:** [`mayorbean:ocean-river-mod`](https://memo33.github.io/sc4pac/channel/?pkg=mayorbean:ocean-river-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/11628-ocean-river-mod-final/)
 
 **Contents:** 6 files, with 4 variations each.
@@ -220,6 +226,8 @@ This mod has more than one file: read the `Readme.html` in the download. The pic
 
 ### Gobias HD Water Pack 1 (v1.0)
 
+**sc4pac:** [`gobias:gobias-hd-water-packs-for-gobias-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-gobias-terrain-mods) · [`gobias:gobias-hd-water-packs-for-lowkee-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-lowkee-terrain-mods)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2839)
 
 **Contents:** 3 variants.
@@ -234,6 +242,8 @@ Each of the three Gobias water packs has two versions, tuned for the Lowkee or f
 
 ### Gobias HD Water Pack 2 (v1.0)
 
+**sc4pac:** [`gobias:gobias-hd-water-packs-for-gobias-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-gobias-terrain-mods) · [`gobias:gobias-hd-water-packs-for-lowkee-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-lowkee-terrain-mods)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2842)
 
 **Contents:** 3 variants. See the notes on pack 1 above.
@@ -245,6 +255,8 @@ Each of the three Gobias water packs has two versions, tuned for the Lowkee or f
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/016/056-18c-Water.jpg" caption="GB Mississippi River" >}}
 
 ### Gobias HD Water Pack 3 (v1.0)
+
+**sc4pac:** [`gobias:gobias-hd-water-packs-for-gobias-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-gobias-terrain-mods) · [`gobias:gobias-hd-water-packs-for-lowkee-terrain-mods`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:gobias-hd-water-packs-for-lowkee-terrain-mods)
 
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2849)
 
@@ -297,11 +309,15 @@ See the readme in the download. The files combine in many ways, so the pictures 
 
 ### Sudden Valley Terrain Mod (v1.0)
 
+**sc4pac:** [`gobias:sudden-valley-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:sudden-valley-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2867)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/016/071-22-Water.jpg" caption="Only SV Water.dat installed" >}}
 
 ### Berner Oberland Terrain Mod (v1.0)
+
+**sc4pac:** [`gobias:berner-oberland-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:berner-oberland-terrain)
 
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2834)
 
@@ -559,6 +575,8 @@ Also available separately as [UK Water X02](https://community.simtropolis.com/fi
 
 ### VIP Terrain Mod (HD)
 
+**sc4pac:** [`vip:vip-terrain-mod-water`](https://memo33.github.io/sc4pac/channel/?pkg=vip:vip-terrain-mod-water)
+
 **Download:** [Dropbox](https://www.dropbox.com/sh/3vv8wi4jpqvjftj/AAAld2VbdWi-MctBYCiCaxi-a?dl=0) · **Author:** Cédric
 
 The download is attached to [this post](https://www.sc4devotion.com/forums/index.php?topic=217.msg535347#msg535347) on the SC4Devotion forum.
@@ -566,7 +584,5 @@ The download is attached to [this post](https://www.sc4devotion.com/forums/index
 The VIP Terrain Mod also includes terrain, beach and rock mods. The picture shows all four installed:
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/016/VIP-Water-Mod-7010b-1923.jpg" >}}
-
-Thanks to [Indiana Joe](https://community.simtropolis.com/profile/278313-indiana-joe/) for pointing out this mod.
 
 Next: [7. Side water mods](/docs/ultimate-guide/side-water-mods/).

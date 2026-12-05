@@ -12,19 +12,17 @@ toc: true
 
 A beach mod changes the textures of the shore, where land meets water. It has no effect on the simulation, so choose the one you like.
 
-{{< alert context="info" >}}
-**Credits.** This catalogue is [Cori's Beach Shoppe](https://community.simtropolis.com/forums/topic/71484-coris-beach-shoppe/) by **CorinaMarie** (Cori) on Simtropolis, shared here with credit as she allows. CorinaMarie did not create the mods: she pictured each one on the same city tile, so you can compare them. The pictures are hosted on Simtropolis. To suggest a missing mod, post in the [original thread](https://community.simtropolis.com/forums/topic/71484-coris-beach-shoppe/).
-{{< /alert >}}
-
 {{< alert context="warning" >}}
 **HD mods.** Mods marked HD need hardware rendering: install SC4 Graphics Options and one of the renderers of [chapter 1](/docs/ultimate-guide/configuring-simcity-4-on-modern-computers/), or the game crashes to desktop (CTD).
 {{< /alert >}}
 
 ## Before you start
 
+Where a mod is available in [sc4pac](https://memo33.github.io/sc4pac/), its package is listed under **sc4pac**: install it from there, and sc4pac installs its dependencies with it. The **Download** links are for manual installation.
+
 If a mod gives you trouble, read the readme that comes with it.
 
-To build realistic maps quickly, see also CorinaMarie's tutorial [C.O.R.I.M.A.P.S. - A Tutorial for SimCity 4](https://community.simtropolis.com/forums/topic/70897-corimaps-a-tutorial-for-simcity-4/).
+To build realistic maps quickly, see the map-making tutorial [C.O.R.I.M.A.P.S.](https://community.simtropolis.com/forums/topic/70897-corimaps-a-tutorial-for-simcity-4/).
 
 ## Catalogue
 
@@ -48,11 +46,15 @@ All the pictures below are taken with the Beach Extend Mod installed.
 
 ### White Gravel Beach mod
 
+**sc4pac:** [`marsh:white-gravel-beach-mod`](https://memo33.github.io/sc4pac/channel/?pkg=marsh:white-gravel-beach-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/26562-white-gravel-beach-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/04-02-Beach.jpg" >}}
 
 ### Riverside Beach Mod
+
+**sc4pac:** [`marsh:riverside-beach-mod`](https://memo33.github.io/sc4pac/channel/?pkg=marsh:riverside-beach-mod)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/26517-riverside-beach-mod/)
 
@@ -60,11 +62,15 @@ All the pictures below are taken with the Beach Extend Mod installed.
 
 ### HD White Sands Beach Mod
 
+**sc4pac:** [`marsh:hd-white-sands-beach-mod`](https://memo33.github.io/sc4pac/channel/?pkg=marsh:hd-white-sands-beach-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/26208-hd-white-sands-beach-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/06-04-Beach.jpg" >}}
 
 ### HD Sandy Beach Mod
+
+**sc4pac:** [`marsh:hd-sandy-beach-mod`](https://memo33.github.io/sc4pac/channel/?pkg=marsh:hd-sandy-beach-mod)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/26034-hd-sandy-beach-mod/)
 
@@ -124,11 +130,15 @@ All the pictures below are taken with the Beach Extend Mod installed.
 
 ### Sudden Valley Terrain Mod (v1.0)
 
+**sc4pac:** [`gobias:sudden-valley-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:sudden-valley-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2867)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/22-11-Beach.jpg" caption="SV Beach.dat" >}}
 
 ### Berner Oberland Terrain Mod (v1.0)
+
+**sc4pac:** [`gobias:berner-oberland-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:berner-oberland-terrain)
 
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2834)
 
@@ -140,7 +150,7 @@ All the pictures below are taken with the Beach Extend Mod installed.
 
 **Contents:** 9 variants.
 
-The *Foreshore* files are the textures of the beach terrain; the six *Beach* files are for ploppable beaches. Thanks to [rivit](https://community.simtropolis.com/profile/240203-rivit/) for explaining the difference.
+The *Foreshore* files are the textures of the beach terrain; the six *Beach* files are for ploppable beaches.
 
 A quick example, first with the vanilla beach terrain and a vanilla beach lot:
 
@@ -176,11 +186,15 @@ The beach terrain textures alone:
 
 ### CPT Painted Desert Terrain Mod
 
+**sc4pac:** [`cycledogg:painted-desert-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:painted-desert-terrain)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/16036-cpt-painted-desert-terrain-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/36-15-Beach.jpg" caption="Only CPT_B_MoabBeach_Optional.dat installed" >}}
 
 ### CPT Olympic Terrain Mod 1
+
+**sc4pac:** [`cycledogg:olympic-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:olympic-terrain)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/16033-cpt-olympic-terrain-mod/)
 
@@ -188,11 +202,15 @@ The beach terrain textures alone:
 
 ### CPT Missouri Breaks Terrain Mod
 
+**sc4pac:** [`cycledogg:missouri-breaks-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:missouri-breaks-terrain)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/16035-cpt-missouri-breaks-terrain-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/38-17-Beach.jpg" caption="Only CPT_B_MissouriBreaksBeach.dat installed" >}}
 
 ### Columbus Terrain Mod von Cycledogg
+
+**sc4pac:** [`cycledogg:columbus-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:columbus-terrain)
 
 **Download:** [SimCityPlaza](http://kurier.simcityplaza.de/details.php?file=165)
 
@@ -200,11 +218,15 @@ The beach terrain textures alone:
 
 ### Socorro Terrain Mod [V. 2]
 
+**sc4pac:** [`marsh:socorro-terrain-mod`](https://memo33.github.io/sc4pac/channel/?pkg=marsh:socorro-terrain-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/25526-socorro-terrain-mod-v-2/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/40-20-Beach.jpg" caption="Only &#95;beach&#95;.dat installed" >}}
 
 ### VIP Terrain Mod (HD)
+
+**sc4pac:** [`vip:vip-terrain-mod-beach`](https://memo33.github.io/sc4pac/channel/?pkg=vip:vip-terrain-mod-beach)
 
 **Download:** [Dropbox](https://www.dropbox.com/sh/3vv8wi4jpqvjftj/AAAld2VbdWi-MctBYCiCaxi-a?dl=0) · **Author:** Cédric
 
@@ -213,7 +235,5 @@ The download is attached to [this post](https://www.sc4devotion.com/forums/index
 The VIP Terrain Mod also includes terrain, rock and water mods. The picture shows all four installed:
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/017/VIP-Beach-Mod-7010b-1924.jpg" >}}
-
-Thanks to [Indiana Joe](https://community.simtropolis.com/profile/278313-indiana-joe/) for pointing out this mod.
 
 Next: [6. Water mods](/docs/ultimate-guide/water-mods/).

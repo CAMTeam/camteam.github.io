@@ -12,21 +12,19 @@ toc: true
 
 A rock mod changes the texture of cliffs and steep slopes. It has no effect on the simulation, so choose the one you like.
 
-{{< alert context="info" >}}
-**Credits.** This catalogue is [Cori's Rock Shoppe](https://community.simtropolis.com/forums/topic/71431-coris-rock-shoppe/) by **CorinaMarie** (Cori) on Simtropolis, shared here with credit as she allows. CorinaMarie did not create the mods: she pictured each one on the same city tile, so you can compare them. The pictures are hosted on Simtropolis. To suggest a missing mod, post in the [original thread](https://community.simtropolis.com/forums/topic/71431-coris-rock-shoppe/).
-{{< /alert >}}
-
 {{< alert context="warning" >}}
 **HD mods.** Mods marked HD need hardware rendering: install SC4 Graphics Options and one of the renderers of [chapter 1](/docs/ultimate-guide/configuring-simcity-4-on-modern-computers/), or the game crashes to desktop (CTD).
 {{< /alert >}}
 
 ## Before you start
 
+Where a mod is available in [sc4pac](https://memo33.github.io/sc4pac/), its package is listed under **sc4pac**: install it from there, and sc4pac installs its dependencies with it. The **Download** links are for manual installation.
+
 Everything else in the game is vanilla, so the pictures differ only in the rock mod.
 
 If a mod gives you trouble, read the readme that comes with it.
 
-To build realistic maps quickly, see also CorinaMarie's tutorial [C.O.R.I.M.A.P.S. - A Tutorial for SimCity 4](https://community.simtropolis.com/forums/topic/70897-corimaps-a-tutorial-for-simcity-4/).
+To build realistic maps quickly, see the map-making tutorial [C.O.R.I.M.A.P.S.](https://community.simtropolis.com/forums/topic/70897-corimaps-a-tutorial-for-simcity-4/).
 
 ## Catalogue
 
@@ -72,11 +70,15 @@ The game's own rock texture, for comparison:
 
 ### Tropical Mossy Rock Mod
 
+**sc4pac:** [`heblem:tropical-mossy-rock-mod`](https://memo33.github.io/sc4pac/channel/?pkg=heblem:tropical-mossy-rock-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/21682-tropical-mossy-rock-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/13-04-Rocks.jpg" >}}
 
 ### Sandy Rock Mod
+
+**sc4pac:** [`heblem:sandy-rock-mod`](https://memo33.github.io/sc4pac/channel/?pkg=heblem:sandy-rock-mod)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/21680-sandy-rock-mod/)
 
@@ -84,11 +86,15 @@ The game's own rock texture, for comparison:
 
 ### Mossy Rock Mod
 
+**sc4pac:** [`heblem:mossy-rock-mod`](https://memo33.github.io/sc4pac/channel/?pkg=heblem:mossy-rock-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/21677-mossy-rock-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/15-01-Rocks.jpg" >}}
 
 ### Grassy Rock Mod
+
+**sc4pac:** [`heblem:grassy-rock-mod`](https://memo33.github.io/sc4pac/channel/?pkg=heblem:grassy-rock-mod)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/21676-grassy-rock-mod/)
 
@@ -126,6 +132,8 @@ The game's own rock texture, for comparison:
 
 ### Sphinx Rock mod
 
+**sc4pac:** [`marsh:sphinx-rock-mod`](https://memo33.github.io/sc4pac/channel/?pkg=marsh:sphinx-rock-mod)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/26559-sphinx-rock-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/22-20-Rocks.jpg" >}}
@@ -138,11 +146,15 @@ The game's own rock texture, for comparison:
 
 ### PEG ROCK MOD II Weathered Granite
 
+**sc4pac:** [`peg:rock-mod-ii-weathered-granite`](https://memo33.github.io/sc4pac/channel/?pkg=peg:rock-mod-ii-weathered-granite)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/11815-peg-rock-mod-ii-weathered-granite/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/24-13-Rocks.jpg" >}}
 
 ### PEG ROCK MOD II Eroded Sandstone
+
+**sc4pac:** [`peg:rock-mod-ii-eroded-sandstone`](https://memo33.github.io/sc4pac/channel/?pkg=peg:rock-mod-ii-eroded-sandstone)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/11823-peg-rock-mod-ii-eroded-sandstone/)
 
@@ -150,11 +162,15 @@ The game's own rock texture, for comparison:
 
 ### PEG ROCK MOD II Golden Sandstone
 
+**sc4pac:** [`peg:rock-mod-ii-golden-sandstone`](https://memo33.github.io/sc4pac/channel/?pkg=peg:rock-mod-ii-golden-sandstone)
+
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/11822-peg-rock-mod-ii-golden-sandstone/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/26-15-Rocks.jpg" >}}
 
 ### PEG ROCK MOD II Dark Basalt
+
+**sc4pac:** [`peg:rock-mod-ii-dark-basalt`](https://memo33.github.io/sc4pac/channel/?pkg=peg:rock-mod-ii-dark-basalt)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/11814-peg-rock-mod-ii-dark-basalt/)
 
@@ -210,11 +226,15 @@ The game's own rock texture, for comparison:
 
 ### Sudden Valley Terrain Mod (v1.0) (HD)
 
+**sc4pac:** [`gobias:sudden-valley-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:sudden-valley-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2867)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/41-22-Rocks.jpg" caption="Only SV Rock.dat installed" >}}
 
 ### Berner Oberland Terrain Mod (v1.0) (HD)
+
+**sc4pac:** [`gobias:berner-oberland-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=gobias:berner-oberland-terrain)
 
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=2834)
 
@@ -240,11 +260,15 @@ The game's own rock texture, for comparison:
 
 ### CPT Painted Desert Terrain Mod1 (v1.0)
 
+**sc4pac:** [`cycledogg:painted-desert-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:painted-desert-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1639) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16036-cpt-painted-desert-terrain-mod/)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/46-27-Rocks.jpg" caption="Only CPT_C_MoabCliff.dat installed" >}}
 
 ### CPT OlympicTerrain Mod1 (v1.0)
+
+**sc4pac:** [`cycledogg:olympic-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:olympic-terrain)
 
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=1637) · [Simtropolis STEX](https://community.simtropolis.com/files/file/16033-cpt-olympic-terrain-mod/)
 
@@ -252,17 +276,23 @@ The game's own rock texture, for comparison:
 
 ### Columbus Terrain Mod von Cycledogg
 
+**sc4pac:** [`cycledogg:columbus-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:columbus-terrain)
+
 **Download:** [SimCityPlaza](http://kurier.simcityplaza.de/details.php?file=165)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/48-29-Rocks.jpg" caption="Only CPT_C_ColumbusCliff_Optional.dat installed" >}}
 
 ### Meadowshire Terrain Mod (v1.0)
 
+**sc4pac:** [`cycledogg:meadowshire-terrain`](https://memo33.github.io/sc4pac/channel/?pkg=cycledogg:meadowshire-terrain)
+
 **Download:** [SC4Devotion LEX](https://www.sc4devotion.com/csxlex/lex_filedesc.php?lotGET=58)
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/49-30-Rocks.jpg" caption="Only CPT_C_MeadowshireCliff.dat installed" >}}
 
 ### SHK HD Rock Mods (HD)
+
+**sc4pac:** [`shk:hd-rock-mod-01`](https://memo33.github.io/sc4pac/channel/?pkg=shk:hd-rock-mod-01) · [`shk:hd-rock-mod-02`](https://memo33.github.io/sc4pac/channel/?pkg=shk:hd-rock-mod-02) · [`shk:hd-rock-mod-03`](https://memo33.github.io/sc4pac/channel/?pkg=shk:hd-rock-mod-03) · [`shk:hd-rock-mod-04`](https://memo33.github.io/sc4pac/channel/?pkg=shk:hd-rock-mod-04) · [`shk:hd-rock-mod-05`](https://memo33.github.io/sc4pac/channel/?pkg=shk:hd-rock-mod-05)
 
 **Download:** [Simtropolis STEX](https://community.simtropolis.com/files/file/27655-shk-hd-rock-mods/)
 
@@ -280,6 +310,8 @@ The game's own rock texture, for comparison:
 
 ### VIP Terrain Mod (HD)
 
+**sc4pac:** [`vip:vip-terrain-mod-rock`](https://memo33.github.io/sc4pac/channel/?pkg=vip:vip-terrain-mod-rock)
+
 **Download:** [Dropbox](https://www.dropbox.com/sh/3vv8wi4jpqvjftj/AAAld2VbdWi-MctBYCiCaxi-a?dl=0) · **Author:** Cédric
 
 The download is attached to [this post](https://www.sc4devotion.com/forums/index.php?topic=217.msg535347#msg535347) on the SC4Devotion forum.
@@ -287,7 +319,5 @@ The download is attached to [this post](https://www.sc4devotion.com/forums/index
 The VIP Terrain Mod also includes terrain, beach and water mods. The picture shows all four installed:
 
 {{< remote-img src="https://www.simtropolis.com/library/images/CorinaPics/015/VIP-Rock-Mod-7010b-1922.jpg" >}}
-
-Thanks to [Indiana Joe](https://community.simtropolis.com/profile/278313-indiana-joe/) for pointing out this mod.
 
 Next: [9. Tree mods](/docs/ultimate-guide/tree-mods/).

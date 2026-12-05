@@ -56,4 +56,4 @@ All the chapters are important: together they decide the gameplay of your game. 
 | [8. Rock mods](/docs/ultimate-guide/rock-mods/) | The look of cliffs and steep slopes. |
 | [9. Tree mods](/docs/ultimate-guide/tree-mods/) | The trees of the God mode tree brush. |
 
-Chapters 4 to 8 come from the *Shoppe* threads by CorinaMarie (Cori), and chapter 9 from the *Tree Shoppe* by Toby Ferrian, on Simtropolis. See [Credits](/docs/reference/credits/).
+Sources and licences of the catalogues in chapters 4 to 9 are listed in [Credits](/docs/reference/credits/).
