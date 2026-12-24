@@ -31,7 +31,9 @@ What each ordinance does is in the [Ordinances feature guides](/docs/feature-gui
 
 The package has no models or textures, so it cannot cause brown boxes. It works with any of the three [RCI controllers](/docs/getting-started/installing-the-rci-controllers/).
 
-## Step by step
+## Manual installation
+
+{{< manual-install pkg="cam:ordinances" >}}
 
 1. Install the two DLLs listed above.
 2. Download `Colossus_Addon_Mod_-_Ordinances_V_<version>.zip` from the [releases on GitHub](https://github.com/CAMTeam/Colossus-Addon-Mod-Ordinances/releases/latest) or from [Simtropolis](https://community.simtropolis.com/files/file/36878-colossus-addon-mod-ordinances/).

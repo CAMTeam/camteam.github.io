@@ -42,7 +42,7 @@ SC4SIM also works on its own, for players who like an almost vanilla game. [Comp
 ## Where to go next
 
 1. [Requirements and Support](/docs/getting-started/requirements-and-support/): check that your game is supported.
-2. [Installation Order](/docs/getting-started/installation-order/): what to install, and in which order.
+2. [Installing with sc4pac](/docs/getting-started/install-with-sc4pac/): one package installs the suite.
 3. [Your First City with the CAM Suite](/docs/getting-started/your-first-city/): what you will notice in the game.
 
 Then read the [Feature Guides](/docs/feature-guides/) when you meet a system in your city, and the [Reference](/docs/reference/) for cheats, settings and troubleshooting. Green boxes are gameplay tips; yellow boxes are things to know before you act.

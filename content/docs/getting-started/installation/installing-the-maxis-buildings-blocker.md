@@ -31,7 +31,9 @@ No DLL is required.
 **Install it only with SC4SIM.** Without SC4SIM the blocked buildings have no CAM copy, so you could not build a library, a fire station or a power plant at all.
 {{< /alert >}}
 
-## Step by step
+## Manual installation
+
+{{< manual-install pkg="cam:maxis-buildings-blocker" >}}
 
 1. Install [SC4SIM](/docs/getting-started/installing-sc4sim/) 4.0.1 or later.
 2. Download `Colossus_Addon_Mod_-_Maxis_Buildings_Blocker_V_4.0.0.zip` from the [releases on GitHub](https://github.com/CAMTeam/Colossus-Addon-Mod-Maxis-Buildings-Blocker/releases/latest).

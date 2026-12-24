@@ -35,7 +35,9 @@ The full comparison is in [Choosing a controller](/docs/feature-guides/rci-contr
 
 The controllers need no DLL of their own.
 
-## Step by step
+## Manual installation
+
+{{< manual-install pkg="cam:colossus-addon-mod" >}}
 
 1. Download the released archive of the controller you chose, or build it from the [source](/docs/tech-specs/rci-controllers/source-and-build/).
 2. Remove any previous CAM version from your Plugins. [SC4 Cleanitol](https://community.simtropolis.com/files/file/35790-sc4-cleanitol/) is highly recommended.

@@ -28,7 +28,9 @@ Each file holds one Exemplar Patch cohort. What the two variants change is in th
 
 The package has no models or textures, so it cannot cause brown boxes. It works with any of the three [RCI controllers](/docs/getting-started/installing-the-rci-controllers/) and with non-CAM controllers.
 
-## Step by step
+## Manual installation
+
+{{< manual-install pkg="cam:universal-commercial-cap-fix" >}}
 
 1. Install the Resource Loading Hooks DLL.
 2. Download `Colossus_Addon_Mod_-_Universal_Commercial_CAP_Fix.zip` from the [releases on GitHub](https://github.com/CAMTeam/Colossus-Addon-Mod-Universal-Commercial-CAP-Fix/releases/latest), or install it with [sc4pac](https://memo33.github.io/sc4pac/).

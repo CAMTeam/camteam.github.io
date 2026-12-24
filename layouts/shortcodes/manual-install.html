@@ -1,0 +1,10 @@
+{{- /* Warning for the manual steps of a component. pkg: its sc4pac package, left out if it is not on sc4pac. */ -}}
+<div class="alert text text-center border border-warning alert-warning border-4 rounded-4 d-flex" role="alert">
+  <div class="w-100">
+  {{- with .Get "pkg" -}}
+    <strong>At your own risk.</strong> The only supported installation is <a href="/docs/getting-started/install-with-sc4pac/">with sc4pac</a> (package <a href="https://memo33.github.io/sc4pac/channel/?pkg={{ . }}"><code>{{ . }}</code></a>). If you follow the manual steps below, the CAM Team gives no support.
+  {{- else -}}
+    <strong>At your own risk.</strong> This component is not on sc4pac yet, so it can only be installed by hand, and the CAM Team gives no support for a manual installation.
+  {{- end -}}
+  </div>
+</div>

@@ -30,7 +30,9 @@ amps: true
 
 Without SC4NEON.dll the grid stays at zero, the NEON rewards stay locked and the Utilities advisor warns you that the DLL is missing.
 
-## Step by step
+## Manual installation
+
+{{< manual-install >}}
 
 1. Install NEON V 0.1.2 and the [required lots](#required-lots).
 2. Copy `SC4NEON.dll` to the top level of your Plugins folder, next to the other DLL mods (`SC4SIM.dll`, `SC4ResourceLoadingHooks.dll`, the Lua extensions).
