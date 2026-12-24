@@ -36,9 +36,9 @@ To check the game version, right-click `SimCity 4.exe` in the `Apps` folder of t
 
 SC4SIM changes the code of the game in memory, at addresses that are right only in 1.1.641. It checks the version before it applies those changes, and on any other version they stay off.
 
-## Supported CAM and SC4SIM versions
+## Supported releases: always the latest
 
-Only the **latest published release** of each component is supported. When a new release comes out, the one before it loses support automatically, with no separate notice. Before you report a problem, update and check that it is still there.
+Only the **latest published release** of CAM, SC4SIM, NEON and every other CAM component is supported. Each new release makes the earlier ones **obsolete**: they lose support automatically, with no separate notice. Before you report a problem, update and check that it is still there.
 
 These are the versions this site covers:
 
@@ -48,13 +48,19 @@ These are the versions this site covers:
 | CAM Controller | 3.1.1 |
 | CAM-SPAM Controller | 3.1.0 |
 | CAM-Vanilla Controller | 3.1.1 |
+| NEON | V 0.1.2, with `SC4NEON.dll` 0.3.4 |
+| Ordinances | 3.3.1 |
+| Universal Commercial CAP Fix | 2.1.0 |
+| Maxis Buildings Blocker | 1.0.0 |
+
+If a newer release is out, that one is supported, even when this table does not list it yet.
 
 ## When support ends automatically
 
 You cannot ask for support, whatever the problem is, when at least one of these is true:
 
 - the game is not version 1.1.641, or it is a macOS edition;
-- the CAM or SC4SIM release is not the latest one;
+- the release of the CAM component is not the latest one;
 - `SC4SIM.dll` or a CAM file was modified by someone else, or comes from an unofficial package;
 - two RCI Controllers are installed together;
 - CAM or SC4SIM runs in a remake or rewrite of the game instead of the original program.
@@ -71,13 +77,21 @@ There are two reasons.
 
 **It does not run SC4SIM.** Open City Builder is a rewrite of the game. Its [Modding page](https://github.com/codingncaffeine/Open-City-Builder/wiki/Modding) says that Windows DLL mods are not loaded as code: when it finds `SC4SIM.dll`, it turns on its own version of the features. That version follows [SC4SIM 1.4.0](https://github.com/codingncaffeine/Open-City-Builder/blob/a8aae1f893ce984c3686483338ac9917a71a9e49/native/src/app/NativeDllMods.h), so later features and fixes are missing, and the CAM Team can neither test nor correct it.
 
-**It does not credit the original authors.** SC4SIM 1.4.0 was published under the LGPL 3.0, and its power-pole code, ported from caspervg's sc4-render-services, under the LGPL 2.1. On 24 December 2026 (commit `a8aae1f`):
+**It does not properly credit the authors of the DLL mods it follows.** This is what the repository showed on 24 December 2026 (commit `a8aae1f`).
 
-- the README and the wiki name CAM and SC4SIM, but not their authors or their licenses;
-- neither Ulisse Wolf, the author of SC4SIM, nor caspervg is named anywhere in the repository;
-- [a comment in the source code](https://github.com/codingncaffeine/Open-City-Builder/blob/a8aae1f893ce984c3686483338ac9917a71a9e49/native/src/app/NativeDllMods.cpp) lists the SC4SIM repository among its references, and states that they were "read, never copied".
+*SC4SIM*, version 1.4.0, was published under the LGPL 3.0. Its power-pole code, ported from caspervg's sc4-render-services, is under the LGPL 2.1.
 
-The CAM Team considers this insufficient attribution under the LGPL, and asks the project to name the original authors, link the original repositories and state their licenses. If the credits are added, this section will be updated. The first reason still applies in that case.
+- The README and the wiki name CAM and SC4SIM, but not their authors or their licenses.
+- Neither Ulisse Wolf, the author of SC4SIM, nor caspervg is named anywhere in the repository.
+- [A comment in the source code](https://github.com/codingncaffeine/Open-City-Builder/blob/a8aae1f893ce984c3686483338ac9917a71a9e49/native/src/app/NativeDllMods.cpp) lists the SC4SIM repository among its references, and states that they were "read, never copied".
+
+*The DLL of the Network Addon Mod* (nam-dll) is published by the NAM Team under the LGPL 3.0.
+
+- The rule tables in [NetworkToolSolve.cpp](https://github.com/codingncaffeine/Open-City-Builder/blob/a8aae1f893ce984c3686483338ac9917a71a9e49/native/src/sc4/NetworkToolSolve.cpp#L852-L861) have the same values, in the same order, as those in nam-dll's [RuleEquivalence.cpp](https://github.com/NAMTeam/nam-dll/blob/2beb317a5ddc025f2e659c80d856b28b31aa34a9/src/RuleEquivalence.cpp). The hash function uses the same formula and the same constant, 66403. The two tables of substitute tiles are also the same as in [Rul2Engine.cpp](https://github.com/NAMTeam/nam-dll/blob/2beb317a5ddc025f2e659c80d856b28b31aa34a9/src/Rul2Engine.cpp).
+- The comment above that code names nam-dll and its license, but calls the result "our own code".
+- The NAM Team is not named anywhere in the repository, and nam-dll's copyright notice is not reproduced.
+
+The CAM Team considers this insufficient attribution under the LGPL. It asks the project to name the original authors, keep their copyright notices, link the original repositories and state their licenses. If this is done, this section will be updated. The first reason still applies in that case.
 
 ## Asking for support
 
