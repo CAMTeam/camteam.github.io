@@ -41,7 +41,7 @@ Thanks to the staff of Simtropolis and SC4Evermore, to the community that keeps 
 
 The SimCity 4 Ultimate Guide is by Ulisse Wolf. Its catalogue chapters are not under the MIT license of the site: chapters 4 to 8 are CorinaMarie's content, which she allows anyone to use and duplicate with credit, and chapter 9 is Toby Ferrian's content under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license. Their pictures stay on Simtropolis.
 
-SC4SIM is licensed under the GNU Lesser General Public License v3.0. Ported code keeps its license: power poles (LGPL 2.1), Advanced Water Management and Remove Phantom Budget Items (MIT), Seaport Demand Cap Fix (LGPL 2.1), gzcom-dll (LGPL 2.1), mINI (MIT).
+SC4SIM is licensed under the GNU Lesser General Public License v2.1 (v3.0 until 22 November 2026). Ported code keeps its license: power poles (LGPL 2.1), Advanced Water Management and Remove Phantom Budget Items (MIT), Seaport Demand Cap Fix (LGPL 2.1), gzcom-dll (LGPL 2.1), mINI (MIT).
 
 The RCI Controllers source, Colossus Addon Mod - Ordinances and Colossus Addon Mod - Maxis Buildings Blocker are licensed under the GNU Lesser General Public License v2.1. New_Properties.xml (CAM Version) is licensed under the GNU Lesser General Public License v2.1: lots and plugins made with it may use any license. SC4NEON.dll is licensed under the GNU Lesser General Public License v2.1; its third-party code keeps its own license (gzcom-dll LGPL 2.1, sc4-resource-loading-hooks MIT).
 

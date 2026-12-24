@@ -27,7 +27,7 @@ The full comparison is in [Choosing a controller](/docs/feature-guides/rci-contr
 
 ## What you need
 
-- The digital release of **SimCity 4 Deluxe (version 1.1.641)** on Windows or Linux. From version 2.5 onward, CAM works only with this version; on other systems it may malfunction and no support is given.
+- The digital release of **SimCity 4 Deluxe (version 1.1.641)** on Windows or Linux. From version 2.5 onward, CAM works only with this version; on other systems it may malfunction and no support is given. See [Requirements and support](/docs/getting-started/requirements-and-support/) for the supported versions.
 - The [SC4 System Integration Module](/docs/getting-started/installing-sc4sim/): an essential dependency of CAM.
 - Recommended: [Colossus Addon Mod - Ordinances](/docs/getting-started/installing-the-ordinances/), which enhances and expands the ordinances.
 - Recommended: [Colossus Addon Mod - Universal Commercial CAP Fix](/docs/getting-started/installing-the-universal-cap-fix/), which lets Real Highway and mass transit connections create commercial demand.

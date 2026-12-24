@@ -13,7 +13,7 @@ toc: true
 
 ## What you need
 
-- The digital release of **SimCity 4 Deluxe (version 1.1.641)** on Microsoft Windows or Linux. Disc versions and macOS are not supported: the DLL checks the game code and stays off on any other version.
+- The digital release of **SimCity 4 Deluxe (version 1.1.641)** on Microsoft Windows or Linux. Disc versions and macOS are not supported: the DLL checks the game code and stays off on any other version. See [Requirements and support](/docs/getting-started/requirements-and-support/) for the supported versions.
 - The DLLs and dependencies listed in [Required DLLs](#required-dlls) and [Dependencies](#dependencies).
 
 {{< alert context="warning" >}}
