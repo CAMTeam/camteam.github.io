@@ -17,7 +17,7 @@ toc: true
 - The DLLs and dependencies listed in [Required DLLs](#required-dlls) and [Dependencies](#dependencies).
 
 {{< alert context="warning" >}}
-**Experimental.** This is an Experimental release. Play it in a test region, not in the regions you care about, and keep backups of your cities.
+**Back up first.** SC4SIM changes many systems of the game. Copy your regions before you install or update it, and try it in a test region before you open the cities you care about.
 {{< /alert >}}
 
 ## Step by step
@@ -31,7 +31,7 @@ toc: true
 ### Updating from an older version
 
 - Delete `AdvancedWaterManagement.dll`, `SC4RemovePhantomBudgetItems.dll` and `SC4SeaportDemandCapFix.dll`: SC4SIM already contains them.
-- Remove the older version of the package. The `~Documents` folder of the ZIP has a Cleanitol list for nos.17's SC4 Cleanitol.
+- Remove the older version of the package. If you used the separate Experimental package, remove it too: there is now only one SC4SIM. The `~Documents` folder of the ZIP has a Cleanitol list for nos.17's SC4 Cleanitol.
 - Compare your `SC4SIM.ini` with the new one: options missing from your file use their default.
 
 ### Optional: toll booths

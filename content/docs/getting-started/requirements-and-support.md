@@ -50,7 +50,7 @@ These are the versions this site covers:
 
 | Component | Version |
 | --- | --- |
-| SC4SIM | `SC4SIM.dll` 1.13.0 |
+| SC4SIM | `SC4SIM.dll` 1.13.2 |
 | CAM Controller | 3.1.1 |
 | CAM-SPAM Controller | 3.1.1 |
 | CAM-Vanilla Controller | 3.1.1 |

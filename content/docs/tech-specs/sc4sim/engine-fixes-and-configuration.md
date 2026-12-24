@@ -18,8 +18,8 @@ toc: true
 | Trip capacity by wealth (`TripCapacityWealthFix`) | The $$ and $$$ jobs of a building are written even when they are within 10% of its $ jobs: high-tech industry, clinics, power plants and mixed lots get their $$$ commuters. No data workaround is needed, and none should be shipped. |
 | Phantom funding sliders (`FundingSliderFix`) | A mod may change the monthly cost of civic buildings already in a city: department budgets resync full funding every month, and the sliders no longer jump to 0% or 120%. |
 | Phantom budget items (`RemovePhantomBudgetItems`) | Players can remove budget lines of buildings whose plugin was uninstalled with the `RemovePhantomBudgetItems [all]` cheat. |
-| Port upgrades (`PortUpgradeFix`) | A staged seaport (BSC Functional Seaports) keeps its industrial cap relief across upgrades: the old stage's effects are removed with its own values. |
-| Seaport demand cap (`SeaportDemandCapFix`) | Industrial cap relief from seaport trips uses the industrial factor (default 20 per trip instead of 2). Balance seaport lots for the fixed formula. |
+| Port upgrades (`PortUpgradeFix`) | A staged seaport (BSC Functional Seaports) keeps its industrial cap relief across upgrades: the old stage's effects are removed with its own values, and the new stage's are added at once, at the old stage's utilisation. |
+| Seaport demand cap (`SeaportDemandCapFix`) | Industrial cap relief from seaport trips uses the industrial factor (default 20 per trip instead of 2). If a plugin already swaps the two factors in the demand simulator exemplar, SC4SIM does not change the code, because both corrections would cancel out. Balance seaport lots for the fixed formula. |
 
 The player-side description of each fix is in [Game fixes](/docs/feature-guides/sc4sim/game-fixes/).
 

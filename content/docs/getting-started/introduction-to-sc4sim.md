@@ -36,4 +36,4 @@ You build, zone and balance your budget as always, but your city now has more to
 
 [Installing SC4SIM](/docs/getting-started/installing-sc4sim/) and [Your first city](/docs/getting-started/your-first-city-with-sc4sim/) get you started. The [Feature Guides](/docs/feature-guides/sc4sim/) describe the gameplay, one system at a time: read them when you meet the system in your city. The [Reference](/docs/reference/) section has the game fixes, cheats and settings, and troubleshooting. Green boxes are gameplay tips; yellow boxes are things to know before you act.
 
-Version covered: **SC4SIM.dll 1.13.0**, SIM Experimental package 4062.1102, SimCity 4 Deluxe / Rush Hour 1.1.641 (digital release, Windows or Linux). Edition: November 2026. Author: Ulisse Wolf.
+Version covered: **SC4SIM.dll 1.13.2**, SimCity 4 Deluxe / Rush Hour 1.1.641 (digital release, Windows or Linux). Edition: December 2026. Author: Ulisse Wolf.
