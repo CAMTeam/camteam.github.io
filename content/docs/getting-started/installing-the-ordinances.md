@@ -18,6 +18,7 @@ toc: true
 | `CAM_Ordinance.dat` | The new CAM ordinance (Paying Parking) and the Exemplar Patch cohorts that apply the CAM values to the Maxis ordinances. |
 | `CAM_Maxis_Ordinance_Overhaul_Mod.dat` | The 19 revised Maxis ordinances, based on the Ordinance Overhaul Mod by MasterDwaine. |
 | `CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat` | The English names and descriptions of the ordinances. |
+| `CAM Ordinance Locale/CAM_Ordinance_Locale_<code>.dat` | The same texts in 35 other languages, new in 4.0.0. Install them all: the game shows its own language and falls back to English. Most are machine translations, and corrections are welcome. |
 
 What each ordinance does is in the [Ordinances feature guides](/docs/feature-guides/ordinances/).
 
@@ -43,4 +44,4 @@ The package has no models or textures, so it cannot cause brown boxes. It works 
 
 ## Uninstalling
 
-Repeal Paying Parking first, then save, close the game and delete the three files. Without the package, the Maxis ordinances return to their original values.
+Repeal Paying Parking first, then save, close the game and delete the files of the package. Without the package, the Maxis ordinances return to their original values.

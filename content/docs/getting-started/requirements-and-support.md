@@ -52,12 +52,13 @@ These are the versions this site covers:
 | --- | --- |
 | SC4SIM | 1.13.0 (SIM Experimental package 4062.1102) |
 | CAM Controller | 3.1.1 |
-| CAM-SPAM Controller | 3.1.0 |
+| CAM-SPAM Controller | 3.1.1 |
 | CAM-Vanilla Controller | 3.1.1 |
 | NEON | V 0.1.2, with `SC4NEON.dll` 0.3.4 |
-| Ordinances | 3.3.1 |
-| Universal Commercial CAP Fix | 2.1.0 |
-| Maxis Buildings Blocker | 1.0.0 |
+| Ordinances | 4.0.0 |
+| Universal Commercial CAP Fix | 4.0.0 |
+| Maxis Buildings Blocker | 4.0.0 |
+| Specialization Casino | 3.3.1 |
 
 If a newer release is out, that one is supported, even when this table does not list it yet.
 

@@ -16,7 +16,7 @@ toc: true
 | Controller | Version | File | Choose it if you want |
 | --- | --- | --- | --- |
 | [CAM Controller](/docs/feature-guides/rci-controllers/cam-growth-stages/) | 3.1.1 | `CAM_Controller.dat` | The full CAM simulation: residential and commercial up to stage 15, industry and farms up to stage 10, larger demand ranges, stricter growth. |
-| [CAM-SPAM Controller](/docs/feature-guides/rci-controllers/cam-spam-controller/) | 3.1.0 | `CAM_SPAM Controller.dat` | The SimPeg Agricultural Mod (SPAM) farming, with the classic Maxis RCI simulation and the CAM fixes. |
+| [CAM-SPAM Controller](/docs/feature-guides/rci-controllers/cam-spam-controller/) | 3.1.1 | `CAM_SPAM Controller.dat` | The SimPeg Agricultural Mod (SPAM) farming, with the classic Maxis RCI simulation and the CAM fixes. |
 | [CAM-Vanilla Controller](/docs/feature-guides/rci-controllers/cam-vanilla-controller/) | 3.1.1 | `CAM_Vanilla Controller.dat` | The classic Maxis growth, with the CAM fixes and without the farm changes. |
 
 The full comparison is in [Choosing a controller](/docs/feature-guides/rci-controllers/#choosing-a-controller).
