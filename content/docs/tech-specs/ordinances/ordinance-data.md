@@ -11,7 +11,7 @@ url: "docs/tech-specs/ordinances/ordinance-data"
 toc: true
 ---
 
-Values from the source of version 3.3.1.
+Values from the source of version 3.3.1; the ordinance data is the same in 4.0.0.
 
 ## How the package changes the ordinances
 

@@ -42,7 +42,7 @@ Install **one** of them.
 | Water pipe | 0 | 0 | -1,000 |
 | Power line | 0 | 0 | -1,000 |
 
-"Base game" is the value of the CAM-Vanilla and CAM-SPAM controllers, the same as Maxis. Values for railroad and mass transit are raised in the Radical variant of version 2.1.0.
+"Base game" is the value of the CAM-Vanilla and CAM-SPAM controllers, the same as Maxis. Values for railroad and mass transit are raised in the Radical variant since version 2.1.0.
 
 ## Choosing a variant
 

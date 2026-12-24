@@ -69,11 +69,15 @@ The categories are Fire, Police, Jail, Power, Education and Health. Use `all` on
 
 Staged seaports, such as the BSC Functional Seaports, raise the industrial demand cap more at every stage. Because of a bug, at every upgrade the game removed the old stage's relief using the new stage's values: after a few upgrades a port added nothing, or even reduced your industrial demand, and demolishing it took away more than it ever gave.
 
-With SC4SIM each stage takes away exactly what it gave, so a port's relief grows with its stages. Relief already lost in a saved city does not come back: the fix stops further losses. Maxis seaports have no stages and are not affected.
+With SC4SIM each stage takes away exactly what it gave, so a port's relief grows with its stages. The new stage gives its relief at once, without waiting for the next monthly update. Relief already lost in a saved city does not come back: the fix stops further losses. Maxis seaports have no stages and are not affected.
 
 ## Seaport demand cap
 
-The game swapped two numbers: each seaport freight trip gave 2 points of industrial relief and 20 of commercial relief, instead of the other way round. SC4SIM puts them back in the right place, so a busy seaport really helps your industry grow. The effect builds up over a few months. This fix comes from Nicholas Hayes's Seaport Demand Cap Fix, included in SC4SIM with his consent.
+The game swapped two numbers: each seaport freight trip gave 2 points of industrial relief and 20 of commercial relief, instead of the other way round. SC4SIM puts them back in the right place, so a busy seaport really helps your industry grow. The effect builds up over a few months.
+
+Some plugins correct the same bug with data, such as `Demand Simulator Update for Seaports.dat` of the Functional Seaports. The two corrections together would cancel out, so SC4SIM checks for this when the first city opens: if a plugin already swaps the two numbers, it leaves the game code as it is. You can keep or remove the plugin.
+
+This fix comes from Nicholas Hayes's Seaport Demand Cap Fix, included in SC4SIM with his consent.
 
 ## Other improvements
 

@@ -11,7 +11,7 @@ url: "docs/tech-specs/ordinances/data-check"
 toc: true
 ---
 
-Checked on 4 December 2026, on the text sources of version 3.3.1.
+Checked on 4 December 2026, on the text sources of version 3.3.1. The ordinance data is the same in 4.0.0.
 
 ## Results
 

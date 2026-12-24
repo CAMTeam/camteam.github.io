@@ -43,4 +43,6 @@ toc: true
 
 ## Getting help
 
+Check first that your setup is supported: see [Requirements and support](/docs/getting-started/requirements-and-support/).
+
 Post in the [Colossus Addon Mod support thread](https://community.simtropolis.com/forums/topic/763958-colossus-addon-mod-development-and-support/) on Simtropolis and attach `SC4SIM.log`, your plugin list and the steps to reproduce the problem.

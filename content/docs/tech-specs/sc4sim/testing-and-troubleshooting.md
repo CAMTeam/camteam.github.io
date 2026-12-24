@@ -16,7 +16,7 @@ toc: true
 SC4SIM writes `SC4SIM.log` next to the DLL. Check it after every test: each system reports whether it is installed, and SC4SIM refuses to patch anything it cannot verify. Typical lines:
 
 ```text
-SC4 SIM DLL 1.13.0
+SC4 SIM DLL 1.13.2
 MixedOccupancy: enabled (...)
 ManufacturingZone: zone slot 13. I-M redirect on, stage hook on, IsRCIZone on, ...
 Afterlife: run_afterlife_balance_variables registered

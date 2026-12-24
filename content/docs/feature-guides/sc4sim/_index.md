@@ -10,4 +10,4 @@ weight: 10
 url: "docs/feature-guides/sc4sim/"
 ---
 
-Player guide for **SC4SIM.dll 1.13.0** (SIM Experimental package 4062.1102), SimCity 4 Deluxe / Rush Hour 1.1.641. Edition: November 2026. Author: Ulisse Wolf. Modders: see the [SC4SIM Tech Specs](/docs/tech-specs/sc4sim/).
+Player guide for **SC4SIM.dll 1.13.2**, SimCity 4 Deluxe / Rush Hour 1.1.641. Edition: December 2026. Author: Ulisse Wolf. Modders: see the [SC4SIM Tech Specs](/docs/tech-specs/sc4sim/).

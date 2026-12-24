@@ -33,7 +33,7 @@ No DLL is required.
 ## Step by step
 
 1. Install [SC4SIM](/docs/getting-started/installing-sc4sim/) 4.0.1 or later.
-2. Download `Colossus_Addon_Mod_-_Maxis_Buildings_Blocker_V_1.0.0.zip` from the [releases on GitHub](https://github.com/CAMTeam/Colossus-Addon-Mod-Maxis-Buildings-Blocker/releases/latest).
+2. Download `Colossus_Addon_Mod_-_Maxis_Buildings_Blocker_V_4.0.0.zip` from the [releases on GitHub](https://github.com/CAMTeam/Colossus-Addon-Mod-Maxis-Buildings-Blocker/releases/latest).
 3. Extract the `900-overrides` folder of the archive into `Documents\SimCity 4\Plugins` (or the same folder of your custom Plugins location).
 4. Check that the file is at `Plugins\900-overrides\CAM\1 Blocker\CAM_Maxis_Buildings_Blocker.dat`.
 

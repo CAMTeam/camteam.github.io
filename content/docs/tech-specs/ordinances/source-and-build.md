@@ -22,7 +22,7 @@ toc: true
 │   └── Exemplar/
 ├── CAM Ordinance Locale/
 │   └── CAM_Ordinance_Locale_en/           -> a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat
-│       └── LTEXT/
+│       └── LTEXT/                         (and one folder like this for each of 35 other languages)
 ├── package/                               the readme, copied into the release archive
 ├── tools/
 │   ├── build_dat.py                       builds the .dat files
@@ -51,7 +51,7 @@ PropCount=0x0000000C
 
 ## Building
 
-`tools/build_dat.py` (Python 3.8+, no extra modules) builds the three files into `build/a_CAM/`, the layout of the release archive. `tools/make_package.py` builds them and assembles the whole release folder, `release-package/Colossus Addon Mod - Ordinances (V <version>)/`, with the files of `package/`: the readme, a page that opens the [Ordinances guide](/docs/feature-guides/ordinances/) of this site.
+`tools/build_dat.py` (Python 3.8+, no extra modules) builds the files into `build/a_CAM/`, the layout of the release archive. `tools/make_package.py` builds them and assembles the whole release folder, `release-package/Colossus Addon Mod - Ordinances (V <version>)/`, with the files of `package/`: the readme, a page that opens the [Ordinances guide](/docs/feature-guides/ordinances/) of this site.
 
 ```bash
 python tools/build_dat.py                  # build/a_CAM/...
@@ -66,18 +66,18 @@ The build checks every file: a malformed line, a wrong `PropCount`, a value coun
 The workflows of the repository run only for `master`:
 
 - `build.yml` builds the release folder on every push to `master` and every pull request into `master`, and keeps it as a workflow artifact.
-- `release.yml` runs for a `vMAJOR.MINOR.PATCH` tag on a commit of `master`. It checks that the tag matches `VERSION` and the version shown in the release readme, then the reusable workflow of [sc4-dll-actions](https://github.com/memo33/sc4-dll-actions) builds `Colossus_Addon_Mod_-_Ordinances_V_<version>.zip`, attests the zip and the three `.dat` files, and leaves them in a draft release. A `.0` patch is left out of the names: `3.3.0` gives `V 3.3`.
+- `release.yml` runs for a `vMAJOR.MINOR.PATCH` tag on a commit of `master`. It checks that the tag matches `VERSION` and the version shown in the release readme, then the reusable workflow of [sc4-dll-actions](https://github.com/memo33/sc4-dll-actions) builds `Colossus_Addon_Mod_-_Ordinances_V_<version>.zip`, attests the zip and the `.dat` files, and leaves them in a draft release. A `.0` patch is left out of the names: `4.0.0` gives `V 4.0`.
 - Publishing the draft starts `sc4pac.yml`, which updates the [sc4pac](https://memo33.github.io/sc4pac/) package once it is set up.
 
 ```sh
 git checkout master && git merge staging && git push origin master
-git tag v3.3.1 && git push origin v3.3.1
+git tag v4.0.0 && git push origin v4.0.0
 ```
 
 Anyone can check a download:
 
 ```sh
-gh attestation verify Colossus_Addon_Mod_-_Ordinances_V_3.3.1.zip --repo CAMTeam/Colossus-Addon-Mod-Ordinances \
+gh attestation verify Colossus_Addon_Mod_-_Ordinances_V_4.0.zip --repo CAMTeam/Colossus-Addon-Mod-Ordinances \
   --deny-self-hosted-runners --signer-repo memo33/sc4-dll-actions \
   --signer-digest c7aa3d2d748a9bd52a573a79f1f6ba78dde6f25f
 ```
