@@ -1,7 +1,7 @@
 ---
 title : "Universal CAP Fix"
 description: "How the Universal Commercial CAP Fix changes the commercial demand created by connections to your neighbours."
-summary: "The Real Highway fix, the Vanilla and Radical variants and how to choose between them."
+lead: "The Real Highway fix, the Vanilla and Radical variants and how to choose between them."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
 draft: false
