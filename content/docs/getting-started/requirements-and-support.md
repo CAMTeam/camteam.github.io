@@ -32,7 +32,7 @@ To check the game version, right-click `SimCity 4.exe` in the `Apps` folder of t
 | **1.1.641**, digital release, on Linux through Wine or Proton | **Supported** |
 | Any version before 1.1.641, such as 1.1.610, 1.1.638 and 1.1.640 (disc copies and their patches) | Not supported |
 | The macOS editions | Not supported |
-| Remakes and rewrites of the game, such as [Open City Builder](#open-city-builder) | Not supported |
+| Any [reimplementation of SimCity 4](#reimplementations-of-simcity-4) (Open City Builder, Avenue 4 and others) | Not supported |
 
 SC4SIM changes the code of the game in memory, at addresses that are right only in 1.1.641. It checks the version before it applies those changes, and on any other version they stay off.
 
@@ -63,19 +63,32 @@ You cannot ask for support, whatever the problem is, when at least one of these 
 - the release of the CAM component is not the latest one;
 - `SC4SIM.dll` or a CAM file was modified by someone else, or comes from an unofficial package;
 - two RCI Controllers are installed together;
-- CAM or SC4SIM runs in a remake or rewrite of the game instead of the original program.
+- CAM or SC4SIM runs in any [reimplementation of SimCity 4](#reimplementations-of-simcity-4) instead of the original program.
 
 Support comes back as soon as the cause is gone and the problem also appears in a supported setup.
 
-## Open City Builder
+## Reimplementations of SimCity 4
 
 {{< alert context="warning" >}}
-**Not supported.** The CAM Team gives no support for CAM or SC4SIM in [Open City Builder](https://github.com/codingncaffeine/Open-City-Builder), in any version. Do not report here problems found there.
+**Not supported.** Support for CAM, SC4SIM, NEON and every other CAM component ends automatically in any project that reimplements SimCity 4, in any version. Do not report here problems found there.
 {{< /alert >}}
 
-There are two reasons.
+A reimplementation replaces the original program with its own code. SC4SIM and the other DLLs work by changing the code of SimCity 4 1.1.641, which is not there, and the CAM data files are tested only with the original game.
 
-**It does not run SC4SIM.** Open City Builder is a rewrite of the game. Its [Modding page](https://github.com/codingncaffeine/Open-City-Builder/wiki/Modding) says that Windows DLL mods are not loaded as code: when it finds `SC4SIM.dll`, it turns on its own version of the features. That version follows [SC4SIM 1.4.0](https://github.com/codingncaffeine/Open-City-Builder/blob/a8aae1f893ce984c3686483338ac9917a71a9e49/native/src/app/NativeDllMods.h), so later features and fixes are missing, and the CAM Team can neither test nor correct it.
+The rule covers every such project, present and future, listed here or not:
+
+| Project | Status on 24 December 2026 |
+| --- | --- |
+| [Open City Builder](https://github.com/codingncaffeine/Open-City-Builder) | In development. See [below](#open-city-builder). |
+| Avenue 4 (Avenue), preserved as [avenue-continued](https://github.com/noratheexplora/avenue-continued) | Its engine is written in Rust. The preserved copy describes itself as an unmaintained archive. |
+
+The rule is about support only: it says nothing about the quality of these projects or their licenses. The attribution problem described below concerns Open City Builder alone.
+
+### Open City Builder
+
+Open City Builder is not supported for two reasons.
+
+**It does not run SC4SIM.** Its [Modding page](https://github.com/codingncaffeine/Open-City-Builder/wiki/Modding) says that Windows DLL mods are not loaded as code: when it finds `SC4SIM.dll`, it turns on its own version of the features. That version follows [SC4SIM 1.4.0](https://github.com/codingncaffeine/Open-City-Builder/blob/a8aae1f893ce984c3686483338ac9917a71a9e49/native/src/app/NativeDllMods.h), so later features and fixes are missing, and the CAM Team can neither test nor correct it.
 
 **It does not properly credit the authors of the DLL mods it follows.** This is what the repository showed on 24 December 2026 (commit `a8aae1f`).
 
