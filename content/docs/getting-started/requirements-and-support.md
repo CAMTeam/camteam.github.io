@@ -78,7 +78,7 @@ Support comes back as soon as the cause is gone and the problem also appears in 
 DLL mods such as `SC4SIM.dll` work only with the **digital Windows edition, version 1.1.641**. This is true of DLL mods in general, not only of CAM: Tarkus, of the NAM Team, explains the reasons in [The Future of SC4 Modding](https://community.simtropolis.com/forums/topic/762980-the-future-of-sc4-modding-the-matter-of-digital-vs-disc-and-windows-vs-macos-in-the-dll-era/) on Simtropolis (February 2024).
 
 - **Disc copies** (1.1.640 and earlier) have a different program file, so the changes made by the DLLs do not fit it. You need the digital edition.
-- **The macOS editions** cannot load Windows DLLs. Unofficial patches, such as the one [for Apple Silicon](https://community.simtropolis.com/forums/topic/764482-unofficial-patch-for-simcity-4-on-mac-with-apple-silicon-steam-appstore/), change the macOS game and may add some functions of other DLLs, but they do not run `SC4SIM.dll`.
+- **The macOS editions** cannot load Windows DLLs, so they cannot run `SC4SIM.dll`. Unofficial patches for these editions do not change this, even when they add functions taken from other DLL mods.
 - **To use `SC4SIM.dll` on a Mac**, you need the digital Windows edition, run for example through Wine. The topic above and this [guide by MacBex](https://community.simtropolis.com/forums/topic/764026-it-is-easy-to-play-simcity-4-deluxe-windows-version-on-a-mac-with-dll-support-draft/) are a starting point.
 
 {{< alert context="warning" >}}
