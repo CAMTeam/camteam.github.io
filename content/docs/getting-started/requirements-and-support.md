@@ -4,7 +4,7 @@ description: "What CAM and SC4SIM need to run, which versions are supported and 
 lead: "The game version, the platform and the files that CAM and SC4SIM need, and the rules that decide whether you can ask for support."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-24T00:00:00+01:00
-weight: 1
+weight: 2
 draft: false
 images: []
 url: "docs/getting-started/requirements-and-support"

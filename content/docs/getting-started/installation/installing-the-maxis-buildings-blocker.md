@@ -1,10 +1,11 @@
 ---
 title : "Installing the Maxis Buildings Blocker"
+linkTitle: "Maxis Buildings Blocker"
 description: "Install Colossus Addon Mod - Maxis Buildings Blocker, so that only the CAM version of each building is in the build menus."
 lead: "The Maxis Buildings Blocker removes 67 Maxis buildings from the build menus, so you always plop the CAM version. Install it together with SC4SIM."
 date: 2026-12-05T00:00:00+01:00
 lastmod: 2026-12-05T00:00:00+01:00
-weight: 8
+weight: 5
 draft: false
 images: []
 url: "docs/getting-started/installing-the-maxis-buildings-blocker"

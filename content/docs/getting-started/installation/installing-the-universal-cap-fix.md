@@ -1,10 +1,11 @@
 ---
 title : "Installing the Universal CAP Fix"
+linkTitle: "Universal CAP Fix"
 description: "Install Colossus Addon Mod - Universal Commercial CAP Fix and choose one of its two variants."
 lead: "The Universal Commercial CAP Fix lets the Real Highway and mass transit connections to your neighbours raise commercial demand as they should. It works with CAM, SPAM and the vanilla game."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 7
+weight: 6
 draft: false
 images: []
 url: "docs/getting-started/installing-the-universal-cap-fix"

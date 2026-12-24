@@ -1,10 +1,11 @@
 ---
 title : "Installing SC4SIM"
+linkTitle: "SC4SIM"
 description: "Install the SC4 System Integration Module, its required DLLs and dependencies."
 lead: "What you need, the installation steps, and how to check that SC4SIM works."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 3
+weight: 2
 draft: false
 images: []
 url: "docs/getting-started/installing-sc4sim"

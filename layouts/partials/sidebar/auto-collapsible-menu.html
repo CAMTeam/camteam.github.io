@@ -12,8 +12,8 @@
         <div class="collapse{{ if $active }} show{{ end }}" id="section-{{ md5 .Title }}">
           <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
             {{ range .Pages }}
-              {{ if .IsNode }}
-                {{ $active := in $currentPage.RelPermalink .RelPermalink }}
+              {{ if .IsNode }}{{/* a group stays open on its pages, even when their URL is not under the group's */}}
+                {{ $active := or (in $currentPage.RelPermalink .RelPermalink) (.IsAncestor $currentPage) }}
                 <li class="my-1 ms-3">
                   <button class="btn btn-toggle align-items-center rounded collapsed" data-bs-toggle="collapse" data-bs-target="#section-{{ md5 .Title }}" aria-expanded="{{ if $active }}true{{ else }}false{{ end }}">
                     {{ .Title }}
@@ -22,7 +22,7 @@
                     <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
                       {{ range .Pages }}
                         {{ if .IsNode }}
-                          {{ $active := in $currentPage.RelPermalink .RelPermalink }}
+                          {{ $active := or (in $currentPage.RelPermalink .RelPermalink) (.IsAncestor $currentPage) }}
                           <li class="my-1 ms-3">
                             <button class="btn btn-toggle align-items-center rounded collapsed" data-bs-toggle="collapse" data-bs-target="#section-{{ md5 .Title }}" aria-expanded="{{ if $active }}true{{ else }}false{{ end }}">
                               {{ .Title }}
@@ -31,14 +31,14 @@
                               <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
                                 {{ range .Pages }}
                                   {{ $active := in $currentPage.RelPermalink .RelPermalink }}
-                                  <li><a class="docs-link rounded{{ if $active }} active{{ end }}" href="{{ .Permalink }}">{{ .Title }}</a></li>
+                                  <li><a class="docs-link rounded{{ if $active }} active{{ end }}" href="{{ .Permalink }}">{{ .LinkTitle }}</a></li>
                                 {{ end }}
                               </ul>
                             </div>
                           </li>
                         {{ else }}
                           {{ $active := in $currentPage.RelPermalink .RelPermalink }}
-                          <li><a class="docs-link rounded{{ if $active }} active{{ end }}" href="{{ .Permalink }}">{{ .Title }}</a></li>
+                          <li><a class="docs-link rounded{{ if $active }} active{{ end }}" href="{{ .Permalink }}">{{ .LinkTitle }}</a></li>
                         {{ end }}
                       {{ end }}
                     </ul>
@@ -46,7 +46,7 @@
                 </li>
               {{ else }}
                 {{ $active := in $currentPage.RelPermalink .RelPermalink }}
-                <li><a class="docs-link rounded{{ if $active }} active{{ end }}" href="{{ .Permalink }}">{{ .Title }}</a></li>
+                <li><a class="docs-link rounded{{ if $active }} active{{ end }}" href="{{ .Permalink }}">{{ .LinkTitle }}</a></li>
               {{ end }}
             {{ end }}
           </ul>
