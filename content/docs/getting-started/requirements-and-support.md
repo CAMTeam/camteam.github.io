@@ -33,10 +33,12 @@ To check the game version, right-click `SimCity 4.exe` in the `Apps` folder of t
 | Any version before 1.1.641, such as 1.1.610, 1.1.638 and 1.1.640 (disc copies and their patches) | Not supported |
 | The macOS editions, with or without [unofficial patches](#disc-copies-and-mac-users) | Not supported |
 | **1.1.641**, digital release for Windows, run [on a Mac](#disc-copies-and-mac-users) | Not supported, at your own risk |
-| Any reimplementation of SimCity 4 ([Open City Builder](#open-city-builder), Avenue 4 and others) | Not supported |
+| Any reimplementation of SimCity 4 (Open City Builder, Avenue 4 and others) | Not supported |
 | A byte-for-byte decompilation of SimCity 4 1.1.641 | **To be evaluated** |
 
 SC4SIM changes the code of the game in memory, at addresses that are right only in 1.1.641. It checks the version before it applies those changes, and on any other version they stay off.
+
+A reimplementation replaces the original program with its own code, so the code that SC4SIM changes is not there. Even when a project offers its own version of the CAM or SC4SIM features, the CAM Team can neither test nor correct it: report those problems to that project.
 
 A byte-for-byte decompilation is a separate case: if it builds a program identical to the original 1.1.641, the code and its addresses are the same, so CAM and SC4SIM should work in the same way. The CAM Team will evaluate each project on its own. Until then, it is not supported.
 
@@ -82,14 +84,6 @@ DLL mods such as `SC4SIM.dll` work only with the **digital Windows edition, vers
 {{< alert context="warning" >}}
 **On a Mac, at your own risk.** The CAM Team gives no support for CAM or SC4SIM on a Mac, whether you use an unofficial patch or the Windows edition, and is not responsible for crashes or damaged cities. Back up your Regions and Plugins folders first.
 {{< /alert >}}
-
-## Open City Builder
-
-{{< alert context="warning" >}}
-**Not supported.** The CAM Team gives no support for CAM, SC4SIM, NEON or any other CAM component in [Open City Builder](https://github.com/codingncaffeine/Open-City-Builder), in any version. Do not report here problems found there.
-{{< /alert >}}
-
-Open City Builder does not run SC4SIM. Its [Modding page](https://github.com/codingncaffeine/Open-City-Builder/wiki/Modding) says that Windows DLL mods are not loaded as code: when it finds `SC4SIM.dll`, it turns on its own version of the features. That version follows SC4SIM 1.4.0, so later features and fixes are missing, and the CAM Team can neither test nor correct it.
 
 ## Asking for support
 
