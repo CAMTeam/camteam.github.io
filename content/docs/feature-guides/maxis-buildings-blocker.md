@@ -1,7 +1,7 @@
 ---
 title : "Maxis Buildings Blocker"
 description: "Which Maxis buildings the Maxis Buildings Blocker removes from the build menus, and the CAM building that replaces each one."
-summary: "Why CAM blocks the Maxis buildings, what changes in the build menus and the full list of blocked buildings."
+lead: "Why CAM blocks the Maxis buildings, what changes in the build menus and the full list of blocked buildings."
 date: 2026-12-05T00:00:00+01:00
 lastmod: 2026-12-05T00:00:00+01:00
 draft: false
