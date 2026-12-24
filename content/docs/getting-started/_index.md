@@ -7,9 +7,10 @@ lastmod: 2026-12-04T00:00:00+01:00
 draft: false
 images: []
 weight: 10
+readInOrder: true
 url: "docs/getting-started"
 ---
 
 {{< docstatus status="compatibility" >}}
 
-This section explains what the Colossus Addon Mod changes in your game, how to install the SC4 System Integration Module (SC4SIM) and what you will notice in your first city.
+New to the CAM Suite? Read these pages in order: what the suite is, whether your game is supported, how to install it, and what you will notice in your first city.
