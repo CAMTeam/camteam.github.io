@@ -52,3 +52,4 @@ With the fix installed, its values replace the controller's: with the CAM Contro
 | --- | --- |
 | hand-made archive | Vanilla: Road 100000, the same as the CAM Controller. Radical: rail 40000, subway 30000, elevated rail 30000, monorail 40000; file named `CAM_Universal_CAP_Fix._Radical.dat`. |
 | 2.1.0 | Vanilla: Road 10000, as in the readme of the hand-made archive and the base game. Radical: rail 60000, subway, elevated rail and monorail 80000; file renamed `CAM_Universal_CAP_Fix_Radical.dat`. |
+| 4.0.0 | Same `.dat` files as 2.1.0; only the build script changed. |

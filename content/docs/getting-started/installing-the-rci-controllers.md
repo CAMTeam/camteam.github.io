@@ -16,7 +16,7 @@ toc: true
 | Controller | Version | File | Choose it if you want |
 | --- | --- | --- | --- |
 | [CAM Controller](/docs/feature-guides/rci-controllers/cam-growth-stages/) | 3.1.1 | `CAM_Controller.dat` | The full CAM simulation: residential and commercial up to stage 15, industry and farms up to stage 10, larger demand ranges, stricter growth. |
-| [CAM-SPAM Controller](/docs/feature-guides/rci-controllers/cam-spam-controller/) | 3.1.0 | `CAM_SPAM Controller.dat` | The SimPeg Agricultural Mod (SPAM) farming, with the classic Maxis RCI simulation and the CAM fixes. |
+| [CAM-SPAM Controller](/docs/feature-guides/rci-controllers/cam-spam-controller/) | 3.1.1 | `CAM_SPAM Controller.dat` | The SimPeg Agricultural Mod (SPAM) farming, with the classic Maxis RCI simulation and the CAM fixes. |
 | [CAM-Vanilla Controller](/docs/feature-guides/rci-controllers/cam-vanilla-controller/) | 3.1.1 | `CAM_Vanilla Controller.dat` | The classic Maxis growth, with the CAM fixes and without the farm changes. |
 
 The full comparison is in [Choosing a controller](/docs/feature-guides/rci-controllers/#choosing-a-controller).
@@ -27,7 +27,7 @@ The full comparison is in [Choosing a controller](/docs/feature-guides/rci-contr
 
 ## What you need
 
-- The digital release of **SimCity 4 Deluxe (version 1.1.641)** on Windows or Linux. From version 2.5 onward, CAM works only with this version; on other systems it may malfunction and no support is given.
+- The digital release of **SimCity 4 Deluxe (version 1.1.641)** on Windows or Linux. From version 2.5 onward, CAM works only with this version; on other systems it may malfunction and no support is given. See [Requirements and support](/docs/getting-started/requirements-and-support/) for the supported versions.
 - The [SC4 System Integration Module](/docs/getting-started/installing-sc4sim/): an essential dependency of CAM.
 - Recommended: [Colossus Addon Mod - Ordinances](/docs/getting-started/installing-the-ordinances/), which enhances and expands the ordinances.
 - Recommended: [Colossus Addon Mod - Universal Commercial CAP Fix](/docs/getting-started/installing-the-universal-cap-fix/), which lets Real Highway and mass transit connections create commercial demand.
