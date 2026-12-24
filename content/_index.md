@@ -9,7 +9,7 @@ images: []
 weight: 10
 ---
 
-The **Colossus Addon Mod (CAM)** extends the growth of SimCity 4 Deluxe (or SimCity 4 with the Rush Hour expansion) well beyond the limits of the base game. It is made of several components that work together: the **RCI Controllers** (CAM, CAM-SPAM and CAM-Vanilla: you install one); the **SC4 System Integration Module (SC4SIM)**, the DLL that adds shared game systems and engine fixes; **NEON**, the power grid engine; and optional packages such as the **Specialization Casino** and the **Ordinances**.
+The **Colossus Addon Mod (CAM)** extends the growth of SimCity 4 Deluxe (or SimCity 4 with the Rush Hour expansion) well beyond the limits of the base game. It is made of several components that work together: the **RCI Controllers** (CAM, CAM-SPAM and CAM-Vanilla: you install one); the **SC4 System Integration Module (SC4SIM)**, the DLL that adds shared game systems and engine fixes; the **Ordinances**, required with every CAM controller; and optional packages such as **NEON**, the power grid engine, and the **Specialization Casino**.
 
 See [Components](/components/) for what each part does and where its documentation is.
 

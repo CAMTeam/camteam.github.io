@@ -1,10 +1,11 @@
 ---
 title : "Installing SC4SIM"
+linkTitle: "SC4SIM"
 description: "Install the SC4 System Integration Module, its required DLLs and dependencies."
 lead: "What you need, the installation steps, and how to check that SC4SIM works."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 3
+weight: 2
 draft: false
 images: []
 url: "docs/getting-started/installing-sc4sim"
@@ -20,7 +21,9 @@ toc: true
 **Back up first.** SC4SIM changes many systems of the game. Copy your regions before you install or update it, and try it in a test region before you open the cities you care about.
 {{< /alert >}}
 
-## Step by step
+## Manual installation
+
+{{< manual-install pkg="cam:sc4-system-integration-module" >}}
 
 1. Open your Plugins folder: `Documents\SimCity 4\Plugins` (or your custom location).
 2. Copy the `a_CAM` folder, `SC4SIM.dll` and `SC4SIM.ini` from the ZIP. `SC4SIM.dll` and `SC4SIM.ini` must stay in the top level of Plugins, not in a sub-folder.

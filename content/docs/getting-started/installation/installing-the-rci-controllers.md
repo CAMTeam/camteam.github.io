@@ -1,10 +1,11 @@
 ---
 title : "Installing the RCI Controllers"
+linkTitle: "RCI Controllers"
 description: "Choose and install one of the three CAM RCI controllers: CAM, CAM-SPAM or CAM-Vanilla."
 lead: "The RCI controller is the core of the Colossus Addon Mod: it defines the demand sources, the growth stages, the census groups and the simulator tuning that drive how a city grows. Three controllers exist; you install only one."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
-weight: 2
+weight: 3
 draft: false
 images: []
 url: "docs/getting-started/installing-the-rci-controllers"
@@ -29,12 +30,14 @@ The full comparison is in [Choosing a controller](/docs/feature-guides/rci-contr
 
 - The digital release of **SimCity 4 Deluxe (version 1.1.641)** on Windows or Linux. From version 2.5 onward, CAM works only with this version; on other systems it may malfunction and no support is given. See [Requirements and support](/docs/getting-started/requirements-and-support/) for the supported versions.
 - The [SC4 System Integration Module](/docs/getting-started/installing-sc4sim/): an essential dependency of CAM.
-- Recommended: [Colossus Addon Mod - Ordinances](/docs/getting-started/installing-the-ordinances/), which enhances and expands the ordinances.
+- [Colossus Addon Mod - Ordinances](/docs/getting-started/installing-the-ordinances/), which enhances and expands the ordinances: required with every CAM controller.
 - Recommended: [Colossus Addon Mod - Universal Commercial CAP Fix](/docs/getting-started/installing-the-universal-cap-fix/), which lets Real Highway and mass transit connections create commercial demand.
 
 The controllers need no DLL of their own.
 
-## Step by step
+## Manual installation
+
+{{< manual-install pkg="cam:colossus-addon-mod" >}}
 
 1. Download the released archive of the controller you chose, or build it from the [source](/docs/tech-specs/rci-controllers/source-and-build/).
 2. Remove any previous CAM version from your Plugins. [SC4 Cleanitol](https://community.simtropolis.com/files/file/35790-sc4-cleanitol/) is highly recommended.

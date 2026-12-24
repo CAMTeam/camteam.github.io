@@ -4,7 +4,7 @@ description: "What CAM and SC4SIM need to run, which versions are supported and 
 lead: "The game version, the platform and the files that CAM and SC4SIM need, and the rules that decide whether you can ask for support."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-24T00:00:00+01:00
-weight: 1
+weight: 2
 draft: false
 images: []
 url: "docs/getting-started/requirements-and-support"
@@ -18,9 +18,9 @@ toc: true
 | Game | SimCity 4 Deluxe, or SimCity 4 with Rush Hour | The same |
 | Game version | **1.1.641** (digital release), from CAM 2.5 onward | **1.1.641** (digital release) |
 | System | Windows, or Linux through Wine or Proton | The same |
-| Other CAM parts | [SC4SIM](/docs/getting-started/installing-sc4sim/), an essential dependency, and only one of the three [RCI Controllers](/docs/getting-started/installing-the-rci-controllers/) | The SC4SIM package, with its `a_CAM` folder |
-| Where it goes | `Plugins\a_CAM` | `SC4SIM.dll` and `SC4SIM.ini` in the top level of Plugins |
-| Other DLLs | None for the controllers | The [required DLLs](/docs/getting-started/installing-sc4sim/#required-dlls) and the [dependencies](/docs/getting-started/installing-sc4sim/#dependencies) |
+| Other CAM parts | [SC4SIM](/docs/getting-started/installing-sc4sim/) and the [Ordinances](/docs/getting-started/installing-the-ordinances/), both required, and only one of the three [RCI Controllers](/docs/getting-started/installing-the-rci-controllers/) | The SC4SIM package, with its `a_CAM` folder |
+| Installation | [With sc4pac](/docs/getting-started/install-with-sc4pac/) | The same |
+| Other DLLs | None for the controllers; [two for the Ordinances](/docs/getting-started/installing-the-ordinances/#what-you-need) | The [required DLLs](/docs/getting-started/installing-sc4sim/#required-dlls) and the [dependencies](/docs/getting-started/installing-sc4sim/#dependencies) |
 
 To check the game version, right-click `SimCity 4.exe` in the `Apps` folder of the game, then open **Properties** > **Details**: the file version must be 1.1.641.
 
@@ -42,9 +42,15 @@ A reimplementation replaces the original program with its own code, so the code 
 
 A byte-for-byte decompilation is a separate case: if it builds a program identical to the original 1.1.641, the code and its addresses are the same, so CAM and SC4SIM should work in the same way. The CAM Team will evaluate each project on its own. Until then, it is not supported.
 
+## Supported installation: sc4pac
+
+The only supported installation is [with sc4pac](/docs/getting-started/install-with-sc4pac/). You can install the components by hand, but you do it **at your own risk**: the CAM Team gives no support for a manual installation.
+
+NEON is not on sc4pac yet, so for now it can only be installed by hand, without support.
+
 ## Supported releases: always the latest
 
-Only the **latest published release** of CAM, SC4SIM, NEON and every other CAM component is supported. Each new release makes the earlier ones **obsolete**: they lose support automatically, with no separate notice. Before you report a problem, update and check that it is still there.
+Only the **latest published release** of CAM, SC4SIM, NEON and every other CAM component is supported. Each new release makes the earlier ones **obsolete**: they lose support automatically, with no separate notice. Before you report a problem, update with sc4pac and check that it is still there.
 
 These are the versions this site covers:
 
@@ -67,6 +73,7 @@ If a newer release is out, that one is supported, even when this table does not 
 You cannot ask for support, whatever the problem is, when at least one of these is true:
 
 - the game is not version 1.1.641, or it runs on a Mac (macOS edition or Windows edition);
+- the CAM Suite was installed by hand and not with sc4pac;
 - the release of the CAM component is not the latest one;
 - `SC4SIM.dll` or a CAM file was modified by someone else, or comes from an unofficial package;
 - two RCI Controllers are installed together;
@@ -92,5 +99,5 @@ Check [Troubleshooting](/docs/reference/troubleshooting/) first. Then post in th
 
 - the game version and the system you play on;
 - the versions of SC4SIM and of the controller;
-- `SC4SIM.log` and your plugin list;
+- `SC4SIM.log` and the list of your sc4pac packages;
 - the steps to reproduce the problem.
