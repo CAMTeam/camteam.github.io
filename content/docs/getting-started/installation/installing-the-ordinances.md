@@ -2,7 +2,7 @@
 title : "Installing the Ordinances"
 linkTitle: "Ordinances"
 description: "Install Colossus Addon Mod - Ordinances and the two DLLs it needs."
-lead: "Colossus Addon Mod - Ordinances revises the Maxis ordinances and adds new ones, so that city policy has a real influence on growth. It is a dependency for CAM players and also works with SPAM and the vanilla game."
+lead: "Colossus Addon Mod - Ordinances revises the Maxis ordinances and adds new ones, so that city policy has a real influence on growth. It is required with every CAM controller and also works with SPAM and the vanilla game."
 date: 2026-12-04T00:00:00+01:00
 lastmod: 2026-12-04T00:00:00+01:00
 weight: 4

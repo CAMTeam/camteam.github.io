@@ -18,9 +18,9 @@ toc: true
 | Game | SimCity 4 Deluxe, or SimCity 4 with Rush Hour | The same |
 | Game version | **1.1.641** (digital release), from CAM 2.5 onward | **1.1.641** (digital release) |
 | System | Windows, or Linux through Wine or Proton | The same |
-| Other CAM parts | [SC4SIM](/docs/getting-started/installing-sc4sim/), an essential dependency, and only one of the three [RCI Controllers](/docs/getting-started/installing-the-rci-controllers/) | The SC4SIM package, with its `a_CAM` folder |
+| Other CAM parts | [SC4SIM](/docs/getting-started/installing-sc4sim/) and the [Ordinances](/docs/getting-started/installing-the-ordinances/), both required, and only one of the three [RCI Controllers](/docs/getting-started/installing-the-rci-controllers/) | The SC4SIM package, with its `a_CAM` folder |
 | Where it goes | `Plugins\a_CAM` | `SC4SIM.dll` and `SC4SIM.ini` in the top level of Plugins |
-| Other DLLs | None for the controllers | The [required DLLs](/docs/getting-started/installing-sc4sim/#required-dlls) and the [dependencies](/docs/getting-started/installing-sc4sim/#dependencies) |
+| Other DLLs | None for the controllers; [two for the Ordinances](/docs/getting-started/installing-the-ordinances/#what-you-need) | The [required DLLs](/docs/getting-started/installing-sc4sim/#required-dlls) and the [dependencies](/docs/getting-started/installing-sc4sim/#dependencies) |
 
 To check the game version, right-click `SimCity 4.exe` in the `Apps` folder of the game, then open **Properties** > **Details**: the file version must be 1.1.641.
 
